@@ -17,7 +17,7 @@ EWRAM_DATA static struct MysteryGiftServer *sServer = NULL;
 
 static void MysteryGiftServer_Init(struct MysteryGiftServer *, const void *, u32, u32);
 static void MysteryGiftServer_Free(struct MysteryGiftServer *);
-static u32 MysteryGiftServer_CallFunc(struct MysteryGiftServer *);
+static u32 MysteryGiftServer_callnative(struct MysteryGiftServer *);
 
 extern const struct MysteryGiftServerCmd gMysteryGiftServerScript_SendWonderNews[];
 extern const struct MysteryGiftServerCmd gMysteryGiftServerScript_SendWonderCard[];
@@ -39,7 +39,7 @@ u32 MysterGiftServer_Run(u16 *endVal)
     u32 result;
     if (sServer == NULL)
         return SVR_RET_END;
-    result = MysteryGiftServer_CallFunc(sServer);
+    result = MysteryGiftServer_callnative(sServer);
     if (result == SVR_RET_END)
     {
         *endVal = sServer->param;
@@ -280,7 +280,7 @@ static u32 (*const sFuncTable[])(struct MysteryGiftServer *) = {
     [FUNC_RUN] = Server_Run
 };
 
-static u32 MysteryGiftServer_CallFunc(struct MysteryGiftServer *svr)
+static u32 MysteryGiftServer_callnative(struct MysteryGiftServer *svr)
 {
     u32 response;
     AGB_ASSERT(svr->funcId < ARRAY_COUNT(sFuncTable));

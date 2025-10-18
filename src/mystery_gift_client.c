@@ -22,7 +22,7 @@ enum {
 EWRAM_DATA static struct MysteryGiftClient *sClient = NULL;
 
 static void MysteryGiftClient_Init(struct MysteryGiftClient *, u32, u32);
-static u32 MysteryGiftClient_CallFunc(struct MysteryGiftClient *);
+static u32 MysteryGiftClient_callnative(struct MysteryGiftClient *);
 static void MysteryGiftClient_Free(struct MysteryGiftClient *);
 
 extern const struct MysteryGiftClientCmd gMysteryGiftClientScript_Init[];
@@ -39,7 +39,7 @@ u32 MysteryGiftClient_Run(u16 *endVal)
     u32 result;
     if (sClient == NULL)
         return CLI_RET_END;
-    result = MysteryGiftClient_CallFunc(sClient);
+    result = MysteryGiftClient_callnative(sClient);
     if (result == CLI_RET_END)
     {
         *endVal = sClient->param;
@@ -288,7 +288,7 @@ static u32 Client_RunBufferScript(struct MysteryGiftClient *client)
     return CLI_RET_ACTIVE;
 }
 
-static u32 MysteryGiftClient_CallFunc(struct MysteryGiftClient *client)
+static u32 MysteryGiftClient_callnative(struct MysteryGiftClient *client)
 {
     u32 (*funcs[])(struct MysteryGiftClient *) = {
         [FUNC_INIT] = Client_Init,

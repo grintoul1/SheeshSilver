@@ -34,8 +34,8 @@ EventScript_AccessPlayersPC::
 
 EventScript_AccessPokemonStorage::
 	playse SE_PC_LOGIN
-	call_if_unset FLAG_SYS_PC_LANETTE, EventScript_AccessSomeonesPC
-	call_if_set FLAG_SYS_PC_LANETTE, EventScript_AccessLanettesPC
+	call_if_unset FLAG_SYS_PC_BILL, EventScript_AccessSomeonesPC
+	call_if_set FLAG_SYS_PC_BILL, EventScript_AccessBillsPC
 	msgbox gText_StorageSystemOpened, MSGBOX_DEFAULT
 	special ShowPokemonStorageSystemPC
 	waitstate
@@ -46,8 +46,8 @@ EventScript_AccessSomeonesPC::
 	msgbox gText_AccessedSomeonesPC, MSGBOX_DEFAULT
 	return
 
-EventScript_AccessLanettesPC::
-	msgbox gText_AccessedLanettesPC, MSGBOX_DEFAULT
+EventScript_AccessBillsPC::
+	msgbox gText_AccessedBillsPC, MSGBOX_DEFAULT
 	return
 
 EventScript_TurnOffPC::
@@ -63,12 +63,4 @@ EventScript_AccessHallOfFame::
 	special AccessHallOfFamePC
 	waitstate
 	goto EventScript_AccessPC
-	end
-
-EventScript_AccessPokemonBoxLink::
-	playse SE_PC_LOGIN
-	msgbox gText_StorageSystemOpened, MSGBOX_DEFAULT
-	special ShowPokemonStorageSystemPC
-	waitstate
-	goto EventScript_TurnOffPC
 	end

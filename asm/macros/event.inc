@@ -2277,17 +2277,6 @@
 	.2byte \varForm2
 	.endm
 
-	@ Plays the cry of the first alive party member.
-	.macro playfirstmoncry
-	callnative PlayFirstMonCry, requests_effects=1
-	.endm
-
-	@ Buffers the nickname of the first alive party member.
-	.macro bufferlivemonnickname out:req
-	callnative BufferFirstLiveMonNickname, requests_effects=1
-	.byte \out
-	.endm
-
 	@ Executes Follower actions
 	.macro getfolloweraction
 	callnative GetFollowerAction

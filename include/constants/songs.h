@@ -278,8 +278,9 @@
 #define SE_SUDOWOODO_SHAKE          269 // SE_USSOKI
 #define END_SE                      SE_SUDOWOODO_SHAKE
 
-// Music
-#define START_MUS                   350
+#define SONGS_START                       (END_SE + 1)
+// Ruby & Sapphire Music 
+#define START_MUS                    SONGS_START
 #define MUS_LITTLEROOT_TEST         350 // MUS_TETSUJI          // Unused, likely a test track.
 #define MUS_GSC_ROUTE38             351 // MUS_FIELD13          // Unused, likely a test track.
 #define MUS_CAUGHT                  352 // MUS_KACHI22
