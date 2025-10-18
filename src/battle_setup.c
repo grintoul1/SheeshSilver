@@ -782,145 +782,145 @@ u8 GetTrainerBattleTransition(void)
     if (DoesTrainerHaveMugshot(trainerId))
         return B_TRANSITION_MUGSHOT;
 
-    if (gTrainerBattleOpponent_A == TRAINER_SECRET_BASE)
+    if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_SECRET_BASE)
         return B_TRANSITION_CHAMPION;
 
-    if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_ELITE_FOUR)
+    if (trainerClass == TRAINER_CLASS_ELITE_FOUR)
     {
-        if (gTrainerBattleOpponent_A == TRAINER_WILL_1)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_WILL_1)
             return B_TRANSITION_SIDNEY;
-        if (gTrainerBattleOpponent_A == TRAINER_KOGA_1)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_KOGA_1)
             return B_TRANSITION_PHOEBE;
-        if (gTrainerBattleOpponent_A == TRAINER_BRUNO_1)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRUNO_1)
             return B_TRANSITION_GLACIA;
-        if (gTrainerBattleOpponent_A == TRAINER_UNUSEDNAME_2)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_UNUSEDNAME_2)
             return B_TRANSITION_DRAKE;
-        if (gTrainerBattleOpponent_A == TRAINER_WILL_2)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_WILL_2)
             return B_TRANSITION_SIDNEY;
-        if (gTrainerBattleOpponent_A == TRAINER_KOGA_2)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_KOGA_2)
             return B_TRANSITION_PHOEBE;
-        if (gTrainerBattleOpponent_A == TRAINER_BRUNO_2)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRUNO_2)
             return B_TRANSITION_GLACIA;
-        if (gTrainerBattleOpponent_A == TRAINER_BLUE_2)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_BLUE_2)
             return B_TRANSITION_DRAKE;
         return B_TRANSITION_CHAMPION;
     }
 
-    if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_LEADER)
+    if (trainerClass == TRAINER_CLASS_LEADER)
     {
-        if(gTrainerBattleOpponent_A == TRAINER_FALKNER_1)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_FALKNER_1)
             return B_TRANSITION_FALKNER;
-        if(gTrainerBattleOpponent_A == TRAINER_BUGSY_1)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_BUGSY_1)
             return B_TRANSITION_BUGSY;
-        if(gTrainerBattleOpponent_A == TRAINER_WHITNEY_1)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_WHITNEY_1)
             return B_TRANSITION_WHITNEY;
-        if(gTrainerBattleOpponent_A == TRAINER_MORTY_1)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_MORTY_1)
             return B_TRANSITION_MORTY;
-        if(gTrainerBattleOpponent_A == TRAINER_CHUCK_1)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_CHUCK_1)
             return B_TRANSITION_CHUCK;
-        if(gTrainerBattleOpponent_A == TRAINER_CHUCK_1_2)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_CHUCK_1_2)
             return B_TRANSITION_CHUCK;
-        if(gTrainerBattleOpponent_A == TRAINER_CHUCK_1_3)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_CHUCK_1_3)
             return B_TRANSITION_CHUCK;
-        if(gTrainerBattleOpponent_A == TRAINER_JASMINE_1)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_JASMINE_1)
             return B_TRANSITION_JASMINE;
-        if(gTrainerBattleOpponent_A == TRAINER_JASMINE_1_2)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_JASMINE_1_2)
             return B_TRANSITION_JASMINE;
-        if(gTrainerBattleOpponent_A == TRAINER_JASMINE_1_3)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_JASMINE_1_3)
             return B_TRANSITION_JASMINE;
-        if(gTrainerBattleOpponent_A == TRAINER_PRYCE_1)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_PRYCE_1)
             return B_TRANSITION_PRYCE;
-        if(gTrainerBattleOpponent_A == TRAINER_PRYCE_1_2)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_PRYCE_1_2)
             return B_TRANSITION_PRYCE;
-        if(gTrainerBattleOpponent_A == TRAINER_PRYCE_1_3)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_PRYCE_1_3)
             return B_TRANSITION_PRYCE;
-        if(gTrainerBattleOpponent_A == TRAINER_CLAIR_1)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_CLAIR_1)
             return B_TRANSITION_CLAIR;
-        if(gTrainerBattleOpponent_A == TRAINER_FALKNER_2)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_FALKNER_2)
             return B_TRANSITION_FALKNER;
-        if(gTrainerBattleOpponent_A == TRAINER_BUGSY_2)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_BUGSY_2)
             return B_TRANSITION_BUGSY;
-        if(gTrainerBattleOpponent_A == TRAINER_WHITNEY_2)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_WHITNEY_2)
             return B_TRANSITION_WHITNEY;
-        if(gTrainerBattleOpponent_A == TRAINER_MORTY_2)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_MORTY_2)
             return B_TRANSITION_MORTY;
-        if(gTrainerBattleOpponent_A == TRAINER_CHUCK_2)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_CHUCK_2)
             return B_TRANSITION_CHUCK;
-        if(gTrainerBattleOpponent_A == TRAINER_JASMINE_2)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_JASMINE_2)
             return B_TRANSITION_JASMINE;
-        if(gTrainerBattleOpponent_A == TRAINER_PRYCE_2)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_PRYCE_2)
             return B_TRANSITION_PRYCE;
-        if(gTrainerBattleOpponent_A == TRAINER_CLAIR_2)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_CLAIR_2)
             return B_TRANSITION_CLAIR;
-        if(gTrainerBattleOpponent_A == TRAINER_BROCK)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_BROCK)
             return B_TRANSITION_BROCK;
-        if(gTrainerBattleOpponent_A == TRAINER_MISTY)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_MISTY)
             return B_TRANSITION_MISTY;
-        if(gTrainerBattleOpponent_A == TRAINER_LTSURGE)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_LTSURGE)
             return B_TRANSITION_SURGE;
-        if(gTrainerBattleOpponent_A == TRAINER_ERIKA)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_ERIKA)
             return B_TRANSITION_ERIKA;
-        if(gTrainerBattleOpponent_A == TRAINER_SABRINA)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_SABRINA)
             return B_TRANSITION_SABRINA;
-        if(gTrainerBattleOpponent_A == TRAINER_JANINE)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_JANINE)
             return B_TRANSITION_JANINE;
-        if(gTrainerBattleOpponent_A == TRAINER_BLAINE)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_BLAINE)
             return B_TRANSITION_BLAINE;
-        if(gTrainerBattleOpponent_A == TRAINER_BLUE)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_BLUE)
             return B_TRANSITION_BLUE;
         }
 
-    if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_PKMN_TRAINER_1){
+    if (trainerClass == TRAINER_CLASS_PKMN_TRAINER_1){
         return B_TRANSITION_BIG_POKEBALL;
     }
 
 
-    if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_RIVAL){
+    if (trainerClass == TRAINER_CLASS_RIVAL){
         return B_TRANSITION_SILVER;
     }
 
-    if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_KIMONO_GIRL)
+    if (trainerClass == TRAINER_CLASS_KIMONO_GIRL)
     {
-        if(gTrainerBattleOpponent_A == TRAINER_NAOKO)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_NAOKO)
             return B_TRANSITION_NAOKO;
-        if(gTrainerBattleOpponent_A == TRAINER_SAYO)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_SAYO)
             return B_TRANSITION_SAYO;
-        if(gTrainerBattleOpponent_A == TRAINER_ZUKI)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_ZUKI)
             return B_TRANSITION_ZUKI;
-        if(gTrainerBattleOpponent_A == TRAINER_KUNI)
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_KUNI)
             return B_TRANSITION_KUNI;
-        if(gTrainerBattleOpponent_A == TRAINER_MIKI){
+        if(TRAINER_BATTLE_PARAM.opponentA == TRAINER_MIKI){
             return B_TRANSITION_MIKI;
         }
     }
         
 
-    if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_MYSTERY_MAN){
+    if (trainerClass == TRAINER_CLASS_MYSTERY_MAN){
         return B_TRANSITION_EUSINE;
     }
 
-    if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_ROCKET_ADMIN)
+    if (trainerClass == TRAINER_CLASS_ROCKET_ADMIN)
     {
-        if (gTrainerBattleOpponent_A == TRAINER_PROTON_1)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_PROTON_1)
             return B_TRANSITION_PROTON;
-        if (gTrainerBattleOpponent_A == TRAINER_PETREL_1)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_PETREL_1)
             return B_TRANSITION_PETREL;
-        if (gTrainerBattleOpponent_A == TRAINER_ARIANA_1)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_ARIANA_1)
             return B_TRANSITION_ARIANA;
-        if (gTrainerBattleOpponent_A == TRAINER_PETREL_2)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_PETREL_2)
             return B_TRANSITION_PETREL;
-        if (gTrainerBattleOpponent_A == TRAINER_PROTON_2)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_PROTON_2)
             return B_TRANSITION_PROTON;
-        if (gTrainerBattleOpponent_A == TRAINER_ARIANA_2)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_ARIANA_2)
             return B_TRANSITION_ARIANA;
-        if (gTrainerBattleOpponent_A == TRAINER_ARCHER)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_ARCHER)
             return B_TRANSITION_ARCHER;
-        if (gTrainerBattleOpponent_A == TRAINER_GIOVANNI)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_GIOVANNI)
             return B_TRANSITION_GIOVANNI;
         return B_TRANSITION_ROCKET;
     }
 
-    if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_CHAMPION)
+    if (trainerClass == TRAINER_CLASS_CHAMPION)
         return B_TRANSITION_CHAMPION;
 
     if (trainerClass == TRAINER_CLASS_TEAM_MAGMA
