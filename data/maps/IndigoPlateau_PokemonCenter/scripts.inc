@@ -120,7 +120,7 @@ IndigoPlateau_EventScript_PsychicTeleport::
 	playbgm MUS_HG_NEW_BARK, TRUE
 	delay 60
 	playmoncry SPECIES_ABRA, CRY_MODE_NORMAL
-	applymovement2 LOCALID_INDIGOPLATEAU_ABRA, IndigoPLateau_Movement_Abra
+	applymovement LOCALID_INDIGOPLATEAU_ABRA, IndigoPLateau_Movement_Abra
 	waitmovement 0
 	fadescreen FADE_TO_WHITE
 	warpteleport MAP_NEW_BARK_TOWN, 20, 12
