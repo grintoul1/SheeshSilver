@@ -229,7 +229,7 @@ Route32_EventScript_BaldingManTriggerRight::
 	goto Route32_EventScript_BaldingManCheck
 	end
 Route32_EventScript_BaldingManCheck::
-	goto_if_unset FLAG_HIDE_SPROUT_TOWER_SILVER, Route32_EventScript_BaldingManTower
+	goto_if_unset (TRAINER_FLAGS_START + TRAINER_LI), Route32_EventScript_BaldingManTower
 	goto_if_unset FLAG_DEFEATED_VIOLET_GYM, Route32_EventScript_BaldingManGym
 	goto_if_unset FLAG_RECEIVED_TOGEPI_EGG, Route32_EventScript_BaldingManEgg
 	msgbox Route32_Text_CooltrainerM_HaveThisSeed, MSGBOX_DEFAULT
