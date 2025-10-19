@@ -1,5 +1,6 @@
 .set LOCALID_LASS, 2
 .set LOCALID_SILVER, 3
+.set LOCALID_GRASS_GIRL, 10
 
 NewBarkTown_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, NewBarkTown_OnTransition
@@ -22,9 +23,14 @@ NewBarkTown_EventScript_ElmCallAfterLeague::
 	end
 
 NewBarkTown_OnTransition::
+	call_if_lt VAR_NEWBARK_TOWN_STATE, 3, NewBarkTown_Set_MoveGrassGirl
 	goto_if_eq VAR_NEWBARK_TOWN_STATE, 2, NewBarkTown_Set_TalkToElm
 	goto_if_eq VAR_NEWBARK_TOWN_STATE, 4, NewBarkTown_Set_TalkToMom
 	end
+
+NewBarkTown_Set_MoveGrassGirl::
+	setobjectxyperm LOCALID_GRASS_GIRL, 23, 12
+	return
 
 NewBarkTown_Set_TalkToElm::
 	clearflag FLAG_HIDE_SILVER_NEWBARKTOWN
@@ -142,6 +148,21 @@ NewBarkTown_EventScript_FatManState2::
 	release
 	end
 
+NewBarkTown_EventScript_GrassGirl::
+	lock
+	faceplayer
+	goto_if_le VAR_NEWBARK_TOWN_STATE, 2, NewBarkTown_EventScript_GrassGirlState2
+	msgbox NewBarkTown_Text_GrassGirlState3, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+NewBarkTown_EventScript_GrassGirlState2::
+	msgbox NewBarkTown_Text_GrassGirlState2, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
 NewBarkTown_EventScript_Silver::
 	lock
 	msgbox NewBarkTown_Text_Silver1, MSGBOX_DEFAULT
@@ -235,6 +256,16 @@ NewBarkTown_Text_FatManState3:
 	.string "Yo, {PLAYER}!\p"
 	.string "I hear PROF.ELM discovered\n"
 	.string "some new POKéMON.$"
+
+NewBarkTown_Text_GrassGirlState2:
+	.string "I'm standing guard. Your mum said it's\n"
+	.string "too dangerous to go this way until you\l"
+	.string "have your own POKéMON.$"
+
+NewBarkTown_Text_GrassGirlState3:
+	.string "Hi, {PLAYER}!\p"
+	.string "I hear PROF.ELM gave you a new POKéMON.\n"
+	.string "Go right ahead!$"
 
 NewBarkTown_Text_LassState2:
 	.string "Wait, {PLAYER}!\p"
