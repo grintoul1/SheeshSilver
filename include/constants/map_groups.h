@@ -442,6 +442,7 @@
 #define MAP_RUINS_OF_ALPH_WORDS_ROOM4                (85 | (24 << 8))
 #define MAP_ROUTE19_CAVE                             (86 | (24 << 8))
 #define MAP_DARK_CAVE_INNER                          (87 | (24 << 8))
+#define MAP_VIOLET_CITY_POND                         (88 | (24 << 8))
 
 // gMapGroup_IndoorDynamic
 
@@ -1022,6 +1023,6 @@
 
 #define MAP_GROUPS_COUNT 32
 
-// static const u8 MAP_GROUP_COUNT[] = {71, 5, 5, 6, 5, 29, 9, 10, 6, 6, 6, 5, 5, 7, 6, 9, 7, 18, 10, 12, 1, 7, 27, 28, 88, 0, 27, 126, 113, 126, 74, 97, 0};
+// static const u8 MAP_GROUP_COUNT[] = {71, 5, 5, 6, 5, 29, 9, 10, 6, 6, 6, 5, 5, 7, 6, 9, 7, 18, 10, 12, 1, 7, 27, 28, 89, 0, 27, 126, 113, 126, 74, 97, 0};
 
 #endif // GUARD_CONSTANTS_MAP_GROUPS_H

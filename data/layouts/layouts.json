@@ -8750,6 +8750,16 @@
       "secondary_tileset": "gTileset_Cave_Default",
       "border_filepath": "data/layouts/DarkCave_Inner/border.bin",
       "blockdata_filepath": "data/layouts/DarkCave_Inner/map.bin"
+    },
+    {
+      "id": "LAYOUT_VIOLET_CITY_POND",
+      "name": "VioletCity_Pond_Layout",
+      "width": 15,
+      "height": 15,
+      "primary_tileset": "gTileset_Johto_General",
+      "secondary_tileset": "gTileset_VioletCity",
+      "border_filepath": "data/layouts/VioletCity_Pond/border.bin",
+      "blockdata_filepath": "data/layouts/VioletCity_Pond/map.bin"
     }
   ]
 }

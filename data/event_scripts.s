@@ -1990,3 +1990,5 @@ Common_EventScript_LegendaryFlewAway::
 	.include "data/maps/Route19_Cave/scripts.inc"
 
 	.include "data/maps/DarkCave_Inner/scripts.inc"
+
+	.include "data/maps/VioletCity_Pond/scripts.inc"
