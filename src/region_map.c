@@ -174,6 +174,7 @@ const struct RegionMapLocation gRegionMapEntries_Johto[] = {
     [MAPSEC_SOOTOPOLIS_CITY] = { 3, 17, 1, 1, sMapName_},
     [MAPSEC_INNER_DARK_CAVE] = { 0, 0, 1, 1, sMapName_INNER_DARK_CAVE},
     [MAPSEC_VIOLET_CITY_POND] = { 0, 0, 1, 1, sMapName_VIOLET_CITY_POND},
+    [MAPSEC_INNER_RUINS_OF_ALPH] = { 0, 0, 1, 1, sMapName_INNER_RUINS_OF_ALPH},
 };
 
 

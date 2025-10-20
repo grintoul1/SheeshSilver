@@ -911,6 +911,30 @@
       "y": 17,
       "width": 1,
       "height": 1
+    },
+    {
+      "map_section": "MAPSEC_INNER_DARK_CAVE",
+      "name": "INNER DARK CAVE",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "map_section": "MAPSEC_VIOLET_CITY_POND",
+      "name": "VIOLET CITY POND",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "map_section": "MAPSEC_INNER_RUINS_OF_ALPH",
+      "name": "INNER RUINS OF ALPH",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
     }
   ]
 }
