@@ -94,7 +94,7 @@ static const u16 sMapPopUp_PaletteTable[][16] =
 
 static const u16 sMapPopUp_Palette_Underwater[16] = INCBIN_U16("graphics/map_popup/underwater.gbapal");
 
-static const u8 sRegionMapSectionId_To_PopUpThemeIdMapping[] =
+static const u16 sRegionMapSectionId_To_PopUpThemeIdMapping[] =
 {
     [MAPSEC_NEW_BARK_TOWN] = MAPPOPUP_THEME_TOWN,
     [MAPSEC_VIOLET_CITY] = MAPPOPUP_THEME_HISTORIC,
@@ -217,6 +217,12 @@ static const u8 sRegionMapSectionId_To_PopUpThemeIdMapping[] =
     [MAPSEC_SOUTHERN_ISLAND] = MAPPOPUP_THEME_UNDERWATER,
     [MAPSEC_FARAWAY_ISLAND] = MAPPOPUP_THEME_UNDERWATER,
     [MAPSEC_SHOAL_CAVE] = MAPPOPUP_THEME_STONE, 
+     
+    [MAPSEC_PROF_ELMS_LAB] = MAPPOPUP_THEME_TOWN,
+    [MAPSEC_INNER_DARK_CAVE] = MAPPOPUP_THEME_STONE2,
+    [MAPSEC_VIOLET_CITY_POND] = MAPPOPUP_THEME_HISTORIC, 
+    [MAPSEC_INNER_RUINS_OF_ALPH] = MAPPOPUP_THEME_CLIFF,
+    [MAPSEC_INNER_UNION_CAVE] = MAPPOPUP_THEME_STONE2,
 
 };
 

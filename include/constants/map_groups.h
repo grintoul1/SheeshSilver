@@ -443,7 +443,6 @@
 #define MAP_ROUTE19_CAVE                             (86 | (24 << 8))
 #define MAP_DARK_CAVE_INNER                          (87 | (24 << 8))
 #define MAP_VIOLET_CITY_POND                         (88 | (24 << 8))
-#define MAP_INNER_RUINS_OF_ALPH                      (89 | (24 << 8))
 
 // gMapGroup_IndoorDynamic
 
