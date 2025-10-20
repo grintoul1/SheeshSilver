@@ -220,15 +220,26 @@
 #define MAPSEC_TRAINER_HILL                 0xD4
 #define MAPSEC_DRACO_CHAMBER2               0xD5
 #define MAPSEC_CAVE_OF_SHOCK2               0xD6
-#define MAPSEC_NONE                         0xD7
+#define MAPSEC_PROF_ELMS_LAB                0xD7
+#define MAPSEC_INNER_DARK_CAVE              0xD8
+#define MAPSEC_VIOLET_CITY_POND             0xD9
+#define MAPSEC_INNER_RUINS_OF_ALPH          0xDA
+#define MAPSEC_INNER_UNION_CAVE             0xDB
+#define MAPSEC_OUTER_SLOWPOKE_WELL          0xDC
+#define MAPSEC_INNER_ILEX_FOREST            0xDD
+#define MAPSEC_BILLS_HOUSE                  0xDE
+#define MAPSEC_POKEATHLON_DOME              0xDF
+#define MAPSEC_LOWER_BURNED_TOWER           0xE0
+#define MAPSEC_RADIO_ROOM                   0xE1
+#define MAPSEC_NONE                         0xE2
 
 //ty_difficulty_challenges
-#define MAPSEC_SAFARI_ZONE_AREA1            0xD8
-#define MAPSEC_SAFARI_ZONE_AREA2            0xD9
-#define MAPSEC_SAFARI_ZONE_AREA3            0xDA
-#define MAPSEC_SAFARI_ZONE_AREA4            0xDB
-#define MAPSEC_SAFARI_ZONE_AREA5            0xDC
-#define MAPSEC_SAFARI_ZONE_AREA6            0xDD
+#define MAPSEC_SAFARI_ZONE_AREA1            0xE3
+#define MAPSEC_SAFARI_ZONE_AREA2            0xE4
+#define MAPSEC_SAFARI_ZONE_AREA3            0xE5
+#define MAPSEC_SAFARI_ZONE_AREA4            0xE6
+#define MAPSEC_SAFARI_ZONE_AREA5            0xE7
+#define MAPSEC_SAFARI_ZONE_AREA6            0xE8
 
 #define METLOC_SPECIAL_EGG                  0xFD
 #define METLOC_IN_GAME_TRADE                0xFE
