@@ -8760,6 +8760,16 @@
       "secondary_tileset": "gTileset_VioletCity",
       "border_filepath": "data/layouts/VioletCity_Pond/border.bin",
       "blockdata_filepath": "data/layouts/VioletCity_Pond/map.bin"
+    },
+    {
+      "id": "LAYOUT_ILEX_FOREST_INNER",
+      "name": "IlexForest_Inner_Layout",
+      "width": 28,
+      "height": 39,
+      "primary_tileset": "gTileset_Johto_South",
+      "secondary_tileset": "gTileset_IlexForest",
+      "border_filepath": "data/layouts/IlexForest_Inner/border.bin",
+      "blockdata_filepath": "data/layouts/IlexForest_Inner/map.bin"
     }
   ]
 }
