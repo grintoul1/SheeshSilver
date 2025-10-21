@@ -161,16 +161,16 @@ CeruleanCity_Gym_EventScript_GymGuyAfter::
 	end
 
 CeruleanCity_Gym_Text_GymStatue::
-    .string "CERULEAN POKéMON GYM\n"
+    .string "AZALEA POKéMON GYM\n"
     .string "LEADER: MISTY\p"
 	.string "WINNING TRAINERS:\n"
-	.string "BLUE, RED$"
+	.string "DEEZ, DOZE$"
 
 CeruleanCity_Gym_Text_GymStatuePlayerWon::
-    .string "CERULEAN POKéMON GYM\n"
+    .string "AZALEA POKéMON GYM\n"
     .string "LEADER: MISTY\p"
     .string "WINNING TRAINERS:\n"
-	.string "BLUE, RED, {PLAYER}$"
+	.string "DEEZ, DOZE, {PLAYER}$"
 
 CeruleanGym_Text_Note:
 	.string "Sorry, I'll be out for a while.\n"
@@ -186,21 +186,41 @@ CeruleanCity_Gym_EventScript_Misty::
 	goto_if_set FLAG_DEFEATED_CERULEAN_GYM, CeruleanCity_Gym_EventScript_Misty_Defeated
 	msgbox CeruleanGym_Text_MistyIntro, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_MISTY, CeruleanGym_Text_MistyWinLoss
-	message CeruleanGym_Text_ReceivedBadge
+	message AzaleaTown_Gym_Text_ReceivedHiveBadge
 	waitmessage
 	call Common_EventScript_PlayGymBadgeFanfare
-	setflag FLAG_BADGE10_GET
+	msgbox AzaleaTown_Gym_Text_HiveBadgeSpeechMisty, MSGBOX_DEFAULT
+	setflag FLAG_BADGE02_GET
 	setflag FLAG_DEFEATED_CERULEAN_GYM
 	addvar VAR_NUM_BADGES, 1
-	setvar VAR_0x8008, 10
+	setvar VAR_0x8008, 2
 	call Common_EventScript_SetGymTrainers
 	msgbox CeruleanGym_Text_MistyTm, MSGBOX_DEFAULT
 	giveitem ITEM_TM_WATER_PULSE
-	clearflag FLAG_HIDE_CAPE_MISTY
-	call_if_eq VAR_SUICUNE_ENCOUNTERS, 5, CeruleanCity_Gym_SetSuicuneScene
+	setvar VAR_AZALEA_TOWN_STATE, 5
+	closemessage
+	setflag FLAG_HIDE_AZALEA_TOWN_FARFETCHD
+	setflag FLAG_GET_HEADBUTT
+	clearflag FLAG_HIDE_ILEX_FOREST_APPRENTICE
+	clearflag FLAG_HIDE_ILEX_FOREST_FARFETCHD_1
 	closemessage
 	release
 	end
+
+AzaleaTown_Gym_Text_ReceivedHiveBadge:
+	.string "{PLAYER} received HIVEBADGE.$"
+
+AzaleaTown_Gym_Text_HiveBadgeSpeechMisty:
+	.string "Sorry. I lost my cool there. You know, if\n"
+	.string "I get to battle strong trainers like\l"
+	.string "you, then running this gym isn't so bad.\p"
+	.string "Do you know the benefits\n"
+	.string "of the HIVEBADGE?\p"
+	.string "If you have it, POKéMON up\n"
+	.string "to L30 will obey you,\l"
+	.string "even traded ones.\p"
+	.string "POKéMON that know CUT will be able\n"
+	.string "to use it outside of battle too.$"
 
 CeruleanCity_Gym_SetSuicuneScene::
 	setvar VAR_SUICUNE_ENCOUNTERS, 6
@@ -238,18 +258,23 @@ CeruleanGym_Text_Note1:
 	.string "too. GYM TRAINERS$"
 
 CeruleanGym_Text_MistyIntro:
-	.string "MISTY: I was expecting you, you\n"
-	.string "pest!\p"
-	.string "You may have a lot of JOHTO GYM\n"
-	.string "BADGES, but you'd better not\l"
-	.string "take me too lightly.\p"
-	.string "My WATER-type POKéMON are\n"
-	.string "tough!$"
+	.string "Let me guess. You're here for a badge?\n"
+	.string "It's true that I was asked to be the\l"
+	.string "new GYM LEADER here, but...\p"
+	.string "Ugh! They didn't say anything about all\n"
+	.string "the little pests in this place!\p"
+	.string "Bugs are one of the three most\n"
+	.string "disgusting things in the world!\p"
+	.string "Even after all the renovations to the\n"
+	.string "GYM, I always feel like there's one of\l"
+	.string "them lurking behind me...\p"
+	.string "That's it. You want to battle? Fine.\n"
+	.string "I'm going to take my anger out on you!$"
 
 CeruleanGym_Text_MistyWinLoss:
 	.string "MISTY: You really are good…\p"
 	.string "I'll admit that you are skilled…\p"
-	.string "Here you go. It's CASCADEBADGE.$"
+	.string "Here you go. It's the HIVEBADGE.$"
 
 CeruleanGym_Text_ReceivedBadge:
 	.string "{PLAYER} received CASCADEBADGE.$"
@@ -321,4 +346,7 @@ CeruleanGym_Text_GuideWin:
 	.string "great battle!$"
 
 CeruleanGym_Text_MistyTm:
-	.string "Here, take this too.$"
+	.string "Here, take this too.\n"
+	.string "It's much more elegant than Bugsy's\l" 
+	.string "U-Turn, so promise you'll use it, okay?$"
+

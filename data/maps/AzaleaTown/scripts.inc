@@ -434,9 +434,8 @@ AzaleaTown_Text_KurtsHouseSign:
 AzaleaTown_Text_GymSign:
 	.string "AZALEA TOWN\n"
 	.string "POKéMON GYM\p"
-	.string "LEADER: BUGSY\p"
-	.string "The Walking Bug POKéMON\n"
-	.string "Encyclopedia$"
+	.string "LEADER: MISTY\p"
+	.string "The Tomboyish Mermaid$"
 
 AzaleaTown_Text_SlowpokeWellSign:
 	.string "SLOWPOKE WELL\p"
