@@ -1,5 +1,6 @@
 .set LOCALID_VIOLETCITY_EARL, 4
-.set LOCALID_VIOLET_KIMONO, 31
+.set LOCALID_VIOLET_KIMONO, 30
+.set LOCALID_GYM_SAGE, 31
 
 VioletCity_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, VioletCity_OnFrame
@@ -14,7 +15,12 @@ VioletCity_OnFrame::
 
 VioletCity_OnTransition::
 	callnative SetTimeBasedEncounters
+	call_if_unset (TRAINER_FLAGS_START + TRAINER_LI), VioletCity_Set_MoveGymSage
 	end
+
+VioletCity_Set_MoveGymSage::
+	setobjectxyperm LOCALID_GYM_SAGE, 23, 37
+	return
 
 VioletCity_EventScript_Trigger::
 	@LOCAL FLAGHEAP
@@ -221,6 +227,20 @@ VioletCity_EventScript_Kimono_Girl::
 	release
 	end
 
+VioletCity_EventScript_GymSage::
+	lock
+	faceplayer
+	call_if_unset (TRAINER_FLAGS_START + TRAINER_LI), VioletCity_EventScript_GymSageTower
+	msgbox VioletCity_Text_GymSage_GymSageGym, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+VioletCity_EventScript_GymSageTower::
+	msgbox VioletCity_Text_GymSage_GymSageTower, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
 
 VioletCity_EventScript_ItemRareCandy::
 	finditem ITEM_RARE_CANDY
@@ -492,4 +512,23 @@ VioletCity_Text_Kimono_Girl3:
 VioletCity_Text_Kimono_Girl4:
 .string "I am counting on you.$"
 
+VioletCity_Text_GymSage_GymSageGym:
+.string "Ah, welcome back. I see you managed to\n"
+.string "best SAGE LI in a battle. Wonderful!\p"
+.string "Make sure you bring that same energy\n"
+.string "when you're up against FALKNER.\l"
+.string "He's not one to hold back.$"
 
+VioletCity_Text_GymSage_GymSageTower:
+.string "Looking for this city's GYM LEADER,\n"
+.string "FALKNER? I'm afraid he's out at the\l"
+.string "moment.\p"
+.string "While you wait, why not pay a visit to\n"
+.string "SPROUT TOWER? You might catch a\p"
+.string "POKéMON there that could aid you in\n"
+.string "your GYM challenge.\p"
+.string "What's that? 'Bellsprout isn't good\n"
+.string "against Flying POKéMON?'\p"
+.string "...\p"
+.string "The youth of today are sorely lacking\n"
+.string "in virtue. How sad...$"
