@@ -1,28 +1,16 @@
 .set LOCALID_AZALEA_TOWN_KURT_GS, 18
-.set LOCALID_AZALEA_TOWN_SILVER, 6
 
 AzaleaTown_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, AzaleaTown_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, AzaleaTown_OnFrame
 	.byte 0
 
-AzaleaTown_OnTransition::
-	goto_if_eq VAR_AZALEA_TOWN_STATE, 5, AzaleaTown_MapScript_Hide_Silver
-	end
-	
 AzaleaTown_OnFrame::
 	map_script_2 VAR_AZALEA_TOWN_STATE, 8, AzaleaTown_EventScript_GSBall
 	.2byte 0
 
-AzaleaTown_MapScript_Hide_Silver:
-	setflag FLAG_HIDE_AZALEA_TOWN_SILVER
-	removeobject LOCALID_AZALEA_TOWN_SILVER
-	end
-
 AzaleaTown_EventScript_Trigger:: @flagheap
 	setflag FLAG_VISITED_AZALEA_TOWN
 	setflag FLAG_HIDE_AZALEA_TOWN_SLOWPOKE
-	setflag FLAG_HIDE_AZALEA_TOWN_SILVER
 	setflag FLAG_HIDE_KURT_2
 	setflag FLAG_HIDE_ILEX_FOREST_APPRENTICE
 	setflag FLAG_HIDE_ILEX_FOREST_MASTER
@@ -152,74 +140,6 @@ AzaleaTown_EventScript_AzaleaSign::
 	release
 	end
 
-AzaleaTown_EventScript_SilverTriggerTop::
-	lock
-	clearflag FLAG_HIDE_AZALEA_TOWN_SILVER
-	addobject LOCALID_AZALEA_TOWN_SILVER
-	playbgm MUS_HG_ENCOUNTER_RIVAL, TRUE
-	applymovement LOCALID_AZALEA_TOWN_SILVER, AzaleaTown_Movement_Silver_EnterTop
-	waitmovement 0
-	turnobject OBJ_EVENT_ID_PLAYER, DIR_EAST
-	msgbox AzaleaTown_Text_RivalBefore, MSGBOX_DEFAULT
-	closemessage
-	call_if_eq VAR_STARTER_MON, 0, AzaleaTown_Silver_Battle_Cyndaquil
-	call_if_eq VAR_STARTER_MON, 1, AzaleaTown_Silver_Battle_Totodile
-	call_if_eq VAR_STARTER_MON, 2, AzaleaTown_Silver_Battle_Chikorita
-	msgbox AzaleaTown_Text_RivalAfter, MSGBOX_DEFAULT
-	closemessage
-	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Movement_Player_LeaveTop
-	waitmovement 0
-	applymovement LOCALID_AZALEA_TOWN_SILVER, AzaleaTown_Movement_Silver_LeaveTop
-	waitmovement 0
-	playse SE_EXIT
-	setflag FLAG_HIDE_AZALEA_TOWN_SILVER
-	removeobject LOCALID_AZALEA_TOWN_SILVER
-	setvar VAR_AZALEA_TOWN_STATE, 6
-	fadedefaultbgm
-	release
-	end
-
-AzaleaTown_EventScript_SilverTriggerBot::
-	lock
-	clearflag FLAG_HIDE_AZALEA_TOWN_SILVER
-	addobject LOCALID_AZALEA_TOWN_SILVER
-	playbgm MUS_HG_ENCOUNTER_RIVAL, TRUE
-	applymovement LOCALID_AZALEA_TOWN_SILVER, AzaleaTown_Movement_Silver_EnterBot
-	waitmovement 0
-	turnobject OBJ_EVENT_ID_PLAYER, DIR_EAST
-	msgbox AzaleaTown_Text_RivalBefore, MSGBOX_DEFAULT
-	closemessage
-	call_if_eq VAR_STARTER_MON, 0, AzaleaTown_Silver_Battle_Cyndaquil
-	call_if_eq VAR_STARTER_MON, 1, AzaleaTown_Silver_Battle_Totodile
-	call_if_eq VAR_STARTER_MON, 2, AzaleaTown_Silver_Battle_Chikorita
-	playbgm MUS_HG_RIVAL_EXIT, TRUE
-	msgbox AzaleaTown_Text_RivalAfter, MSGBOX_DEFAULT
-	closemessage
-	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Movement_Player_LeaveBot
-	waitmovement 0
-	applymovement LOCALID_AZALEA_TOWN_SILVER, AzaleaTown_Movement_Silver_LeaveBot
-	waitmovement 0
-	playse SE_EXIT
-	setflag FLAG_HIDE_AZALEA_TOWN_SILVER
-	removeobject LOCALID_AZALEA_TOWN_SILVER
-	setvar VAR_AZALEA_TOWN_STATE, 6
-	fadedefaultbgm
-	release
-	end
-
-AzaleaTown_Silver_Battle_Cyndaquil::
-	trainerbattle_no_intro TRAINER_RIVAL_CYNDAQUIL_2, AzaleaTown_Text_RivalWin
-	return
-
-AzaleaTown_Silver_Battle_Totodile::
-	trainerbattle_no_intro TRAINER_RIVAL_TOTODILE_2, AzaleaTown_Text_RivalWin
-	return
-
-AzaleaTown_Silver_Battle_Chikorita::
-	trainerbattle_no_intro TRAINER_RIVAL_CHIKORITA_2, AzaleaTown_Text_RivalWin
-	return
-
-
 AzaleaTown_EventScript_GSBall::
 	lock
 	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Movement_PlayerGSBall
@@ -262,56 +182,6 @@ AzaleaTown_EventScript_GSBall::
 	release
 	end
 
-AzaleaTown_Movement_Silver_EnterTop:
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	step_end
-
-AzaleaTown_Movement_Silver_EnterBot:
-	walk_fast_down
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	step_end
-
-AzaleaTown_Movement_Silver_LeaveTop:
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	step_end
-
-AzaleaTown_Movement_Silver_LeaveBot:
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_up
-	walk_fast_left
-	step_end
-
-AzaleaTown_Movement_Player_LeaveTop:
-	lock_facing_direction
-	walk_fast_down
-	unlock_facing_direction
-	face_up
-	step_end
-
-AzaleaTown_Movement_Player_LeaveBot:
-	lock_facing_direction
-	walk_fast_up
-	unlock_facing_direction
-	face_down
-	step_end
-
 AzaleaTown_Movement_Kurt1:
 	walk_down
 	step_end
@@ -343,33 +213,6 @@ AzaleaTown_Movement_KurtLeave:
 	walk_up
 	walk_up
 	step_end
-
-AzaleaTown_Text_RivalBefore:
-	.string "…Tell me something.\p"
-	.string "Is it true that TEAM ROCKET\n"
-	.string "has returned?\p"
-	.string "What? You beat them? Hah! Quit\n"
-	.string "lying.\p"
-	.string "You're not joking?\n"
-	.string "Then let's see how good you are.$"
-
-AzaleaTown_Text_RivalWin:
-	.string "…Humph! Useless POKéMON!\p"
-	.string "Listen, you. You only won because\n"
-	.string "my POKéMON were weak.$"
-
-AzaleaTown_Text_RivalAfter:
-	.string "I hate the weak.\p"
-	.string "POKéMON, trainers. It doesn't\n"
-	.string "matter who or what.\p"
-	.string "I'm going to be strong and wipe\n"
-	.string "out the weak.\p"
-	.string "That goes for TEAM ROCKET too.\p"
-	.string "They act big and tough in a group.\p"
-	.string "But get them alone, and they're weak.\n"
-	.string "I hate them all.\p"
-	.string "You stay out of my way. A weakling\n"
-	.string "like you is only a distraction.$"
 
 AzaleaTown_Text_RivalLoss:
 	.string "…Humph! I knew you were lying.$"

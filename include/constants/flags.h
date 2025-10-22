@@ -1043,11 +1043,13 @@
 #define FLAG_HIDE_SSAQUA_1F_GRANDPA                                 0x3E0
 #define FLAG_HIDE_SSAQUA_ROOM_SSE_GRANDDAUGHTER                     0x3E1
 #define FLAG_HIDE_SSAQUA_SAILOR                                     0x3E2
-#define FLAG_HIDE_SSAQUA_CAPTAINS_ROOM_GRANDDAUGHTER                0x3E3
-#define FLAG_HIDE_SOOTOPOLIS_CITY_RAYQUAZA                          0x3E4//unused
-#define FLAG_HIDE_SOOTOPOLIS_CITY_KYOGRE                            0x3E5//unused
-#define FLAG_HIDE_SOOTOPOLIS_CITY_GROUDON                           0x3E6//unused
-#define FLAG_HIDE_RUSTBORO_CITY_POKEMON_SCHOOL_SCOTT                0x3E7//unused
+#define FLAG_HIDE_GOLDENROD_CITY_SILVER                             0x3E3
+#define FLAG_HIDE_SSAQUA_CAPTAINS_ROOM_GRANDDAUGHTER                0x3E4
+#define FLAG_HIDE_SOOTOPOLIS_CITY_RAYQUAZA                          0x3E5//unused
+#define FLAG_HIDE_SOOTOPOLIS_CITY_KYOGRE                            0x3E6//unused
+#define FLAG_HIDE_SOOTOPOLIS_CITY_GROUDON                           0x3E7//unused
+#define FLAG_HIDE_RUSTBORO_CITY_POKEMON_SCHOOL_SCOTT                0x3E8//unused
+
 
 // Item Ball Flags 
 #define FLAG_ITEM_GARBAGEFLAG                                       0x3E8    //HnS ItemFlags Block 2

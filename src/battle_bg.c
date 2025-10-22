@@ -1049,6 +1049,22 @@ void DrawMainBattleBackground(void)
                 }
                 return;
             }
+            else if ((gTrainerBattleOpponent_A == TRAINER_RIVAL_CYNDAQUIL_2) || (gTrainerBattleOpponent_A == TRAINER_RIVAL_TOTODILE_2) || (gTrainerBattleOpponent_A == TRAINER_RIVAL_CHIKORITA_2))
+            {
+                if (gSaveBlock2Ptr->optionsNewBackgrounds == 0)
+                {
+                    LZDecompressVram(gBattleTerrainTiles_Stadium_2, (void *)(BG_CHAR_ADDR(2)));
+                    LZDecompressVram(gBattleTerrainTilemap_Stadium_2, (void *)(BG_SCREEN_ADDR(26)));
+                    LoadCompressedPalette(gBattleTerrainPalette_StadiumLeader, BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
+                }
+                else
+                {
+                    LZDecompressVram(gBattleTerrainTiles_Stadium_2, (void *)(BG_CHAR_ADDR(2)));
+                    LZDecompressVram(gBattleTerrainTilemap_Stadium_2, (void *)(BG_SCREEN_ADDR(26)));
+                    LoadCompressedPalette(gBattleTerrainPalette_StadiumLeader, BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
+                }
+                return;
+            }
             else if (trainerClass == TRAINER_CLASS_PKMN_TRAINER_1)
             {
                 if (gSaveBlock2Ptr->optionsNewBackgrounds == 0)

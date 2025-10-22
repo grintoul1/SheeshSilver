@@ -1,7 +1,18 @@
 .set LOCALID_GOLDENROD_ROCKET_SCOUT, 11
+.set LOCALID_GOLDENROD_CITY_SILVER, 35
 
 GoldenrodCity_MapScripts::
 	.byte 0
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, GoldenrodCity_OnFrame
+
+GoldenrodCity_OnFrame::
+goto_if_eq VAR_GOLDENROD_SILVER_STATE, 1, GoldenrodCity_MapScript_Hide_Silver
+	end
+
+GoldenrodCity_MapScript_Hide_Silver:
+	setflag FLAG_HIDE_GOLDENROD_CITY_SILVER
+	removeobject LOCALID_GOLDENROD_CITY_SILVER
+	end
 
 GoldenrodCity_EventScript_Trigger:: @flagheap
 	call_if_unset FLAG_SHOWN_ELM_TOGEPI, GoldenrodCity_Elm_Togepi_Call
@@ -13,6 +24,7 @@ GoldenrodCity_EventScript_Trigger:: @flagheap
 	setflag FLAG_HIDE_ROCKET_GOLDENROD_RADIOTOWER_1
 	setflag FLAG_HIDE_GOLDENROD_RADIOTOWER_PETREL
 	setflag FLAG_HIDE_GOLDENROD_RADIOTOWER_DIRECTOR_2
+	setflag FLAG_HIDE_GOLDENROD_CITY_SILVER
 	
 	clearflag FLAG_HIDE_GOLDENROD_BEAUTY
 	clearflag FLAG_HIDE_GOLDENROD_ROCKET_SCOUT
@@ -45,8 +57,128 @@ GoldenrodCity_EventScript_Trigger:: @flagheap
 	setvar VAR_TRAIN, 0
 	setvar VAR_ELEVATOR, 0
 	setvar VAR_GOLDENROD_CITY_STATE, 1
+	setvar VAR_GOLDENROD_SILVER_STATE, 1
 	release
 	end
+
+GoldenrodCity_Trigger_Silver::
+	lockall
+	opendoor 39, 40
+	waitdooranim
+	delay 10
+	clearflag FLAG_HIDE_GOLDENROD_CITY_SILVER
+	addobject LOCALID_GOLDENROD_CITY_SILVER
+	playbgm MUS_HG_ENCOUNTER_RIVAL, TRUE
+	playse SE_BANG
+	applymovement LOCALID_GOLDENROD_CITY_SILVER, GoldenrodCity_Movement_Silver1
+	applymovement OBJ_EVENT_ID_PLAYER, EcruteakCity_Movement_Silver1
+	message GoldenrodCity_Text_Silver1
+
+	waitmovement OBJ_EVENT_ID_PLAYER
+	waitmovement LOCALID_GOLDENROD_CITY_SILVER
+	turnobject OBJ_EVENT_ID_PLAYER, DIR_NORTH
+	closedoor 39, 40
+	waitdooranim
+	msgbox GoldenrodCity_Text_Silver2, MSGBOX_DEFAULT
+	closemessage
+	playse SE_PIN
+	applymovement LOCALID_GOLDENROD_CITY_SILVER, Common_Movement_ExclamationMark
+	delay 60
+	turnobject LOCALID_GOLDENROD_CITY_SILVER, DIR_SOUTH
+	msgbox GoldenrodCity_Text_Silver3, MSGBOX_DEFAULT
+	closemessage
+
+	call_if_eq VAR_STARTER_MON, 0, GoldenrodCity_Silver_Battle_Cyndaquil
+	call_if_eq VAR_STARTER_MON, 1, GoldenrodCity_Silver_Battle_Totodile
+	call_if_eq VAR_STARTER_MON, 2, GoldenrodCity_Silver_Battle_Chikorita
+	msgbox GoldenrodCity_Text_RivalAfter, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_GOLDENROD_CITY_SILVER, GoldenrodCity_Movement_Silver_Leave
+	waitmovement 0
+	setflag FLAG_HIDE_GOLDENROD_CITY_SILVER
+	removeobject LOCALID_GOLDENROD_CITY_SILVER
+	setvar VAR_GOLDENROD_SILVER_STATE, 2
+	fadedefaultbgm
+	release
+	end
+
+GoldenrodCity_Silver_Battle_Cyndaquil::
+	trainerbattle_no_intro TRAINER_RIVAL_CYNDAQUIL_2, GoldenrodCity_Text_RivalWin
+	return
+
+GoldenrodCity_Silver_Battle_Totodile::
+	trainerbattle_no_intro TRAINER_RIVAL_TOTODILE_2, GoldenrodCity_Text_RivalWin
+	return
+
+GoldenrodCity_Silver_Battle_Chikorita::
+	trainerbattle_no_intro TRAINER_RIVAL_CHIKORITA_2, GoldenrodCity_Text_RivalWin
+	return
+
+
+GoldenrodCity_Movement_Silver1:
+	delay_16
+	lock_facing_direction
+	walk_down
+	unlock_facing_direction
+	step_end
+
+GoldenrodCity_Movement_Silver_Leave:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+GoldenrodCity_Text_Silver1:
+	.string "Bump!$"
+
+GoldenrodCity_Text_Silver2:
+	.string "SILVER: Stupid receptionist and her\n"
+	.string "stupid quiz...\p"
+	.string "How am I supposed to know who this\n"
+	.string "'Kurt' guy is without a last name?\p"
+	.string "And why is she asking a child about\n"
+	.string "what appears on some slot machines?$"
+
+GoldenrodCity_Text_Silver3:
+	.string "SILVER: Oh, it's you.\p"
+	.string "...\p"
+	.string "Yeah, well, I didn't want that radio card\n"
+	.string "anyway.\p"
+	.string "If I couldn't get it right, there's no\n"
+	.string "way they'd give one to an idiot like you.\p"
+	.string "More importantly...\p"
+	.string "Is it true that TEAM ROCKET\n"
+	.string "has returned?\p"
+	.string "What? You beat them? Hah! Quit\n"
+	.string "lying.\p"
+	.string "You're not joking?\n"
+	.string "Then let's see how good you are.$"
+
+GoldenrodCity_Text_RivalWin:
+	.string "…Humph! Useless POKéMON!\p"
+	.string "Listen, you. You only won because\n"
+	.string "my POKéMON were weak.$"
+
+GoldenrodCity_Text_RivalAfter:
+	.string "I hate the weak.\p"
+	.string "POKéMON, trainers. It doesn't\n"
+	.string "matter who or what.\p"
+	.string "I'm going to be strong and wipe\n"
+	.string "out the weak.\p"
+	.string "That goes for TEAM ROCKET too.\p"
+	.string "They act big and tough in a group.\p"
+	.string "But get them alone, and they're weak.\n"
+	.string "I hate them all.\p"
+	.string "You stay out of my way. A weakling\n"
+	.string "like you is only a distraction.$"
+
+GoldenrodCity_Text_RivalLoss:
+	.string "…Humph! I knew you were lying.$"
 
 GoldenrodCity_Trigger_Music::
 	goto_if_lt VAR_GOLDENROD_CITY_STATE, 6, GoldenrodCity_Trigger_MusicNotYet
