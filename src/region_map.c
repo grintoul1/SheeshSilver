@@ -179,6 +179,7 @@ const struct RegionMapLocation gRegionMapEntries_Johto[] = {
     [MAPSEC_WELL_DEPTHS] = { 0, 0, 1, 1, sMapName_WELL_DEPTHS},
     [MAPSEC_INNER_ILEX_FOREST] = { 0, 0, 1, 1, sMapName_INNER_ILEX_FOREST},
     [MAPSEC_HIDDEN_GROVE] = { 0, 0, 1, 1, sMapName_HIDDEN_GROVE},
+    [MAPSEC_BILLS_HOUSE] = { 0, 0, 1, 1, sMapName_BILLS_HOUSE},
 };
 
 

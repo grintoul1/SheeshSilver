@@ -3,7 +3,7 @@
   "name": "GoldenrodCity_BillsHouse",
   "layout": "LAYOUT_GOLDENROD_CITY_BILLS_HOUSE",
   "music": "MUS_HG_GOLDENROD",
-  "region_map_section": "MAPSEC_GOLDENROD_CITY",
+  "region_map_section": "MAPSEC_BILLS_HOUSE",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_INDOOR",
