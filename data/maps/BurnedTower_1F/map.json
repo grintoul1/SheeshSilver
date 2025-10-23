@@ -16,10 +16,10 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_EUSINE",
-      "x": 15,
-      "y": 19,
+      "x": 18,
+      "y": 12,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -29,8 +29,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_MORTY",
-      "x": 9,
-      "y": 20,
+      "x": 16,
+      "y": 11,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 0,
@@ -42,15 +42,15 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SILVER",
-      "x": 18,
-      "y": 12,
+      "x": 15,
+      "y": 19,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "BurnedTower_1F_EventScript_MeetSilver",
       "flag": "FLAG_HIDE_BURNED_TOWER_NPCS"
     },
     {
@@ -228,7 +228,7 @@
       "elevation": 0,
       "var": "VAR_ECRUTEAK_CITY_STATE",
       "var_value": "2",
-      "script": "BurnedTower_1F_EventScript_Silver"
+      "script": "NULL"
     }
   ],
   "bg_events": [
