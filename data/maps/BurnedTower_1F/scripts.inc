@@ -2,6 +2,8 @@
 .set LOCALID_BURNED_TOWER_EUSINE, 1
 .set LOCALID_BURNED_TOWER_MORTY, 2
 
+
+
 BurnedTower_1F_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, BurnedTower_1F_OnLoad
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, BurnedTower_1F_OnFrame
@@ -43,6 +45,10 @@ BurnedTower_1F_EventScript_MeetSilver::
 	playse SE_EXIT
 	fadedefaultbgm
 	setvar VAR_ECRUTEAK_CITY_STATE, 2
+	setflag FLAG_HIDE_BURNED_TOWER_NPCS
+	setflag FLAG_HIDE_BURNED_TOWER_SILVER
+	removeobject LOCALID_BURNED_TOWER_SILVER
+	clearflag FLAG_HIDE_BURNED_TOWER_NPCS
 	release
 	end
 
@@ -75,6 +81,79 @@ BurnedTower_1FSilverIntroText:
 	.string "And when I do, I'm getting my revenge.\n"
 	.string "You stay out of my way until then.$"
 
+BurnedTower_1F_EventScript_Eusine::
+	lock
+	playse SE_PIN
+	applymovement LOCALID_BURNED_TOWER_EUSINE, Common_Movement_ExclamationMark
+	delay 60
+	playbgm MUS_HG_EUSINE, TRUE
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkRight1
+	applymovement LOCALID_BURNED_TOWER_EUSINE, Common_Movement_WalkLeft1
+	waitmovement 0
+	waitmovement 0
+	msgbox BurnedTower_1FEusineIntroText, MSGBOX_DEFAULT
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
+	applymovement LOCALID_BURNED_TOWER_MORTY, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	waitmovement 0
+	msgbox BurnedTower_1FMortyIntroText, MSGBOX_DEFAULT
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
+	applymovement LOCALID_BURNED_TOWER_EUSINE, Common_Movement_WalkInPlaceLeft
+	waitmovement 0
+	waitmovement 0
+	msgbox BurnedTower_1FEusineIntroText2, MSGBOX_DEFAULT
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
+	applymovement LOCALID_BURNED_TOWER_MORTY, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	waitmovement 0
+	msgbox BurnedTower_1FMortyIntroText2, MSGBOX_DEFAULT
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
+	applymovement LOCALID_BURNED_TOWER_EUSINE, Common_Movement_WalkInPlaceLeft
+	waitmovement 0
+	waitmovement 0
+	msgbox BurnedTower_1FEusineIntroText3, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_EUSINE, BurnedTower_1FEusineBeatenText
+	msgbox BurnedTowerEusine_AfterText1, MSGBOX_DEFAULT
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
+	applymovement LOCALID_BURNED_TOWER_MORTY, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	waitmovement 0
+	msgbox BurnedTower_1FMortyBeforeText, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_MORTY_1, MortyWinLossText2
+	msgbox BurnedTower_1FMortyAfterText, MSGBOX_DEFAULT
+	closemessage
+	setvar VAR_0x8004, 1  @ vertical pan
+	setvar VAR_0x8005, 1  @ horizontal pan
+	setvar VAR_0x8006, 20  @ num shakes
+	setvar VAR_0x8007, 6  @ shake delay
+	special ShakeCamera
+	waitstate
+	playse SE_CLICK
+	setmetatile 16, 12, 0x37E, FALSE
+	special DrawWholeMapView
+	waitse
+	delay 60
+	special SpawnCameraObject
+	removeobject OBJ_EVENT_ID_PLAYER
+	playse SE_FALL
+	delay 60
+	playse SE_PIN
+	applymovement LOCALID_BURNED_TOWER_EUSINE, Common_Movement_ExclamationMark
+	applymovement LOCALID_BURNED_TOWER_MORTY, Common_Movement_ExclamationMark
+	delay 30
+	delay 30
+	msgbox BurnedTowerEusine_AfterText2, MSGBOX_AUTOCLOSE
+	waitmessage
+	warphole MAP_BURNED_TOWER_B1F
+	setvar VAR_ECRUTEAK_CITY_STATE, 3
+	release
+	end
+
 BurnedTower_1FEusineIntroText:
 	.string "EUSINE: My name's EUSINE.\p"
 	.string "I'm on the trail of a POKéMON\n"
@@ -83,8 +162,75 @@ BurnedTower_1FEusineIntroText:
 	.string "{PLAYER}? Glad to meet you!\p"
 	.string "I heard SUICUNE might be in\n"
 	.string "this BURNED TOWER, so I came\l"
-	.string "to check it out.\p"
+	.string "to check it out with my friend here,\l"
+	.string "MORTY.\p"
 	.string "But where exactly could it be?$"
+
+BurnedTower_1FMortyIntroText:
+	.string "MORTY: As EUSINE says, my name is\n"
+	.string "MORTY. I'm a trainer, just like you.\p"
+	.string "It's said that legendary POKéMON will\n"
+	.string "appear to the truly powerful trainers.\p"
+	.string "Then again...\p"
+	.string "Does the fact that the legendary\n"
+	.string "POKéMON haven't appeared yet mean\l"
+	.string "that we are not worthy of their\l"
+	.string "respect...?$"
+
+BurnedTower_1FEusineIntroText2:
+	.string "EUSINE: Maybe what we need is a way to\n"
+	.string "demonstrate our skill to them.\p"
+	.string "Say, {PLAYER}, you're a trainer, aren't\n"
+	.string "you?\p"
+	.string "Why don't we have a battle to see who is\n"
+	.string "the most deserving to meet SUICUNE out\l"
+	.string "of the three of us?\p"
+	.string "Let's fight two on one.\p"
+	.string "We'll only use three POKéMON each to\n"
+	.string "make things even, of course.$"
+
+BurnedTower_1FMortyIntroText2:
+	.string "MORTY: I would say this seems unfair,\n"
+	.string "but...\p"
+	.string "That look in your eye tells me there's\n"
+	.string "something different about you.\l"
+	.string "How intriguing.$"
+
+BurnedTower_1FEusineIntroText3:
+	.string "EUSINE: Get ready, {PLAYER}!\n"
+	.string "When it comes to anything involving\l"
+	.string "SUICUNE, I won't hold back!$"
+
+BurnedTower_1FEusineBeatenText:
+	.string "I hate to admit it, but you win.$"
+
+BurnedTowerEusine_AfterText1:
+	.string "EUSINE: Whew...\p"
+	.string "Even with a full team behind me, I'm not\n"
+	.string "sure I could beat you.$"
+
+BurnedTower_1FMortyBeforeText:
+	.string "MORTY: Impressive. EUSINE is a skilled\n"
+	.string "trainer, yet you still look as though\l"
+	.string "you have something more to prove.\p"
+	.string "Very well.\p"
+	.string "In that case, allow me to see your\n"
+	.string "abilities for myself!$"
+
+BurnedTower_1FMortyAfterText:
+	.string "MORTY: Both of us fighting together,\n"
+	.string "and we still lost...\p"
+	.string "What can this mean?$"
+
+MortyWinLossText2:
+	.string "So my eyes didn't deceive me...\p"
+	.string "You really are strong.$"
+
+BurnedTowerEusine_AfterText2:
+	.string "EUSINE: {PLAYER}!\p"
+	.string "Are you all right!?\p"
+	.string "Stay right where you are!\n"
+	.string "We're coming to help you!$"
 
 BurnedTower_1F_EventScript_Item_HpUp::
 	finditem ITEM_HP_UP
@@ -92,22 +238,6 @@ BurnedTower_1F_EventScript_Item_HpUp::
 
 BurnedTower_1F_EventScript_Item_Ether::
 	finditem ITEM_ETHER
-	end
-
-BurnedTower_1F_EventScript_Eusine::
-	lock
-	faceplayer
-	msgbox BurnedTower_1FEusineText, MSGBOX_DEFAULT
-	closemessage
-	release
-	end
-
-BurnedTower_1F_EventScript_Morty::
-	lock
-	faceplayer
-	msgbox BurnedTower_1FMortyText, MSGBOX_DEFAULT
-	closemessage
-	release
 	end
 
 BurnedTower_1FEusineText:

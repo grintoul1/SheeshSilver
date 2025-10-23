@@ -1049,6 +1049,7 @@
 #define FLAG_HIDE_SOOTOPOLIS_CITY_KYOGRE                            0x3E6//unused
 #define FLAG_HIDE_SOOTOPOLIS_CITY_GROUDON                           0x3E7//unused
 #define FLAG_HIDE_RUSTBORO_CITY_POKEMON_SCHOOL_SCOTT                0x3E8//unused
+#define FLAG_HIDE_BURNED_TOWER_SILVER                               0x3E9
 
 
 // Item Ball Flags 
