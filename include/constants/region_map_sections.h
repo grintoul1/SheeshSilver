@@ -111,7 +111,7 @@
 #define MAPSEC_WELL_DEPTHS       0x68
 #define MAPSEC_INNER_ILEX_FOREST       0x69
 #define MAPSEC_BILLS_HOUSE       0x6A
-#define MAPSEC_POKEATHLON_DOME       0x6B
+#define MAPSEC_HIDDEN_GROVE       0x6B
 #define MAPSEC_LOWER_BURNED_TOWER       0x6C
 #define MAPSEC_RADIO_ROOM       0x6D
 

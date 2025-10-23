@@ -1994,3 +1994,5 @@ Common_EventScript_LegendaryFlewAway::
 	.include "data/maps/VioletCity_Pond/scripts.inc"
 
 	.include "data/maps/IlexForest_Inner/scripts.inc"
+
+	.include "data/maps/HiddenGrove/scripts.inc"

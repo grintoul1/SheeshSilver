@@ -8770,6 +8770,16 @@
       "secondary_tileset": "gTileset_IlexForest",
       "border_filepath": "data/layouts/IlexForest_Inner/border.bin",
       "blockdata_filepath": "data/layouts/IlexForest_Inner/map.bin"
+    },
+    {
+      "id": "LAYOUT_HIDDEN_GROVE",
+      "name": "HiddenGrove_Layout",
+      "width": 30,
+      "height": 32,
+      "primary_tileset": "gTileset_Johto_South",
+      "secondary_tileset": "gTileset_IlexForest",
+      "border_filepath": "data/layouts/HiddenGrove/border.bin",
+      "blockdata_filepath": "data/layouts/HiddenGrove/map.bin"
     }
   ]
 }
