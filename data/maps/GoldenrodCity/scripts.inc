@@ -1,5 +1,7 @@
 .set LOCALID_GOLDENROD_ROCKET_SCOUT, 11
 .set LOCALID_GOLDENROD_CITY_SILVER, 35
+.set LOCALID_GOLDENROD_CITY_LITTLEGIRL, 36
+.set LOCALID_GOLDENROD_CITY_AZURILL, 37
 
 GoldenrodCity_MapScripts::
 	.byte 0
@@ -50,6 +52,8 @@ GoldenrodCity_EventScript_Trigger:: @flagheap
 	clearflag FLAG_GOT_MARY_BRIGHT_POWDER
 	clearflag FLAG_GOT_QUICK_CLAW
 	clearflag FLAG_GOT_MAGNET
+	clearflag FLAG_HIDE_GOLDENROD_CITY_LITTLEGIRL
+	clearflag FLAG_HIDE_GOLDENROD_CITY_AZURILL
 
 	setvar VAR_BUG_CONTEST_STATE, 0
 	setvar VAR_KENYA, 0
@@ -71,8 +75,7 @@ GoldenrodCity_Trigger_Silver::
 	playbgm MUS_HG_ENCOUNTER_RIVAL, TRUE
 	playse SE_BANG
 	applymovement LOCALID_GOLDENROD_CITY_SILVER, GoldenrodCity_Movement_Silver1
-	applymovement OBJ_EVENT_ID_PLAYER, EcruteakCity_Movement_Silver1
-	message GoldenrodCity_Text_Silver1
+	applymovement OBJ_EVENT_ID_PLAYER, GoldenrodCity_Movement_Player1
 
 	waitmovement OBJ_EVENT_ID_PLAYER
 	waitmovement LOCALID_GOLDENROD_CITY_SILVER
@@ -122,6 +125,14 @@ GoldenrodCity_Movement_Silver1:
 	unlock_facing_direction
 	step_end
 
+GoldenrodCity_Movement_Player1:
+	delay_16
+	face_up
+	lock_facing_direction
+	walk_down
+	unlock_facing_direction
+	step_end
+
 GoldenrodCity_Movement_Silver_Leave:
 	walk_fast_right
 	walk_fast_right
@@ -147,7 +158,7 @@ GoldenrodCity_Text_Silver2:
 GoldenrodCity_Text_Silver3:
 	.string "SILVER: Oh, it's you.\p"
 	.string "...\p"
-	.string "Yeah, well, I didn't want that radio card\n"
+	.string "Yeah, well, I didn't want that RADIO\n"
 	.string "anyway.\p"
 	.string "If I couldn't get it right, there's no\n"
 	.string "way they'd give one to an idiot like you.\p"
@@ -415,6 +426,38 @@ GoldenrodCity_Text_Beauty:
 	.string "Our leader WHITNEY is not here\n"
 	.string "right now. She might be at the\l"
 	.string "RADIO TOWER.$"
+
+GoldenrodCity_EventScript_LittleGirl::
+	lock
+	faceplayer
+	msgbox GoldenrodCity_Text_LittleGirl, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_GOLDENROD_CITY_LITTLEGIRL, GoldenrodCity_LittleGirl_MovementFaceLeft
+	waitmovement 0
+	release
+	end
+
+GoldenrodCity_Text_LittleGirl:
+	.string "Yo, check this out!\p"
+	.string "Whenever I play music with my POKéGEAR,\n"
+	.string "my Azurill starts dancing!\p"
+	.string "Maybe if you get a RADIO, yours will\n"
+	.string "too!$"
+
+GoldenrodCity_LittleGirl_MovementFaceLeft:
+	face_left
+	step_end
+
+GoldenrodCity_EventScript_Azurill::
+	lock
+	faceplayer
+	msgbox GoldenrodCity_Text_Azurill, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+GoldenrodCity_Text_Azurill:
+	.string "Azu! Azurill!$"
 
 GoldenrodCity_Text_Woman:
 	.string "I used to train in WHITNEY's GYM,\n"
