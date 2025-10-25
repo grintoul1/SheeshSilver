@@ -122,7 +122,7 @@ CeruleanCity_Gym_Movement_GruntLeave:
 
 CeruleanCity_Gym_EventScript_Statue::
 	lockall
-	goto_if_set FLAG_BADGE10_GET, CeruleanCity_Gym_EventScript_GymStatuePostVictory
+	goto_if_set FLAG_BADGE02_GET, CeruleanCity_Gym_EventScript_GymStatuePostVictory
 	msgbox CeruleanCity_Gym_Text_GymStatue
 	releaseall
 	end
@@ -152,7 +152,7 @@ CeruleanGym_EventScript_Parker::
 	end
 
 CeruleanCity_Gym_EventScript_GymGuy::
-	goto_if_set FLAG_DEFEATED_CERULEAN_GYM, CeruleanCity_Gym_EventScript_GymGuyAfter
+	goto_if_set FLAG_DEFEATED_AZALEA_TOWN_GYM, CeruleanCity_Gym_EventScript_GymGuyAfter
 	msgbox CeruleanGym_Text_GuideIntro, MSGBOX_NPC
 	end
 
@@ -183,7 +183,7 @@ CeruleanGym_Text_Note:
 CeruleanCity_Gym_EventScript_Misty::
 	lock
 	faceplayer
-	goto_if_set FLAG_DEFEATED_CERULEAN_GYM, CeruleanCity_Gym_EventScript_Misty_Defeated
+	goto_if_set FLAG_DEFEATED_AZALEA_TOWN_GYM, CeruleanCity_Gym_EventScript_Misty_Defeated
 	msgbox CeruleanGym_Text_MistyIntro, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_MISTY, CeruleanGym_Text_MistyWinLoss
 	message AzaleaTown_Gym_Text_ReceivedHiveBadge
@@ -191,7 +191,7 @@ CeruleanCity_Gym_EventScript_Misty::
 	call Common_EventScript_PlayGymBadgeFanfare
 	msgbox AzaleaTown_Gym_Text_HiveBadgeSpeechMisty, MSGBOX_DEFAULT
 	setflag FLAG_BADGE02_GET
-	setflag FLAG_DEFEATED_CERULEAN_GYM
+	setflag FLAG_DEFEATED_AZALEA_TOWN_GYM
 	addvar VAR_NUM_BADGES, 1
 	setvar VAR_0x8008, 2
 	call Common_EventScript_SetGymTrainers

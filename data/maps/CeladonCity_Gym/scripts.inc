@@ -5,7 +5,7 @@ CeladonCity_Gym_MapScripts::
 CeladonCity_Gym_EventScript_Erika::
 	lock
 	faceplayer
-	goto_if_set FLAG_DEFEATED_CELADON_GYM, CeladonCity_Gym_EventScript_Erika_Defeated
+	goto_if_set FLAG_DEFEATED_ECRUTEAK_CITY_GYM, CeladonCity_Gym_EventScript_Erika_Defeated
 	msgbox CeladonCity_Gym_Text_ErikaBeforeBattle, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_ERIKA, CeladonCity_Gym_Text_ErikaBeaten
 	message Text_ReceivedFogBadge
@@ -13,9 +13,9 @@ CeladonCity_Gym_EventScript_Erika::
 	call Common_EventScript_PlayGymBadgeFanfare
 	msgbox CeladonCity_Gym_Text_ErikaExplainTM, MSGBOX_DEFAULT
 	giveitem ITEM_TM_GIGA_DRAIN
-	setvar VAR_ECRUTEAK_CITY_STATE, 4
+	setvar VAR_ECRUTEAK_CITY_STATE, 5
 	setflag FLAG_BADGE04_GET
-	setflag FLAG_DEFEATED_CELADON_GYM
+	setflag FLAG_DEFEATED_ECRUTEAK_CITY_GYM
 	addvar VAR_NUM_BADGES, 1
 	setvar VAR_0x8008, 4
 	call Common_EventScript_SetGymTrainers
@@ -185,7 +185,7 @@ CeladonCity_Gym_Text_TwinsJoAndZoe2After:
 
 CeladonCity_Gym_EventScript_GymStatue::
 	lockall
-	goto_if_set FLAG_BADGE12_GET, CeladonCity_Gym_EventScript_GymStatuePostVictory
+	goto_if_set FLAG_BADGE04_GET, CeladonCity_Gym_EventScript_GymStatuePostVictory
 	msgbox CeladonCity_Gym_Text_GymStatue
 	releaseall
 	end
