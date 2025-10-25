@@ -353,9 +353,11 @@ EcruteakCity_Text_Gramps3:
 	.string "Hohoho!$"
 
 EcruteakCity_Text_SageGym:
-	.string "Gym Leader MORTY is not here right\n"
-	.string "now. You may find him at the\l"
-	.string "BURNED TOWER.$"
+	.string "Gym Leader ERIKA is not here right\n"
+	.string "now. She will be back shortly.\p"
+	.string "While you wait, why not pay a visit to\n"
+	.string "the ECRUTEAK DANCE THEATER or the\l"
+	.string "BURNED TOWER?$"
 
 EcruteakCity_Text_Sign:
 	.string "ECRUTEAK CITY\n"
@@ -372,9 +374,9 @@ EcruteakCity_Text_OfficeSign:
 	.string "No Tresspassing by the Unworthy.$"
 
 EcruteakCity_Text_GymSign:
-	.string "ECRUTEAK CITY POKéMON GYM\n"
-	.string "LEADER: MORTY\p"
-	.string "The Mystic Seer of the Future$"
+	.string "ECRUTEAK CITY POKéMON GYM\p"
+	.string "LEADER: ERIKA\l"
+	.string "The Nature-Loving Princess$"
 
 EcruteakCity_Text_DanceTheaterSign:
 	.string "ECRUTEAK DANCE THEATER$"

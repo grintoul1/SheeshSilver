@@ -8,15 +8,16 @@ CeladonCity_Gym_EventScript_Erika::
 	goto_if_set FLAG_DEFEATED_CELADON_GYM, CeladonCity_Gym_EventScript_Erika_Defeated
 	msgbox CeladonCity_Gym_Text_ErikaBeforeBattle, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_ERIKA, CeladonCity_Gym_Text_ErikaBeaten
-	message CeladonCity_Gym_Text_PlayerReceivedRainbowBadge
+	message Text_ReceivedFogBadge
 	waitmessage
 	call Common_EventScript_PlayGymBadgeFanfare
 	msgbox CeladonCity_Gym_Text_ErikaExplainTM, MSGBOX_DEFAULT
 	giveitem ITEM_TM_GIGA_DRAIN
-	setflag FLAG_BADGE12_GET
+	setvar VAR_ECRUTEAK_CITY_STATE, 4
+	setflag FLAG_BADGE04_GET
 	setflag FLAG_DEFEATED_CELADON_GYM
 	addvar VAR_NUM_BADGES, 1
-	setvar VAR_0x8008, 12
+	setvar VAR_0x8008, 4
 	call Common_EventScript_SetGymTrainers
 	clearflag FLAG_HIDE_FOUNTAIN_ERIKA
 	closemessage
@@ -33,27 +34,50 @@ CeladonCity_Gym_Text_ErikaBeforeBattle:
 	.string "ERIKA: Hello… Lovely weather,\n"
 	.string "isn't it? It's so pleasant…\p"
 	.string "…I'm afraid I may doze off…\p"
-	.string "My name is ERIKA. I am the LEADER\n"
-	.string "of CELADON GYM.\p"
-	.string "…Oh? All the way from JOHTO, you\n"
-	.string "say? How nice…\p"
-	.string "Oh. I'm sorry, I didn't realize\n"
-	.string "that you wished to challenge me.\p"
-	.string "Very well, but I shall not lose.$"
+	.string "My name is ERIKA. I am the temporary\n"
+	.string "LEADER of ECRUTEAK GYM.\p"
+	.string "A little bird told me you managed to\n"
+	.string "defeat MORTY in battle...\p"
+	.string "An incredible achievement, considering\n"
+	.string "I have taken his place as GYM LEADER\l"
+	.string "here so he may chase greater ambitions.\p"
+	.string "However, don't mistake me for a\n"
+	.string "pushover just because I'm covering for\l"
+	.string "him.\p"
+	.string "My grass POKéMON and I have honed our\n"
+	.string "elegant fighting style in KANTO.\l"
+	.string "Allow me to demonstrate it to you now.$"
 
 CeladonCity_Gym_Text_ErikaBeaten:
 	.string "ERIKA: Oh! I concede defeat…\p"
 	.string "You are remarkably strong…\p"
-	.string "I shall give you RAINBOWBADGE…$"
+	.string "I shall give you the FOGBADGE…$"
+
+Text_ReceivedFogBadge:
+	.string "{PLAYER} received the FOGBADGE.$"
+
+ErikaText_FogBadgeSpeech:
+	.string "ERIKA: That was a delightful\n"
+	.string "match. I felt inspired.\p" 
+	.string "Now you have the FOGBADGE, POKéMON up\n"
+	.string "to Level 50 will obey you.\p"
+	.string "Also, any POKéMON that knows\n"
+	.string "SURF will be able to use it\l"
+	.string "anytime.\p"
+	.string "I want you to have this too.$"
 
 CeladonCity_Gym_Text_PlayerReceivedRainbowBadge:
-	.string "{PLAYER} received RAINBOWBADGE.$"
+	.string "{PLAYER} received FOGBADGE.$"
 
 CeladonCity_Gym_Text_ErikaExplainTM:
 	.string "ERIKA: That was a delightful\n"
-	.string "match.\p"
-	.string "I felt inspired. Please, I wish\n"
-	.string "you to have this TM.\p"
+	.string "match. I felt inspired.\p"
+	.string "Now you have the FOGBADGE, POKéMON up\n"
+	.string "to Level 50 will obey you.\p"
+	.string "Also, any POKéMON that knows\n"
+	.string "SURF will be able to use it\l"
+	.string "anytime.\p"
+	.string "I want you to have this too.\n"
 	.string "It is GIGA DRAIN.\p"
 	.string "It is a wonderful move that\n"
 	.string "drains half the damage it inflicts\l"
@@ -172,13 +196,13 @@ CeladonCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 CeladonCity_Gym_Text_GymStatue::
-    .string "CELADON POKéMON GYM\n"
+    .string "ECRUTEAK POKéMON GYM\n"
     .string "LEADER: ERIKA\p"
 	.string "WINNING TRAINERS:\n"
-	.string "BLUE, RED$"
+	.string "BOFA, SUGMA$"
 
 CeladonCity_Gym_Text_GymStatuePlayerWon::
-    .string "CELADON POKéMON GYM\n"
+    .string "ECRUTEAK POKéMON GYM\n"
     .string "LEADER: ERIKA\p"
     .string "WINNING TRAINERS:\n"
-	.string "BLUE, RED, {PLAYER}$"
+	.string "BOFA, SUGMA, {PLAYER}$"

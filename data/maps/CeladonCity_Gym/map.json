@@ -137,8 +137,8 @@
       "x": 6,
       "y": 18,
       "elevation": 0,
-      "dest_map": "MAP_CELADON_CITY",
-      "dest_warp_id": "5"
+      "dest_map": "MAP_ECRUTEAK_CITY",
+      "dest_warp_id": "14"
     }
   ],
   "coord_events": [
