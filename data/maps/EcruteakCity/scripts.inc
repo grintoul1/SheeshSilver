@@ -47,6 +47,7 @@ EcruteakCity_EventScript_Trigger::
 	clearflag FLAG_HIDE_LUGIA
 	clearflag FLAG_HIDE_HO_OH
 	clearflag FLAG_HIDE_ROUTE42_TEAPARTY
+	clearflag FLAG_HIDE_ECRUTEAK_CITY_BURNEDTOWERYOUNGSTER
 
 	setflag FLAG_VISITED_ECRUTEAK_CITY
 	setflag FLAG_HIDE_ROUTE42_EUSINE
@@ -224,6 +225,14 @@ EcruteakCity_EventScript_SageGym::
 	release
 	end
 
+EcruteakCity_EventScript_BurnedTowerYoungster::
+	lock
+	faceplayer
+	msgbox EcruteakCity_Text_BurnedTowerYoungster, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
 EcruteakCity_EventScript_TheaterSign::
 	lock
 	msgbox EcruteakCity_Text_DanceTheaterSign, MSGBOX_SIGN
@@ -359,6 +368,23 @@ EcruteakCity_Text_SageGym:
 	.string "While you wait, why not pay a visit to\n"
 	.string "the ECRUTEAK DANCE THEATER or the\l"
 	.string "BURNED TOWER?$"
+
+EcruteakCity_Text_BurnedTowerYoungster:
+	.string "What should I do?\p"
+	.string "I was supposed to meet my big sister\n"
+	.string "here and we'd explore BURNED TOWER\l"
+	.string "together, but she hasn't shown up yet.\p"
+	.string "I'd go to ECRUTEAK DANCE THEATER and\n"
+	.string "find her myself, what with me being all\p"
+	.string "grown up and everything, but I saw one\n"
+	.string "of those shady TEAM ROCKET guys go in\l"
+	.string "first...\p"
+	.string "N-not that I'm scared or anything!\p"
+	.string "It's just... she told me not to go near\n"
+	.string "those guys, so I don't want to make her\l"
+	.string "mad.\p"
+	.string "Could you go and look for her instead?\n"
+	.string "Pretty please...?$"
 
 EcruteakCity_Text_Sign:
 	.string "ECRUTEAK CITY\n"

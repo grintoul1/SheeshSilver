@@ -153,6 +153,7 @@ EcruteakCity_Theater_EventScript_Rocket::
 	turnobject OBJ_EVENT_ID_PLAYER, DIR_NORTH
 	msgbox EcruteakCity_Theater_Text_KimonoRocket3, MSGBOX_DEFAULT
 	closemessage	
+	setflag FLAG_HIDE_ECRUTEAK_CITY_BURNEDTOWERYOUNGSTER
 	setvar VAR_ECRUTEAK_CITY_THEATER, 2
 	release
 	end
@@ -207,6 +208,9 @@ EcruteakCity_Theater_Text_KimonoRocket3:
 	.string "You must be {PLAYER},\n"
 	.string "correct? That was indeed\l"
 	.string "excellent.\p"
+	.string "What's that? My brother is looking for\n"
+	.string "me, you say?\p"
+	.string "Thank you for reassuring him.\p"
 	.string "Kind and strong... Good at\n"
 	.string "raising POKéMON as well...\p"
 	.string "That person does know what\n"
