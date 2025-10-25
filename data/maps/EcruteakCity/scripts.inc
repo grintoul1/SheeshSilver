@@ -46,6 +46,7 @@ EcruteakCity_EventScript_Trigger::
 	clearflag FLAG_HIDE_WHIRL_ISLANDS_TENTACRUEL
 	clearflag FLAG_HIDE_LUGIA
 	clearflag FLAG_HIDE_HO_OH
+	clearflag FLAG_HIDE_ROUTE42_TEAPARTY
 
 	setflag FLAG_VISITED_ECRUTEAK_CITY
 	setflag FLAG_HIDE_ROUTE42_EUSINE

@@ -249,3 +249,51 @@ Route42_Text_Sign1:
 Route42_Text_MtMortarSign1:
 	.string "MT.MORTAR\p"
 	.string "WATERFALL CAVE INSIDE$"
+
+Route42_EventScript_TeaPartyMom::
+	lock
+	faceplayer
+	msgbox Route42_Text_TeaPartyMom, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+Route42_EventScript_TeaPartyGirl1::
+	lock
+	msgbox Route42_Text_TeaPartyGirl1, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+Route42_EventScript_TeaPartyGirl2::
+	lock
+	faceplayer
+	msgbox Route42_Text_TeaPartyGirl2, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+Route42_EventScript_TeaPartyDad::
+	lock
+	faceplayer
+	msgbox Route42_Text_TeaPartyDad, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+Route42_Text_TeaPartyMom:
+	.string "We're having a tea party! Would you like\n"
+	.string "to join?\p"
+	.string "I'm sure our little angels would love to\n"
+	.string "make a new friend!$"
+
+Route42_Text_TeaPartyGirl1:
+	.string "Waiter! Waiter! There's a FLYGON in my\n"
+	.string "soup!$"
+
+Route42_Text_TeaPartyGirl2:
+	.string "The service here is terrible...$"
+
+Route42_Text_TeaPartyDad:
+	.string "Yes, dearest!\n"
+	.string "Right away, honey bun!$"
