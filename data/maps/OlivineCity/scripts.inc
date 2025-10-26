@@ -1,4 +1,5 @@
 .set LOCALID_OLIVINE_SILVER, 4
+.set LOCALID_OLIVINE_DAHLIA, 24
 
 OlivineCity_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, OlivineCity_MapScript_OnTransition
@@ -52,9 +53,11 @@ OlivineCity_EventScript_CityTrigger:: @FLAGHEAP
 	clearflag FLAG_HIDE_BATTLEFRONTIER_ENGINEER
 	clearflag FLAG_HIDE_LIGHTHOUSE_JASMINE
 	clearflag FLAG_HIDE_WHIRL_ISLANDS_TENTACRUEL
+	clearflag FLAG_HIDE_OLIVINE_DAHLIA
 	setvar VAR_GETFLY, 0
 	
 	setvar VAR_OLIVINE_CITY_STATE, 1
+	setvar VAR_DAHLIA_STATE, 1
 
 	@cianwood flags
 	setvar VAR_SUICUNE_ENCOUNTERS, 1
@@ -120,6 +123,7 @@ OlivineCity_Movement_SilverWalkToPlayer1:
 	walk_right
 	walk_right
 	step_end
+
 OlivineCity_Movement_SilverWalkToPlayer2:
 	walk_down
 	walk_down
@@ -127,6 +131,7 @@ OlivineCity_Movement_SilverWalkToPlayer2:
 	walk_right
 	walk_right
 	step_end
+
 OlivineCity_Movement_SilverWalkToPlayer3:
 	walk_down
 	walk_down
@@ -135,7 +140,6 @@ OlivineCity_Movement_SilverWalkToPlayer3:
 	walk_right
 	walk_right
 	step_end
-
 
 OlivineCity_Movement_SilverLeave:
 	walk_right
@@ -170,6 +174,212 @@ OlivineCity_Text_SilverEncounter:
 	.string "Lighthouse?\p"
 	.string "Who knows? It may make you a\n"
 	.string "bit of a better Trainer!$"
+
+OlivineCity_EventScript_DahliaTrigger::
+	lock
+	playse SE_PIN
+	applymovement LOCALID_OLIVINE_DAHLIA, Common_Movement_ExclamationMark
+	delay 60
+	playbgm MUS_DP_ENCOUNTER_CHAMPION, TRUE
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_1, 45, OlivineCity_EventScript_DahliaWalkToPlayer1
+	call_if_eq VAR_TEMP_1, 46, OlivineCity_EventScript_DahliaWalkToPlayer2
+	call_if_eq VAR_TEMP_1, 47, OlivineCity_EventScript_DahliaWalkToPlayer3
+	goto OlivineCity_EventScript_ChallengedByDahlia
+
+OlivineCity_EventScript_DahliaWalkToPlayer1::
+	applymovement LOCALID_OLIVINE_DAHLIA OlivineCity_Movement_DahliaWalkToPlayer1
+	waitmovement 0
+	return
+
+OlivineCity_EventScript_DahliaWalkToPlayer2::
+	applymovement LOCALID_OLIVINE_DAHLIA OlivineCity_Movement_DahliaWalkToPlayer2
+	waitmovement 0
+	return
+
+OlivineCity_EventScript_DahliaWalkToPlayer3::
+	applymovement LOCALID_OLIVINE_DAHLIA OlivineCity_Movement_DahliaWalkToPlayer3
+	waitmovement 0
+	return
+
+OlivineCity_EventScript_DahliaWalkBack1::
+	applymovement LOCALID_OLIVINE_DAHLIA OlivineCity_Movement_DahliaWalkBack1
+	waitmovement 0
+	return
+
+OlivineCity_EventScript_DahliaWalkBack2::
+	applymovement LOCALID_OLIVINE_DAHLIA OlivineCity_Movement_DahliaWalkBack2
+	waitmovement 0
+	return
+
+OlivineCity_EventScript_DahliaWalkBack3::
+	applymovement LOCALID_OLIVINE_DAHLIA OlivineCity_Movement_DahliaWalkBack3
+	waitmovement 0
+	return
+
+OlivineCity_Movement_DahliaWalkToPlayer1::
+	walk_up
+	walk_right
+	walk_right
+	step_end
+
+OlivineCity_Movement_DahliaWalkToPlayer2::
+	walk_right
+	walk_right
+	step_end
+
+OlivineCity_Movement_DahliaWalkToPlayer3::
+	walk_down
+	walk_right
+	walk_right
+	step_end
+
+OlivineCity_Movement_DahliaWalkBack1::
+	walk_down
+	walk_left
+	walk_left
+	face_right
+	step_end
+
+OlivineCity_Movement_DahliaWalkBack2::
+	walk_left
+	walk_left
+	face_right
+	step_end
+
+OlivineCity_Movement_DahliaWalkBack3::
+	walk_up
+	walk_left
+	walk_left
+	face_right
+	step_end
+
+OlivineCity_EventScript_ChallengedByDahlia::
+	msgbox OlivineCity_Text_DahliaEncounter, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_DAHLIACHALLENGE, FALSE 
+	switch VAR_RESULT
+	case 0, OlivineCity_EventScript_DahliaBattleNormal
+	case 1, OlivineCity_EventScript_DahliaBattleHard
+	case MULTI_B_PRESSED, OlivineCity_EventScript_ChallengedByDahlia
+	goto OlivineCity_EventScript_DeclineDahliaChallenge
+
+OlivineCity_EventScript_DahliaBattleNormal::
+	msgbox OlivineCity_Text_DahliaBattleNormal, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_DAHLIA_NORMAL, OlivineCity_Text_DahliaWin
+	msgbox OlivineCity_Text_DahliaNormalAfter, MSGBOX_DEFAULT
+	giveitem ITEM_POTION, 2
+	msgbox OlivineCity_Text_DahliaLeaving, MSGBOX_DEFAULT
+	closemessage
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_1, 45, OlivineCity_EventScript_DahliaLeave1
+	call_if_eq VAR_TEMP_1, 46, OlivineCity_EventScript_DahliaLeave1
+	call_if_eq VAR_TEMP_1, 47, OlivineCity_EventScript_DahliaLeave2
+	waitmovement 0
+	setflag FLAG_HIDE_OLIVINE_DAHLIA
+	removeobject LOCALID_OLIVINE_DAHLIA
+	setvar VAR_DAHLIA_STATE, 2
+	fadedefaultbgm
+	release
+	end
+
+OlivineCity_EventScript_DahliaBattleHard::
+	msgbox OlivineCity_Text_DahliaBattleHard, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_DAHLIA_HARD, OlivineCity_Text_DahliaWin
+	msgbox OlivineCity_Text_DahliaHardAfter, MSGBOX_DEFAULT
+	giveitem ITEM_POTION, 4
+	msgbox OlivineCity_Text_DahliaLeaving, MSGBOX_DEFAULT
+	closemessage
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_1, 45, OlivineCity_EventScript_DahliaLeave1
+	call_if_eq VAR_TEMP_1, 46, OlivineCity_EventScript_DahliaLeave1
+	call_if_eq VAR_TEMP_1, 47, OlivineCity_EventScript_DahliaLeave2
+	waitmovement 0
+	setflag FLAG_HIDE_OLIVINE_DAHLIA
+	removeobject LOCALID_OLIVINE_DAHLIA
+	setvar VAR_DAHLIA_STATE, 2
+	fadedefaultbgm
+	release
+	end
+
+OlivineCity_EventScript_DeclineDahliaChallenge::
+	msgbox OlivineCity_Text_DeclineDahliaChallenge, MSGBOX_DEFAULT
+	closemessage
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_1, 45, OlivineCity_EventScript_DahliaWalkBack1
+	call_if_eq VAR_TEMP_1, 46, OlivineCity_EventScript_DahliaWalkBack2
+	call_if_eq VAR_TEMP_1, 47, OlivineCity_EventScript_DahliaWalkBack3
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkRight1
+	waitmovement 0
+	waitmovement 0
+	fadedefaultbgm
+	release
+	end
+
+OlivineCity_EventScript_DahliaLeave1::
+	applymovement LOCALID_OLIVINE_DAHLIA OlivineCity_Movement_DahliaLeave1
+	waitmovement 0
+	return
+
+OlivineCity_EventScript_DahliaLeave2::
+	applymovement LOCALID_OLIVINE_DAHLIA OlivineCity_Movement_DahliaLeave2
+	waitmovement 0
+	return
+
+OlivineCity_Movement_DahliaLeave1::
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+OlivineCity_Movement_DahliaLeave2::
+	walk_up
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+OlivineCity_Text_DahliaEncounter:
+	.string "W Placeholder.$"
+
+OlivineCity_Text_DeclineDahliaChallenge:
+	.string "LOL SCARED BOZO.$"
+
+OlivineCity_Text_DahliaBattleNormal:
+	.string "K den normal fight.$"
+
+OlivineCity_Text_DahliaBattleHard:
+	.string "K den hard fight.$"
+
+OlivineCity_Text_DahliaWin:
+	.string "You might be that guy.$"
+
+OlivineCity_Text_DahliaNormalAfter:
+	.string "I took the L normal.\p"
+	.string "Have two potions.$"
+
+OlivineCity_Text_DahliaHardAfter:
+	.string "I took the L hard.\p"
+	.string "Have four potions.$"
+
+OlivineCity_Text_DahliaLeaving:	
+	.string "Peace out. Hope this works.$"
+
+
 
 OlivineCity_EventScript_Sailor1::
 	lock

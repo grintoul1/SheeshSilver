@@ -876,7 +876,12 @@ static const struct MenuAction MultichoiceList_GoldSilver[] =
     {gText_Silver},
 };
 
-
+static const struct MenuAction MultichoiceList_DahliaChallenge[] = 
+{
+    {gText_Normal},
+    {gText_Hard},
+    {gText_Exit},
+};
 
 static const struct MenuAction MultichoiceList_ElderQuiz1[] = 
 {
@@ -1042,21 +1047,22 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_SLATEPORT_TENT_RULES]       = MULTICHOICE(MultichoiceList_SlateportTentRules),
     [MULTI_FALLARBOR_TENT_RULES]       = MULTICHOICE(MultichoiceList_FallarborTentRules),
     [MULTI_TAG_MATCH_TYPE]             = MULTICHOICE(MultichoiceList_TagMatchType),
-    [MULTI_GAME_CORNER_DOLLS2]          = MULTICHOICE(MultichoiceList_GameCornerDolls2),
-    [MULTI_DAYS_OF_WEEK]                 = MULTICHOICE(MultichoiceList_DaysOfWeek),
+    [MULTI_GAME_CORNER_DOLLS2]         = MULTICHOICE(MultichoiceList_GameCornerDolls2),
+    [MULTI_DAYS_OF_WEEK]               = MULTICHOICE(MultichoiceList_DaysOfWeek),
     [MULTI_KURT_BALLS]                 = MULTICHOICE(MultichoiceList_KurtsBalls),
-    [MULTI_PRIZE_MONS]                  = MULTICHOICE(MultichoiceList_PrizeMons),
-    [MULTI_7FLOORS]                  = MULTICHOICE(MultichoiceList_7Floors),
+    [MULTI_PRIZE_MONS]                 = MULTICHOICE(MultichoiceList_PrizeMons),
+    [MULTI_7FLOORS]                    = MULTICHOICE(MultichoiceList_7Floors),
     [MULTI_GOLDSILVER]                 = MULTICHOICE(MultichoiceList_GoldSilver),
-    [MULTI_OLIVINE_HARBOR]              = MULTICHOICE(MultichoiceList_OlivineHarbor),
-    [MULTI_VERMILION_HARBOR]              = MULTICHOICE(MultichoiceList_VermilionHarbor),
-    [MULTI_ELDERQUIIZ1]                 = MULTICHOICE(MultichoiceList_ElderQuiz1),
-    [MULTI_ELDERQUIIZ2]                 = MULTICHOICE(MultichoiceList_ElderQuiz2),
-    [MULTI_ELDERQUIIZ3]                 = MULTICHOICE(MultichoiceList_ElderQuiz3),
-    [MULTI_ELDERQUIIZ4]                 = MULTICHOICE(MultichoiceList_ElderQuiz4),
-    [MULTI_ELDERQUIIZ5]                 = MULTICHOICE(MultichoiceList_ElderQuiz5),
-    [MULTI_HOENN_STARTERS]              = MULTICHOICE(MultichoiceList_HoennStarters),
+    [MULTI_OLIVINE_HARBOR]             = MULTICHOICE(MultichoiceList_OlivineHarbor),
+    [MULTI_VERMILION_HARBOR]           = MULTICHOICE(MultichoiceList_VermilionHarbor),
+    [MULTI_ELDERQUIIZ1]                = MULTICHOICE(MultichoiceList_ElderQuiz1),
+    [MULTI_ELDERQUIIZ2]                = MULTICHOICE(MultichoiceList_ElderQuiz2),
+    [MULTI_ELDERQUIIZ3]                = MULTICHOICE(MultichoiceList_ElderQuiz3),
+    [MULTI_ELDERQUIIZ4]                = MULTICHOICE(MultichoiceList_ElderQuiz4),
+    [MULTI_ELDERQUIIZ5]                = MULTICHOICE(MultichoiceList_ElderQuiz5),
+    [MULTI_HOENN_STARTERS]             = MULTICHOICE(MultichoiceList_HoennStarters),
     [MULTI_5FLOORS]                    = MULTICHOICE(MultichoiceList_5Floors),
+    [MULTI_DAHLIACHALLENGE]            = MULTICHOICE(MultichoiceList_DahliaChallenge),
 
 };
 

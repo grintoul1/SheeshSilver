@@ -21923,6 +21923,24 @@ static const struct TrainerMonNoItemCustomMoves sParty_Ariana2[] = { //RocketAdm
     },
 };
 
+static const struct TrainerMonNoItemCustomMoves sParty_DahliaNormal[] = {
+    {
+    .iv = 255,
+    .lvl = 39,
+    .species = SPECIES_ZAPDOS,
+    .moves = {MOVE_THUNDERBOLT}
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_DahliaHard[] = {
+    {
+    .iv = 255,
+    .lvl = 39,
+    .species = SPECIES_METAGROSS,
+    .moves = {MOVE_EXPLOSION}
+    },
+};
+
 //Westward expansion
 
 static const struct TrainerMonNoItemDefaultMoves sParty_Devin[] = { //HikerGroup
