@@ -2665,9 +2665,64 @@ bool8 ScrCmd_givenamedmon(struct ScriptContext *ctx)
             otId = fullId;   // pass full 32-bit ID to CreateBoxMon (OT_ID_PRESET)
             break;
         }
+    case 5: // CORVIKNIGHT
+        {
+        species = SPECIES_PIDGEY;
+        level = 74;
+        item = ITEM_NONE;
+        nickname = NULL;
+        otName   = gSaveBlock2Ptr->playerName;
+
+            u32 fullId = ((u32)gSaveBlock2Ptr->playerTrainerId[3] << 24)
+                    | ((u32)gSaveBlock2Ptr->playerTrainerId[2] << 16)
+                    | ((u32)gSaveBlock2Ptr->playerTrainerId[1] <<  8)
+                    | ((u32)gSaveBlock2Ptr->playerTrainerId[0]);
+            u16 tid = (u16)(fullId & 0xFFFF);
+            u16 sid = (u16)(fullId >> 16);
+        personality = Random32();
+        otId = fullId;   
+        break;
+        }
+    case 6: // ESCAVALIER
+        {
+        species = SPECIES_CATERPIE;
+        level = 74;
+        item = ITEM_NONE;
+        nickname = NULL;
+        otName   = gSaveBlock2Ptr->playerName;
+
+            u32 fullId = ((u32)gSaveBlock2Ptr->playerTrainerId[3] << 24)
+                    | ((u32)gSaveBlock2Ptr->playerTrainerId[2] << 16)
+                    | ((u32)gSaveBlock2Ptr->playerTrainerId[1] <<  8)
+                    | ((u32)gSaveBlock2Ptr->playerTrainerId[0]);
+            u16 tid = (u16)(fullId & 0xFFFF);
+            u16 sid = (u16)(fullId >> 16);
+        personality = Random32();
+        otId = fullId;   
+        break;
+        }
+    case 7: // TINKATON
+        {
+        species = SPECIES_CLEFAIRY;
+        level = 74;
+        item = ITEM_NONE;
+        nickname = NULL;
+        otName   = gSaveBlock2Ptr->playerName;
+
+            u32 fullId = ((u32)gSaveBlock2Ptr->playerTrainerId[3] << 24)
+                    | ((u32)gSaveBlock2Ptr->playerTrainerId[2] << 16)
+                    | ((u32)gSaveBlock2Ptr->playerTrainerId[1] <<  8)
+                    | ((u32)gSaveBlock2Ptr->playerTrainerId[0]);
+            u16 tid = (u16)(fullId & 0xFFFF);
+            u16 sid = (u16)(fullId >> 16);
+        personality = Random32();
+        otId = fullId;   
+        break;
+        }
     default:
         gSpecialVar_Result = MON_CANT_GIVE;
         return FALSE;
+        
     }
 
     heldItem[0] = item & 0xFF;

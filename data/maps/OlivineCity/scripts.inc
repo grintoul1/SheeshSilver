@@ -54,6 +54,7 @@ OlivineCity_EventScript_CityTrigger:: @FLAGHEAP
 	clearflag FLAG_HIDE_LIGHTHOUSE_JASMINE
 	clearflag FLAG_HIDE_WHIRL_ISLANDS_TENTACRUEL
 	clearflag FLAG_HIDE_OLIVINE_DAHLIA
+	clearflag FLAG_HIDE_OLIVINE_STEVEN
 	setvar VAR_GETFLY, 0
 	
 	setvar VAR_OLIVINE_CITY_STATE, 1
@@ -260,7 +261,7 @@ OlivineCity_EventScript_ChallengedByDahlia::
 	switch VAR_RESULT
 	case 0, OlivineCity_EventScript_DahliaBattleNormal
 	case 1, OlivineCity_EventScript_DahliaBattleHard
-	case MULTI_B_PRESSED, OlivineCity_EventScript_ChallengedByDahlia
+	case MULTI_B_PRESSED, OlivineCity_EventScript_DeclineDahliaChallenge
 	goto OlivineCity_EventScript_DeclineDahliaChallenge
 
 OlivineCity_EventScript_DahliaBattleNormal::
@@ -378,8 +379,6 @@ OlivineCity_Text_DahliaHardAfter:
 
 OlivineCity_Text_DahliaLeaving:	
 	.string "Peace out. Hope this works.$"
-
-
 
 OlivineCity_EventScript_Sailor1::
 	lock

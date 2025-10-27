@@ -138,7 +138,7 @@
 #define MULTI_HOENN_STARTERS               127
 #define MULTI_5FLOORS                      128
 #define MULTI_DAHLIACHALLENGE              129
-
+#define MULTI_STEVEN_GIFTS                 130
 
 
 // Lilycove SS Tidal Multichoice Selections

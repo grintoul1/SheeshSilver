@@ -2023,7 +2023,7 @@
 	.byte 0xeb
 	.endm
 
-	@ Gives the player a Pokémon. 1 = KENYA, 2 = SHUCKIE, 3 = EEVEE
+	@ Gives the player a Pokémon. 1 = KENYA, 2 = SHUCKIE, 3 = EEVEE, 4 = CORVIKNIGHT, 5 = ESCAVALIER, 6 = TINKATON
 	@ VAR_RESULT will be set to MON_GIVEN_TO_PARTY, MON_GIVEN_TO_PC, or MON_CANT_GIVE depending on the outcome.
 	.macro givenamedmon number:req
 	.byte 0xe9

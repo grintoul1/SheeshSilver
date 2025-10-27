@@ -3279,4 +3279,9 @@ extern const u8 gText_UnitSystemMetric[];   //tx_optionsPlus
 extern const u8 gText_UnitSystemImperial[]; //tx_optionsPlus
 extern const u8 gText_Var1DotVar2_Metric[];
 
+//new strings for steven
+extern const u8 gText_Corviknight[];
+extern const u8 gText_Escavalier[];
+extern const u8 gText_Tinkaton[];
+
 #endif // GUARD_STRINGS_H

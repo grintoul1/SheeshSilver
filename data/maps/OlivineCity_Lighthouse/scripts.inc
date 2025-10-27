@@ -1,5 +1,6 @@
 .set LOCALID_LIGHTHOUSE_JASMINE, 12
 .set LOCALID_LIGHTHOUSE_AMPHAROS, 13
+.set LOCALID_OLIVINE_STEVEN, 19
 
 OlivineCity_Lighthouse_MapScripts::
 	.byte 0
@@ -23,6 +24,125 @@ OlivineLighthouse_EventScript_Item_HyperPotion::
 OlivineLighthouse_EventScript_Item_Protein::
     finditem ITEM_PROTEIN
     end
+
+OlivineLighthouse_EventScript_Steven::
+	lock
+	faceplayer
+	goto_if_le VAR_OLIVINE_CITY_STATE, 3, OlivineCity_EventScript_StevenBlockingLighthouse
+	playse SE_PIN
+	applymovement LOCALID_OLIVINE_STEVEN, Common_Movement_ExclamationMark
+	delay 60
+	msgbox OlivineCity_Text_StevenReadyToGift, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_STEVEN_GIFTS, FALSE 
+	switch VAR_RESULT
+	case 0, OlivineLighthourse_EventScript_GiveCorviknight
+	case 1, OlivineLighthourse_EventScript_GiveEscavalier
+	case 2, OlivineLighthourse_EventScript_GiveTinkaton
+	case MULTI_B_PRESSED, OlivineCity_EventScript_DeclineStevenGift
+	goto OlivineCity_EventScript_DeclineStevenGift
+
+OlivineCity_EventScript_StevenBlockingLighthouse::
+	msgbox OlivineCity_Text_StevenBlockingLighthouse, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+OlivineCity_EventScript_DeclineStevenGift::
+	msgbox OlivineCity_Text_DeclineStevenGift, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+OlivineLighthourse_EventScript_GiveCorviknight::
+	@HnS named gift pokemon setup
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_PIDGEY
+	bufferspeciesname STR_VAR_1, SPECIES_PIDGEY
+	givenamedmon 5
+	call Common_EventScript_GiftMon
+	msgbox OlivineCity_Text_StevenAfterGift, MSGBOX_DEFAULT
+	closemessage
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_1, 15, OlivineLighthouse_EventScript_StevenLeave1
+	call_if_eq VAR_TEMP_1, 16, OlivineLighthouse_EventScript_StevenLeave2
+	waitmovement 0
+	playse SE_EXIT
+	setflag FLAG_HIDE_OLIVINE_STEVEN
+	removeobject LOCALID_OLIVINE_STEVEN
+	release
+	end
+
+OlivineLighthourse_EventScript_GiveEscavalier::
+	@HnS named gift pokemon setup
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CATERPIE
+	bufferspeciesname STR_VAR_1, SPECIES_CATERPIE
+	givenamedmon 6
+	call Common_EventScript_GiftMon
+	msgbox OlivineCity_Text_StevenAfterGift, MSGBOX_DEFAULT
+	closemessage
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_1, 15, OlivineLighthouse_EventScript_StevenLeave1
+	call_if_eq VAR_TEMP_1, 16, OlivineLighthouse_EventScript_StevenLeave2
+	waitmovement 0
+	playse SE_EXIT
+	setflag FLAG_HIDE_OLIVINE_STEVEN
+	removeobject LOCALID_OLIVINE_STEVEN
+	release
+	end
+
+OlivineLighthourse_EventScript_GiveTinkaton::
+	@HnS named gift pokemon setup
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CLEFAIRY
+	bufferspeciesname STR_VAR_1, SPECIES_CLEFAIRY
+	givenamedmon 7
+	call Common_EventScript_GiftMon
+	msgbox OlivineCity_Text_StevenAfterGift, MSGBOX_DEFAULT
+	closemessage
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_1, 15, OlivineLighthouse_EventScript_StevenLeave1
+	call_if_eq VAR_TEMP_1, 16, OlivineLighthouse_EventScript_StevenLeave2
+	waitmovement 0
+	playse SE_EXIT
+	setflag FLAG_HIDE_OLIVINE_STEVEN
+	removeobject LOCALID_OLIVINE_STEVEN
+	release
+	end
+
+OlivineCity_Text_StevenAfterGift:
+	.string "Ur welcome bro.$"
+
+OlivineCity_Text_DeclineStevenGift:
+	.string "OK I wait here.$"
+
+OlivineCity_Text_StevenBlockingLighthouse:
+	.string "GO AWAY.$"
+
+OlivineCity_Text_StevenReadyToGift:
+	.string "Ok which you want?$"
+
+OlivineLighthouse_EventScript_StevenLeave1::
+	applymovement LOCALID_OLIVINE_STEVEN OlivineLighthouse_Movement_StevenLeave1
+	waitmovement 0
+	return
+
+OlivineLighthouse_EventScript_StevenLeave2::
+	applymovement LOCALID_OLIVINE_STEVEN OlivineLighthouse_Movement_StevenLeave2
+	waitmovement 0
+	return
+
+OlivineLighthouse_Movement_StevenLeave1::
+	walk_down
+	walk_down
+	walk_down
+	walk_left
+	face_down
+	step_end
+
+OlivineLighthouse_Movement_StevenLeave2::
+	walk_left
+	walk_down
+	walk_down
+	walk_down
+	step_end
 
 OlivineLighthouse_EventScript_1FSailor::
 	lock
