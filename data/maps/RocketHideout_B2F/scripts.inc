@@ -3,7 +3,7 @@
 .set LOCALID_ROCKETHIDEOUT2_MURKROWSTAIRS, 15
 .set LOCALID_ROCKETHIDEOUT2_MURKROWGATE, 16
 .set LOCALID_ROCKETHIDEOUT2_ARIANA, 14
-.set LOCALID_ROCKETHIDEOUT2_GRUNT, 12
+.set LOCALID_ROCKETHIDEOUT2_ARCHER, 12
 .set LOCALID_LANCEELECTRODE1, 3
 .set LOCALID_LANCEELECTRODE2, 2
 .set LOCALID_LANCEELECTRODE3, 1
@@ -200,7 +200,7 @@ RocketHideout_B2F_Trigger_Ariana::
 	setobjectxyperm LOCALID_ROCKETHIDEOUT2_DRAGONITE, 5, 26
 	clearflag FLAG_HIDE_ROCKETHIDEOUT2_ARIANA_AND_GRUNT
 	addobject LOCALID_ROCKETHIDEOUT2_ARIANA
-	addobject LOCALID_ROCKETHIDEOUT2_GRUNT
+	addobject LOCALID_ROCKETHIDEOUT2_ARCHER
 	delay 20
 	msgbox RocketHideout_B2F_Text_ArianaHoldIt, MSGBOX_AUTOCLOSE
 	playse SE_PIN
@@ -212,8 +212,14 @@ RocketHideout_B2F_Trigger_Ariana::
 	applymovement OBJ_EVENT_ID_PLAYER, RocketHideout_B2F_Movement_PlayerMeetAriana
 	applymovement LOCALID_ROCKETHIDEOUT2_ARIANA, RocketHideout_B2F_Movement_Ariana
 	delay 20
-	applymovement LOCALID_ROCKETHIDEOUT2_GRUNT, RocketHideout_B2F_Movement_Ariana
-	waitmovement LOCALID_ROCKETHIDEOUT2_GRUNT
+	applymovement LOCALID_ROCKETHIDEOUT2_ARCHER, RocketHideout_B2F_Movement_Ariana
+	waitmovement LOCALID_ROCKETHIDEOUT2_ARCHER
+	applymovement LOCALID_ROCKETHIDEOUT2_ARCHER, Common_Movement_WalkInPlaceUp
+	waitmovement 0
+	msgbox RocketHideout_B2F_Text_ArcherIntro, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_ROCKETHIDEOUT2_ARIANA, Common_Movement_WalkInPlaceUp
+	waitmovement 0
 	msgbox RocketHideout_B2F_Text_ArianaChallenge, MSGBOX_DEFAULT
 	closemessage
 	clearflag FLAG_HIDE_ROCKETHIDEOUT2_LANCE_DRAGONITE
@@ -225,8 +231,11 @@ RocketHideout_B2F_Trigger_Ariana::
 	waitmovement 0
 	msgbox RocketHideout_B2F_Text_LanceInterrupt, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_ROCKETHIDEOUT2_ARIANA, Common_Movement_WalkInPlaceFasterUp
+	applymovement LOCALID_ROCKETHIDEOUT2_ARIANA, Common_Movement_WalkInPlaceUp
 	msgbox RocketHideout_B2F_Text_ArianaOutraged
+	closemessage
+	applymovement LOCALID_ROCKETHIDEOUT2_ARCHER, Common_Movement_WalkInPlaceUp
+	msgbox RocketHideout_B2F_Text_ArcherAngry
 	closemessage
 	goto RocketHideout_B2F_EventScript_ReadyForBattlePrompt
 	end
@@ -261,6 +270,9 @@ RocketHideout_B2F_Movement_Lance:
 RocketHideout_B2F_Text_ArianaHoldIt:
     .string "ARIANA: Hold it right there!$"
 
+RocketHideout_B2F_Text_ArcherIntro:
+	.string "ARCHER: I be saying some shit.$"
+
 RocketHideout_B2F_Text_ArianaChallenge:
     .string "ARIANA: We can't let a brat like you\n"
     .string "do as you please forever.\p"
@@ -282,6 +294,9 @@ RocketHideout_B2F_Text_LanceInterrupt:
     .string "Typical of Team Rocket to be so\l"
     .string "sneaky.\p"
     .string "Allow me to join the battle!$"
+
+RocketHideout_B2F_Text_ArcherAngry:
+	.string "ARCHER: GRRRR NO WAY!$"
 
 RocketHideout_B2F_Text_ArianaOutraged:
     .string "ARIANA: What? You had an accomplice?\n"
@@ -315,9 +330,9 @@ RocketHideout_B2F_EventScript_DoLanceMultiBattle::
 	setvar VAR_0x8004, SPECIAL_BATTLE_LANCE
 	setvar VAR_0x8005, 0
 	applymovement LOCALID_ROCKETHIDEOUT2_ARIANA, Common_Movement_WalkUp1
-	applymovement LOCALID_ROCKETHIDEOUT2_GRUNT, Common_Movement_WalkUp1
+	applymovement LOCALID_ROCKETHIDEOUT2_ARCHER, Common_Movement_WalkUp1
 	waitmovement 0
-	turnobject LOCALID_ROCKETHIDEOUT2_GRUNT, DIR_WEST
+	turnobject LOCALID_ROCKETHIDEOUT2_ARCHER, DIR_WEST
 	special DoSpecialTrainerBattle
 	waitstate
 	frontier_saveparty
@@ -340,6 +355,8 @@ RocketHideout_B2F_EventScript_GruntTrainer::
 
 RocketHideout_B2F_EventScript_DefeatedAriana::
 	clearflag FLAG_ROCKETHIDEOUT2_BATTLE
+	msgbox RocketHideout_Text_ArcherRetreat, MSGBOX_DEFAULT
+	closemessage
 	msgbox RocketHideout_Text_ArianaRetreat, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
@@ -352,7 +369,7 @@ RocketHideout_B2F_EventScript_DefeatedAriana::
 	setflag FLAG_HIDE_MAHOGANY_ROCKETS
 	setflag FLAG_HIDE_ROCKETHIDEOUT2_ARIANA_AND_GRUNT
 	removeobject LOCALID_ROCKETHIDEOUT2_ARIANA
-	removeobject LOCALID_ROCKETHIDEOUT2_GRUNT
+	removeobject LOCALID_ROCKETHIDEOUT2_ARCHER
 	turnobject OBJ_EVENT_ID_PLAYER, DIR_WEST
 	fadescreenswapbuffers FADE_FROM_BLACK
 	msgbox RocketHideout_Text_LanceStepBack, MSGBOX_DEFAULT
@@ -606,6 +623,9 @@ RocketHideout_B2F_Text_ArianaLoss:
     .string "It's too bad.\p"
     .string "If you were to join Team Rocket,\n"
     .string "you could become an Executive.$"
+
+RocketHideout_Text_ArcherRetreat:
+    .string "ARCHER: 6 7$"
 
 RocketHideout_Text_ArianaRetreat:
     .string "ARIANA: But that's fine.\n"

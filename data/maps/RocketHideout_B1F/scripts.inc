@@ -210,15 +210,22 @@ RocketHideout_B1F_Trigger_StatueGruntRight::
 	applymovement VAR_TEMP_0, RocketHideout_B1F_Movement_GruntWalkLeft
 	waitmovement 0
 	turnobject OBJ_EVENT_ID_PLAYER, DIR_EAST
-	msgbox RocketHideout_B1F_Text_CameraGrunt1Seen, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_GRUNT_17, RocketHideout_B1F_Text_CameraGrunt1Beaten
+	msgbox RocketHideout_B1F_Text_CameraGrunt3Seen, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_GRUNT_17, RocketHideout_B1F_Text_CameraGrunt3Beaten
 	applymovement VAR_TEMP_0, RocketHideout_B1F_Movement_GruntWalkRight
 	waitmovement 0
 	delay 55
 	applymovement VAR_TEMP_0, RocketHideout_B1F_Movement_GruntWalkLeft
 	waitmovement 0
-	msgbox RocketHideout_B1F_Text_CameraGrunt2Seen, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_GRUNT_18, RocketHideout_B1F_Text_CameraGrunt2Beaten
+	msgbox RocketHideout_B1F_Text_CameraGrunt4Seen, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_GRUNT_18, RocketHideout_B1F_Text_CameraGrunt4Beaten
+	applymovement VAR_TEMP_0, RocketHideout_B1F_Movement_GruntWalkRight
+	waitmovement 0
+	delay 55
+	applymovement VAR_TEMP_0, RocketHideout_B1F_Movement_GruntWalkLeft
+	waitmovement 0
+	msgbox RocketHideout_B1F_Text_CameraGrunt5Seen, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_GRUNT_19, RocketHideout_B1F_Text_CameraGrunt5Beaten
 	applymovement VAR_TEMP_0, RocketHideout_B1F_Movement_GruntWalkRight
 	waitmovement 0
 	setflag FLAG_HIDE_ROCKETHIDEOUT_ROCKETS
@@ -253,17 +260,35 @@ RocketHideout_B1F_Text_CameraGrunt1Seen:
     .string "Hey!\n"
     .string "Intruder alert!$"
 
-RocketHideout_B1F_Text_CameraGrunt1Beaten:
-    .string "Dang… I failed…$"
-
 RocketHideout_B1F_Text_CameraGrunt2Seen:
     .string "It's my turn! There's no escape!$"
+
+RocketHideout_B1F_Text_CameraGrunt3Seen:
+    .string "It's Grunt 3 whatup!$"
+
+RocketHideout_B1F_Text_CameraGrunt4Seen:
+    .string "It's Grunt 4 whatup!$"
+
+RocketHideout_B1F_Text_CameraGrunt5Seen:
+    .string "It's Grunt 5 whatup!$"
+
+RocketHideout_B1F_Text_CameraGrunt1Beaten:
+    .string "Dang… I failed…$"
 
 RocketHideout_B1F_Text_CameraGrunt2Beaten:
     .string "Surveillance cams are in the\n"
     .string "POKéMON statues.\p"
     .string "We'll keep appearing until you\n"
     .string "trip a secret switch.$"
+
+RocketHideout_B1F_Text_CameraGrunt3Beaten:
+    .string "Grunt 3 down bruhhhh.$"
+
+RocketHideout_B1F_Text_CameraGrunt4Beaten:
+    .string "Grunt 4 down bruhhhh.$"
+
+RocketHideout_B1F_Text_CameraGrunt5Beaten:
+    .string "Grunt 5 down bruhhhh.$"
 
 RocketHideout_B1F_EventScript_TrainerJed::
 	trainerbattle_single TRAINER_JED RocketHideout_B1F_Text_ScientistJedSeen, RocketHideout_B1F_Text_ScientistJedBeaten

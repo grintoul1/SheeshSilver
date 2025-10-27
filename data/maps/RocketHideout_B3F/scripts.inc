@@ -159,6 +159,12 @@ RocketHideout_B3F_Trigger_Silver::
 	turnobject OBJ_EVENT_ID_PLAYER, DIR_WEST
 	msgbox RocketHideout_B3F_Text_Rival, MSGBOX_DEFAULT
 	closemessage
+	call_if_eq VAR_STARTER_MON, 0, RocketHideout_Silver_Battle_Cyndaquil
+	call_if_eq VAR_STARTER_MON, 1, RocketHideout_Silver_Battle_Totodile
+	call_if_eq VAR_STARTER_MON, 2, RocketHideout_Silver_Battle_Chikorita
+	playbgm MUS_HG_ENCOUNTER_RIVAL, TRUE
+	msgbox RocketHideout_Text_RivalAfter, MSGBOX_DEFAULT
+	closemessage
 	applymovement LOCALID_ROCKETHIDEOUT3_SILVER, RocketHideout_B3F_Movement_SilverLeave
 	waitmovement 0
 	setflag FLAG_HIDE_ROCKETHIDEOUT3_SILVER
@@ -167,6 +173,40 @@ RocketHideout_B3F_Trigger_Silver::
 	fadedefaultbgm
 	release
 	end
+
+RocketHideout_Silver_Battle_Cyndaquil::
+	trainerbattle_no_intro TRAINER_RIVAL_CYNDAQUIL_3, RocketHideout_Text_RivalWin
+	return
+
+RocketHideout_Silver_Battle_Totodile::
+	trainerbattle_no_intro TRAINER_RIVAL_TOTODILE_3, RocketHideout_Text_RivalWin
+	return
+
+RocketHideout_Silver_Battle_Chikorita::
+	trainerbattle_no_intro TRAINER_RIVAL_CHIKORITA_3, RocketHideout_Text_RivalWin
+	return
+
+RocketHideout_Text_RivalWin:
+	.string "What that dragon tamer said... Maybe\n"
+	.string "there's some truth to it after all.$"
+
+RocketHideout_Text_RivalAfter:
+    .string "…I don't understand…\p"
+    .string "Is what that LANCE guy said true?\p"
+    .string "That I don't treat POKéMON properly?\p"
+    .string "Love…\p"
+    .string "Trust…\p"
+    .string "Are they really what I lack?\p"
+    .string "Are they keeping me from winning?\p"
+    .string "I… I just don't understand.\p"
+    .string "But it's not going to end here.\p"
+    .string "Not now. Not because of this.\p"
+    .string "I won't give up my dream of becoming\n"
+    .string "the world's best POKéMON trainer!$"
+
+RocketHideout_Text_RivalLoss:
+	.string "I knew it. Bleeding hearts like you are\p"
+	.string "weak after all.$"
 
 RocketHideout_B3F_Movement_SilverEnter:
 	walk_down
@@ -303,7 +343,10 @@ RocketHideout_B3F_Text_Rival:
     .string "Is there something I'm doing\n"
     .string "wrong?\p"
     .string "Could it be that love made his\n"
-    .string "team so powerful?$"
+    .string "team so powerful?\p"
+	.string "I need to know. You're going to help me\n"
+	.string "find out. Now.$"
+
 
 @=======[PETREL]==============================================================================================================================
 
