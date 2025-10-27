@@ -181,6 +181,7 @@ const struct RegionMapLocation gRegionMapEntries_Johto[] = {
     [MAPSEC_HIDDEN_GROVE] = { 0, 0, 1, 1, sMapName_HIDDEN_GROVE},
     [MAPSEC_BILLS_HOUSE] = { 0, 0, 1, 1, sMapName_BILLS_HOUSE},
     [MAPSEC_ASHEN_CRYPT] = { 0, 0, 1, 1, sMapName_ASHEN_CRYPT},
+    [MAPSEC_BATTLE_TOWER] = { 0, 0, 1, 1, sMapName_BATTLE_TOWER},
     [MAPSEC_RADIO_ROOM] = { 0, 0, 1, 1, sMapName_RADIO_ROOM},
 };
 

@@ -92,28 +92,29 @@
 #define MAPSEC_SKY_PILLAR                   0x55
 #define MAPSEC_SECRET_BASE                  0x56
 #define MAPSEC_DYNAMIC                      0x57
-#define MAPSEC_ROUTE_29                    0x58 //13
-#define MAPSEC_ROUTE_30                    0x59 //14
-#define MAPSEC_ROUTE_31                    0x5A //15
-#define MAPSEC_ROUTE_32                    0x5B //16
-#define MAPSEC_ROUTE_33                    0x5C //17
-#define MAPSEC_ROUTE_34                    0x5D //18
-#define MAPSEC_ROUTE_35                    0x5E //19
-#define MAPSEC_ROUTE_36                    0x5F // 1A
-#define MAPSEC_ROUTE_37                    0x60 // 1B
-#define MAPSEC_INDIGO_PLATEAU2               0x61
-#define MAPSEC_ROUTE_26                    0x62 //10
-#define MAPSEC_PROF_ELMS_LAB       0x63
-#define MAPSEC_INNER_DARK_CAVE       0x64
-#define MAPSEC_VIOLET_CITY_POND       0x65
-#define MAPSEC_LOWER_RUINS       0x66
-#define MAPSEC_INNER_UNION_CAVE       0x67
-#define MAPSEC_WELL_DEPTHS       0x68
-#define MAPSEC_INNER_ILEX_FOREST       0x69
-#define MAPSEC_BILLS_HOUSE       0x6A
-#define MAPSEC_HIDDEN_GROVE       0x6B
-#define MAPSEC_ASHEN_CRYPT       0x6C
-#define MAPSEC_RADIO_ROOM       0x6D
+#define MAPSEC_ROUTE_29                     0x58 //13
+#define MAPSEC_ROUTE_30                     0x59 //14
+#define MAPSEC_ROUTE_31                     0x5A //15
+#define MAPSEC_ROUTE_32                     0x5B //16
+#define MAPSEC_ROUTE_33                     0x5C //17
+#define MAPSEC_ROUTE_34                     0x5D //18
+#define MAPSEC_ROUTE_35                     0x5E //19
+#define MAPSEC_ROUTE_36                     0x5F // 1A
+#define MAPSEC_ROUTE_37                     0x60 // 1B
+#define MAPSEC_INDIGO_PLATEAU2              0x61
+#define MAPSEC_ROUTE_26                     0x62 //10
+#define MAPSEC_PROF_ELMS_LAB                0x63
+#define MAPSEC_INNER_DARK_CAVE              0x64
+#define MAPSEC_VIOLET_CITY_POND             0x65
+#define MAPSEC_LOWER_RUINS                  0x66
+#define MAPSEC_INNER_UNION_CAVE             0x67
+#define MAPSEC_WELL_DEPTHS                  0x68
+#define MAPSEC_INNER_ILEX_FOREST            0x69
+#define MAPSEC_BILLS_HOUSE                  0x6A
+#define MAPSEC_HIDDEN_GROVE                 0x6B
+#define MAPSEC_ASHEN_CRYPT                  0x6C
+#define MAPSEC_BATTLE_TOWER                 0x6D
+#define MAPSEC_RADIO_ROOM                   0x6E
 
 #define MAPSEC_JOHTO_COUNT                    MAPSEC_RADIO_ROOM + 0x01
 
