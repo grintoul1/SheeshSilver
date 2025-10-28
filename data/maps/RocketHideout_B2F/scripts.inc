@@ -555,6 +555,7 @@ RocketHideout_B2F_EventScript_ElectrodeDone::
 	setvar VAR_MAHOGANY_TOWN_STATE, 14
 	clearflag FLAG_HIDE_MAHOGANY_COP
 	setflag FLAG_HIDE_MAHOGANY_TOWN_FATMAN
+	clearflag FLAG_HIDE_MAHOGANY_TOWN_FRONTIER_NPCS
 	release
 	end
 

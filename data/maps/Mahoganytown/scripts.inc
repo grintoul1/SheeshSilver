@@ -1,4 +1,7 @@
 .set LOCALID_MAHOGANY_MERCHANT, 3
+.set LOCALID_MAHOGANY_DARACH, 10
+.set LOCALID_MAHOGANY_CAITLIN, 11
+.set LOCALID_MAHOGANY_CAITLIN_POKEMON, 12
 
 Mahoganytown_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, Mahoganytown_OnLoad
@@ -59,6 +62,7 @@ MahoganyTown_EventScript_TownTrigger::
 	setflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWGATE
 	setflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROWSTAIRS
 	setflag FLAG_HIDE_ROCKETHIDEOUT2_ARIANA_AND_GRUNT
+	setflag FLAG_HIDE_MAHOGANY_TOWN_FRONTIER_NPCS
 
 	setvar VAR_ROCKET_HIDEOUT_STATUE_1, 0
 	setvar VAR_ROCKET_HIDEOUT_STATUE_2, 0
@@ -312,3 +316,251 @@ MahoganyTown_Text_Baoba:
 	.string "the SAFARI ZONE!\p"
 	.string "We're a little out of the way, but\n"
 	.string "please come visit!$"
+
+
+
+
+
+
+
+MahoganyTown_Text_CaitlinPokemonIntro:
+	.string "POKEMON: Zig Zag!$"
+
+MahoganyTown_Text_CaitlinIntro:
+	.string "CAITLIN: ...$"
+
+MahoganyTown_Text_CaitlinIntroPart2:
+	.string "Darach...\p"
+	.string "This person is staring at me...$"
+
+MahoganyTown_Text_DarachPokemonIntro:
+	.string "DARACH: Where we dropping bois?$"
+
+MahoganyTown_Text_DarachPreBattleNormal:
+	.string "Normal fight esketit.$"
+
+MahoganyTown_Text_DarachWin:
+	.string "Bruhhhhhhh.$"
+
+MahoganyTown_Text_DarachNormalAfter:
+	.string "DARACH: Normal L god dayum.$"
+
+MahoganyTown_Text_CaitlinPreBattleNormal:
+	.string "CAITLIN: Normal fight part TUAH.$"
+
+MahoganyTown_Text_CaitlinWin:
+	.string "What the frick...$"
+
+MahoganyTown_Text_DarachNormalGiveNormalReward:
+	.string "DARACH: ACCIO 2 POTIONS.$"
+
+MahoganyTown_Text_DarachLeaving:
+	.string "Peace nerd + fart x 69.$"
+
+MahoganyTown_Text_CaitlinLeaving:
+	.string "CAITLIN: I'm finna whip this ho.$"
+
+MahoganyTown_Text_DarachPreBattleHard:
+	.string "Hard fight esketit.$"
+
+MahoganyTown_Text_DarachHardAfter:
+	.string "DARACH: Hard L god dayum.$"
+
+MahoganyTown_Text_CaitlinPreBattleHard:
+	.string "CAITLIN: Hard fight part TUAH.$"
+
+MahoganyTown_Text_DarachHardGiveHardReward:
+	.string "DARACH: ACCIO 4 POTIONS.$"
+
+MahoganyTown_Text_DeclineDarachChallenge:
+	.string "FAK OFF M8.$"
+
+MahoganyTown_Text_CaitlinDisappointed:
+	.string "CAITLIN: Sigh............$"
+
+MahoganyTown_EventScript_CaitlinLeave1::
+	walk_right
+	walk_right
+	face_left
+	step_end
+
+MahoganyTown_EventScript_DarachLeave1::
+	walk_down
+	walk_right
+	walk_right
+	walk_up
+	step_end
+
+MahoganyTown_EventScript_AllLeave::
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+MahoganyTown_EventScript_CaitlinPokemonIntro::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_TOGEPI, CRY_MODE_NORMAL
+	msgbox MahoganyTown_Text_CaitlinPokemonIntro, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+MahoganyTown_EventScript_CaitlinIntro::
+	lock
+	faceplayer
+	msgbox MahoganyTown_Text_CaitlinIntro, MSGBOX_DEFAULT
+	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_FaceUp
+	waitmovement 0
+	msgbox MahoganyTown_Text_CaitlinIntroPart2, MSGBOX_DEFAULT
+	faceplayer
+	closemessage
+	release
+	end
+
+MahoganyTown_EventScript_DarachIntro::
+	msgbox MahoganyTown_Text_DarachPokemonIntro, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_DAHLIACHALLENGE, FALSE 
+	switch VAR_RESULT
+	case 0, MahoganyTown_EventScript_DarachCaitlinBattleNormal
+	case 1, MahoganyTown_EventScript_DarachCaitlinBattleHard
+	case MULTI_B_PRESSED, MahoganyTown_EventScript_DeclineDarachChallenge
+	goto MahoganyTown_EventScript_DeclineDarachChallenge
+
+MahoganyTown_EventScript_DarachCaitlinBattleNormal::
+	msgbox MahoganyTown_Text_DarachPreBattleNormal, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_RIVAL_CYNDAQUIL_1, MahoganyTown_Text_DarachWin
+	msgbox MahoganyTown_Text_DarachNormalAfter, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_WalkInPlaceRight
+	waitmovement 0
+	msgbox MahoganyTown_Text_CaitlinPreBattleNormal, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_WalkRight1
+	applymovement LOCALID_MAHOGANY_CAITLIN_POKEMON, Common_Movement_WalkRight1
+	waitmovement 0
+	waitmovement 0
+	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_FaceUp
+	applymovement LOCALID_MAHOGANY_CAITLIN_POKEMON, Common_Movement_FaceUp
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
+	waitmovement 0
+	waitmovement 0
+	trainerbattle_no_intro TRAINER_RIVAL_TOTODILE_1, MahoganyTown_Text_CaitlinWin
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
+	applymovement LOCALID_MAHOGANY_DARACH, Common_Movement_WalkInPlaceRight
+	waitmovement 0
+	waitmovement 0
+	msgbox MahoganyTown_Text_DarachNormalGiveNormalReward, MSGBOX_DEFAULT
+	giveitem ITEM_POTION, 2
+	msgbox MahoganyTown_Text_DarachLeaving, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_WalkInPlaceUp
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
+	waitmovement 0
+	msgbox MahoganyTown_Text_CaitlinLeaving, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MAHOGANY_CAITLIN, MahoganyTown_EventScript_CaitlinLeave1
+	applymovement LOCALID_MAHOGANY_CAITLIN_POKEMON, MahoganyTown_EventScript_CaitlinLeave1
+	waitmovement 0
+	waitmovement 0
+	applymovement LOCALID_MAHOGANY_DARACH, MahoganyTown_EventScript_DarachLeave1
+	waitmovement 0
+	applymovement LOCALID_MAHOGANY_DARACH, Common_Movement_WalkRight1
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
+	waitmovement 0
+	delay 14
+	applymovement LOCALID_MAHOGANY_DARACH, MahoganyTown_EventScript_AllLeave
+	applymovement LOCALID_MAHOGANY_CAITLIN, MahoganyTown_EventScript_AllLeave
+	applymovement LOCALID_MAHOGANY_CAITLIN_POKEMON, MahoganyTown_EventScript_AllLeave
+	waitmovement 0
+	waitmovement 0
+	waitmovement 0
+	setflag FLAG_HIDE_MAHOGANY_TOWN_FRONTIER_NPCS
+	removeobject LOCALID_MAHOGANY_DARACH
+	removeobject LOCALID_MAHOGANY_CAITLIN
+	removeobject LOCALID_MAHOGANY_CAITLIN_POKEMON
+	release
+	end
+
+MahoganyTown_EventScript_DarachCaitlinBattleHard::
+	msgbox MahoganyTown_Text_DarachPreBattleHard, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_RIVAL_CHIKORITA_1, MahoganyTown_Text_DarachWin
+	msgbox MahoganyTown_Text_DarachHardAfter, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_WalkInPlaceRight
+	waitmovement 0
+	msgbox MahoganyTown_Text_CaitlinPreBattleHard, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_WalkRight1
+	applymovement LOCALID_MAHOGANY_CAITLIN_POKEMON, Common_Movement_WalkRight1
+	waitmovement 0
+	waitmovement 0
+	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_FaceUp
+	applymovement LOCALID_MAHOGANY_CAITLIN_POKEMON, Common_Movement_FaceUp
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
+	waitmovement 0
+	waitmovement 0
+	trainerbattle_no_intro TRAINER_RIVAL_TOTODILE_1, MahoganyTown_Text_CaitlinWin
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
+	applymovement LOCALID_MAHOGANY_DARACH, Common_Movement_WalkInPlaceRight
+	waitmovement 0
+	waitmovement 0
+	msgbox MahoganyTown_Text_DarachHardGiveHardReward, MSGBOX_DEFAULT
+	giveitem ITEM_POTION, 4
+	msgbox MahoganyTown_Text_DarachLeaving, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_WalkInPlaceUp
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
+	waitmovement 0
+	msgbox MahoganyTown_Text_CaitlinLeaving, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MAHOGANY_CAITLIN, MahoganyTown_EventScript_CaitlinLeave1
+	applymovement LOCALID_MAHOGANY_CAITLIN_POKEMON, MahoganyTown_EventScript_CaitlinLeave1
+	waitmovement 0
+	waitmovement 0
+	applymovement LOCALID_MAHOGANY_DARACH, MahoganyTown_EventScript_DarachLeave1
+	waitmovement 0
+	applymovement LOCALID_MAHOGANY_DARACH, Common_Movement_WalkRight1
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
+	waitmovement 0
+	delay 14
+	applymovement LOCALID_MAHOGANY_DARACH, MahoganyTown_EventScript_AllLeave
+	applymovement LOCALID_MAHOGANY_CAITLIN, MahoganyTown_EventScript_AllLeave
+	applymovement LOCALID_MAHOGANY_CAITLIN_POKEMON, MahoganyTown_EventScript_AllLeave
+	waitmovement 0
+	waitmovement 0
+	waitmovement 0
+	setflag FLAG_HIDE_MAHOGANY_TOWN_FRONTIER_NPCS
+	removeobject LOCALID_MAHOGANY_DARACH
+	removeobject LOCALID_MAHOGANY_CAITLIN
+	removeobject LOCALID_MAHOGANY_CAITLIN_POKEMON
+	release
+	end
+
+MahoganyTown_EventScript_DeclineDarachChallenge::
+	msgbox MahoganyTown_Text_DeclineDarachChallenge, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_WalkInPlaceRight
+	waitmovement 0
+	msgbox MahoganyTown_Text_CaitlinDisappointed, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+
+
+
+
+
