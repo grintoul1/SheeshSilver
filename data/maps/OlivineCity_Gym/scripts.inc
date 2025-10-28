@@ -243,6 +243,7 @@ OlivineCity_Gym_EventScript_JasmineVictory::
 	giveitem ITEM_TM_IRON_TAIL
 	msgbox OlivineCity_Gym_Text_JasmineIronTailSpeech, MSGBOX_DEFAULT
 	setvar VAR_OLIVINE_CITY_STATE, 8
+	setvar VAR_MAHOGANY_TOWN_STATE, 16
 	closemessage
 	release
 	end

@@ -15,20 +15,15 @@ MahoganyTown_EventScript_FixTree::
 	end
 
 Mahoganytown_OnFrame::
-	map_script_2 VAR_MAHOGANY_TOWN_STATE, 15, Mahoganytown_EventScript_RocketTrigger
+	map_script_2 VAR_SAFARI_ZONE_GATE_STATE, 1, Mahoganytown_EventScript_SafariZoneTrigger
 	.2byte 0
 
-Mahoganytown_EventScript_RocketTrigger::
+Mahoganytown_EventScript_SafariZoneTrigger::
 	lock
-	pokenavcall ElmPhoneRadioTowerRocketTakeoverText
+	pokenavcall MahoganyTown_Text_Baoba
 	waitmessage
-	setvar VAR_GOLDENROD_CITY_STATE, 6
-	clearflag FLAG_HIDE_GOLDENROD_ROCKETS
-	setflag FLAG_HIDE_GOLDENROD_ROCKET_SCOUT
-	setflag FLAG_HIDE_GOLDENROD_NPCS
-	clearflag FLAG_HIDE_ROCKET_GOLDENROD_RADIOTOWER_1
-	setvar VAR_MAHOGANY_TOWN_STATE, 16
-	delay 10
+	delay 30
+	setvar VAR_SAFARI_ZONE_GATE_STATE, 2
 	release
 	end
 
@@ -51,6 +46,7 @@ MahoganyTown_EventScript_TownTrigger::
 	clearflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE3 
 	clearflag FLAG_GOT_HIDDEN_POWER
 	clearflag FLAG_HIDE_ICE_PATH_KIMONO
+	clearflag FLAG_HIDE_CLIFF_EDGE_GATE_ENGINEERS
 
 	setflag FLAG_VISITED_MAHOGANY_TOWN
 	setflag FLAG_HIDE_LAKE_OF_RAGE_LANCE
@@ -302,18 +298,17 @@ MahoganyTown_Text_GymSign:
     .string "LEADER: PRYCE\p"
     .string "The Teacher of Winter's Harshness$"
 
-ElmPhoneRadioTowerRocketTakeoverText:
-	.string "PROF.ELM: {PLAYER}, how are\n"
-	.string "things going?\p"
-	.string "I called because something weird\n"
-	.string "is happening with the radio\l"
-	.string "broadcasts.\p"
-	.string "They were talking about TEAM\n"
-	.string "ROCKET.\p"
-	.string "{PLAYER}, do you know anything\n"
-	.string "about it?\p"
-	.string "Maybe TEAM ROCKET has returned.\n"
-	.string "No, that just can't be true.\p"
-	.string "Sorry to bug you.\n"
-	.string "Take care!$"
-
+MahoganyTown_Text_Baoba:
+	.string "{PLAYER}!\p"
+	.string "This is WARDEN BAOBA.\p"
+	.string "Sorry to have kept you waiting.\n"
+	.string "We've finally opened the\l"
+	.string "SAFARI ZONE!\p"
+	.string "Do you know where it is?\p"
+	.string "You know the GATE inside the cavern\n"
+	.string "in CIANWOOD CITY?\p"
+	.string "If you go through there and walk for\n"
+	.string "a short while, you should soon see\l"
+	.string "the SAFARI ZONE!\p"
+	.string "We're a little out of the way, but\n"
+	.string "please come visit!$"

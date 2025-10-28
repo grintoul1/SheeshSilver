@@ -85,7 +85,8 @@ MahoganyTown_Gym_EventScript_PryceVictory::
 	call Common_EventScript_SetGymTrainers
 	giveitem ITEM_TM_HAIL
 	msgbox MahoganyTown_Gym_Text_HailSpeech, MSGBOX_DEFAULT
-	setvar VAR_MAHOGANY_TOWN_STATE, 15
+    setvar VAR_SAFARI_ZONE_GATE_STATE, 1
+    setflag FLAG_HIDE_CLIFF_EDGE_GATE_ENGINEERS
     setrespawn HEAL_LOCATION_MAHOGANYTOWN
 	closemessage
 	release
