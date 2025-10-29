@@ -12,6 +12,7 @@ BlackthornCity_OnLoad::
 	goto_if_unset FLAG_BADGE05_GET, BlackThornCity_EventScript_MoveGymBoy
 	goto_if_unset FLAG_BADGE06_GET, BlackThornCity_EventScript_MoveGymBoy
 	goto_if_unset FLAG_BADGE07_GET, BlackThornCity_EventScript_MoveGymBoy
+	goto_if_lt VAR_GOLDENROD_CITY_STATE, 11, BlackThornCity_EventScript_MoveGymBoy
 	end
 
 BlackThornCity_EventScript_MoveGymBoy::
@@ -24,6 +25,8 @@ BlackthornCity_OnFrame::
 
 BlackthornCity_EventScript_CityEnter:: 
 	setflag FLAG_VISITED_BLACKTHORN_CITY
+	clearflag FLAG_HIDE_ROUTE45_POTTER
+	setvar VAR_POTTER_STATE, 1
 	callnative SetTimeBasedEncounters
 	end
 
@@ -82,6 +85,7 @@ BlackthornCity_EventScript_GymBoy::
 	goto_if_unset FLAG_BADGE05_GET, BlackThornCity_EventScript_GymBoyNotReady
 	goto_if_unset FLAG_BADGE06_GET, BlackThornCity_EventScript_GymBoyNotReady
 	goto_if_unset FLAG_BADGE07_GET, BlackThornCity_EventScript_GymBoyNotReady
+	goto_if_lt VAR_GOLDENROD_CITY_STATE, 11, BlackThornCity_EventScript_GymBoyNotReady
 	goto_if_eq VAR_BLACKTHORN_CITY_STATE, 1, BlackThornCity_EventScript_GymBoyBefore
 	msgbox BlackthornCity_Text_ClairIsBeaten, MSGBOX_DEFAULT
 	closemessage
