@@ -322,17 +322,20 @@ CianwoodCity_Text_GymSign:
 	.string "LEADER: CHUCK\p"
 	.string "His Roaring Fists Do the Talking$"
 
-CianwoodCity_EventScript_Pharmacy::
+CianwoodCity_EventScript_PharmacyBlocked::
 	lock
-	msgbox CianwoodCity_Text_PharmacySign, MSGBOX_SIGN
+	msgbox CianwoodCity_Text_PharmacyBlockedSign, MSGBOX_SIGN
 	closemessage
 	release
 	end
 
-CianwoodCity_Text_PharmacySign:
-	.string "500 Years of Tradition\p"
-	.string "CIANWOOD CITY PHARMACY\p"
-	.string "We Await Your Medicinal Queries$"
+CianwoodCity_Text_PharmacyBlockedSign:
+	.string "CIANWOOD PHARMACY\n"
+	.string "Notice for visitors:\p"
+	.string "We have now moved shop to the SAFARI\n"
+	.string "ZONE GATE.\p"
+	.string "We apologise for any inconvenience\n"
+	.string "caused.$"
 
 CianwoodCity_EventScript_CaveSign::
 	lock

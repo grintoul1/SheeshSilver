@@ -175,7 +175,18 @@ SafariZoneGate_Text_VitaminGuruSellWhatYouNeed:
 	.string "sell you what you need!$"
 
 
+SafariZoneGate_EventScript_Pharmacy::
+	lock
+	msgbox SafariZoneGate_Text_PharmacySign, MSGBOX_SIGN
+	closemessage
+	release
+	end
 
+SafariZoneGate_Text_PharmacySign:
+	.string "500 Years of Tradition\p"
+	.string "SAFARI ZONE GATE PHARMACY\n"
+	.string "(Formerly CIANWOOD CITY PHARMACY)\p"
+	.string "We Await Your Medicinal Queries$"
 
 
 

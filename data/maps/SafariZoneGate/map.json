@@ -191,12 +191,26 @@
       "elevation": 0,
       "dest_map": "MAP_SAFARI_ZONE_GATE_POKEMON_CENTER",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 20,
+      "y": 15,
+      "elevation": 0,
+      "dest_map": "MAP_CIANWOOD_SHOP",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [
 
   ],
   "bg_events": [
-
+    {
+      "type": "sign",
+      "x": 21,
+      "y": 16,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SafariZoneGate_EventScript_Pharmacy"
+    }
   ]
 }
