@@ -139,6 +139,7 @@
 #define MULTI_5FLOORS                      128
 #define MULTI_DAHLIACHALLENGE              129
 #define MULTI_STEVEN_GIFTS                 130
+#define MULTI_OLIVINE_GYM_CHALLENGE        131
 
 
 // Lilycove SS Tidal Multichoice Selections

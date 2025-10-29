@@ -1,5 +1,7 @@
 .set LOCALID_OLIVINE_CITY_GYM_NPC1, 3
 .set LOCALID_OLIVINE_CITY_GYM_NPC2, 2
+.set LOCALID_OLIVINE_CITY_GYM_BLAINE, 5
+.set LOCALID_OLIVINE_CITY_GYM_SURGE, 6
 
 OlivineCity_Gym_MapScripts::
 	.byte 0
@@ -243,7 +245,7 @@ OlivineCity_Gym_EventScript_JasmineVictory::
 	giveitem ITEM_TM_IRON_TAIL
 	msgbox OlivineCity_Gym_Text_JasmineIronTailSpeech, MSGBOX_DEFAULT
 	setvar VAR_OLIVINE_CITY_STATE, 8
-	setvar VAR_MAHOGANY_TOWN_STATE, 16
+	setvar VAR_MAHOGANY_TOWN_STATE, 17
 	closemessage
 	release
 	end
@@ -339,5 +341,367 @@ OlivineCity_Gym_Text_GymStatue:
 
 OlivineCity_Gym_Text_GymStatueCertified:
 	.string "OLIVINE CITY POKéMON GYM\p"
-	.string "JASMINE'S CERTIFIED TRAINERS:\n"
+	.string "CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"
+
+
+
+
+OlivineCity_Gym_Text_BlainePostLoss:
+	.string "I have lost already.$"
+
+OlivineCity_Gym_Text_BlaineIntro:
+	.string "BLAINE: (Explaining rules here.)\p"
+	.string "Who will you fight first?$"
+
+OlivineCity_Gym_Text_BlaineAskBlaineFirst:
+	.string "Want to fight me first?$"
+
+OlivineCity_Gym_Text_BlaineDeclineChallenge:
+	.string "OK, come back later then.$"
+
+OlivineCity_Gym_Text_BlaineReactionToBeingFirst:
+	.string "BLAINE: OK, I'm up first.$"
+
+OlivineCity_Gym_Text_BlaineAskSurgeFirst:
+	.string "Want to fight Surge first?$"
+
+OlivineCity_Gym_Text_BlaineReactionToBeingSecond:
+	.string "OK, Surge is up first.$"
+
+OlivineCity_Gym_Text_BlainePreFirstFight:
+	.string "I'm fighting first now.$"
+
+OlivineCity_Gym_Text_BlaineWin:
+	.string "GG! - Blaine.$"
+
+OlivineCity_Gym_Text_BlainePostFirstFight:
+	.string "BLAINE: You won my first fight.\p"
+	.string "Face Surge second now.$"
+
+OlivineCity_Gym_Text_BlainePreTMLine:
+	.string "Have this TM.$"
+
+OlivineCity_Gym_Text_BlaineFirstTMSpeech:
+	.string "This TM does this.\p"
+	.string "OK cya.$"
+
+OlivineCity_Gym_Text_BlainePreSecondFight:
+	.string "BLAINE: I'm fighting second now.$"
+
+OlivineCity_Gym_Text_BlainePostSecondFight:
+	.string "BLAINE: OK, you beat us both.\p"
+	.string "Have this badge.$"
+
+OlivineCity_Gym_Text_BlaineBadgeSpeech:
+	.string "This badge does this.\p"
+	.string "Have this TM too.$"
+
+OlivineCity_Gym_Text_BlaineSecondTMSpeech:
+	.string "This TM does this.$"
+
+
+
+
+OlivineCity_Gym_Text_SurgePostLoss:
+	.string "You have already beat me.$"
+
+OlivineCity_Gym_Text_SurgeIntro:
+	.string "SURGE: (Explaining rules here.)\p"
+	.string "Who will you fight first?$"
+
+OlivineCity_Gym_Text_SurgePreSecondFight:
+	.string "SURGE: I'm fighting second now.$"
+
+OlivineCity_Gym_Text_SurgeDeclineChallenge:
+	.string "OK, come back later then.$"
+
+OlivineCity_Gym_Text_SurgeWin:
+	.string "GG! - Surge.$"
+
+OlivineCity_Gym_Text_SurgePostSecondFight:
+	.string "SURGE: OK, you beat us both.\p"
+	.string "Have this badge.$"
+
+OlivineCity_Gym_Text_SurgeBadgeSpeech:
+	.string "This badge does this.\p"
+	.string "Have this TM too.$"
+
+OlivineCity_Gym_Text_SurgeSecondTMSpeech:
+	.string "This TM does this.$"
+
+OlivineCity_Gym_Text_SurgeAskBlaineFirst:
+	.string "Want to fight Blaine first?$"
+
+OlivineCity_Gym_Text_SurgeReactionToBeingSecond:
+	.string "OK, Blaine is up first.$"
+
+OlivineCity_Gym_Text_SurgeAskSurgeFirst:
+	.string "Want to fight me first?$"
+
+OlivineCity_Gym_Text_SurgeReactionToBeingFirst:
+	.string "SURGE: OK, I'm up first.$"
+
+OlivineCity_Gym_Text_SurgePreFirstFight:
+	.string "I'm fighting first now.$"
+
+OlivineCity_Gym_Text_SurgePostFirstFight:
+	.string "SURGE: You won my first fight.\p"
+	.string "Face Blaine second now.$"
+
+OlivineCity_Gym_Text_SurgePreTMLine:
+	.string "Have this TM.$"
+
+OlivineCity_Gym_Text_SurgeFirstTMSpeech:
+	.string "This TM does this.\p"
+	.string "OK cya.$"
+
+
+OlivineCity_Gym_EventScript_Blaine::
+	lock
+	faceplayer
+	goto_if_set FLAG_DEFEATED_OLIVINE_CITY_GYM, OlivineCity_Gym_EventScript_Blaine_Defeated
+	msgbox OlivineCity_Gym_Text_BlaineIntro, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_OLIVINE_GYM_CHALLENGE, FALSE
+	switch VAR_RESULT
+	case 0, OlivineCity_Gym_EventScript_BlaineAskFightBlaineFirst
+	case 1, OlivineCity_Gym_EventScript_BlaineAskFightSurgeFirst
+	case MULTI_B_PRESSED, OlivineCity_Gym_EventScript_BlaineDeclineChallenge
+	goto OlivineCity_Gym_EventScript_BlaineDeclineChallenge
+
+OlivineCity_Gym_EventScript_BlaineAskFightBlaineFirst::
+	msgbox OlivineCity_Gym_Text_BlaineAskBlaineFirst, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_YESNO, FALSE
+	switch VAR_RESULT
+	case MULTI_B_PRESSED, OlivineCity_Gym_EventScript_BlaineDeclineChallenge
+	case 0, OlivineCity_Gym_EventScript_BlaineConfirmedFightBlaineFirst
+	goto OlivineCity_Gym_EventScript_BlaineDeclineChallenge
+
+OlivineCity_Gym_EventScript_BlaineConfirmedFightBlaineFirst::
+	msgbox OlivineCity_Gym_Text_BlaineReactionToBeingFirst, MSGBOX_DEFAULT
+	closemessage
+	goto OlivineCity_Gym_EventScript_GymFightBlaineFirst
+
+OlivineCity_Gym_EventScript_BlaineAskFightSurgeFirst::
+	msgbox OlivineCity_Gym_Text_BlaineAskSurgeFirst, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_YESNO, FALSE
+	switch VAR_RESULT
+	case MULTI_B_PRESSED, OlivineCity_Gym_EventScript_BlaineDeclineChallenge
+	case 0, OlivineCity_Gym_EventScript_BlaineConfirmedFightSurgeFirst
+	goto OlivineCity_Gym_EventScript_BlaineDeclineChallenge
+
+OlivineCity_Gym_EventScript_BlaineConfirmedFightSurgeFirst::
+	msgbox OlivineCity_Gym_Text_BlaineReactionToBeingSecond, MSGBOX_DEFAULT
+	closemessage
+	goto OlivineCity_Gym_EventScript_GymFightSurgeFirst
+
+OlivineCity_Gym_EventScript_GymFightBlaineFirst::
+	fadescreen FADE_TO_BLACK
+	callnative RemoveFollowingPokemon
+	setobjectxy OBJ_EVENT_ID_PLAYER, 8, 8
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
+	applymovement LOCALID_OLIVINE_CITY_GYM_BLAINE, Common_Movement_FaceDown
+	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, Common_Movement_FaceDown
+	waitmovement 0
+	waitmovement 0
+	waitmovement 0
+	fadescreen FADE_FROM_BLACK
+	applymovement LOCALID_OLIVINE_CITY_GYM_BLAINE, Common_Movement_WalkInPlaceDown
+	waitmovement 0 
+	msgbox OlivineCity_Gym_Text_BlainePreFirstFight, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_OLIVINE_CITY_GYM_BLAINE, OlivineCity_Gym_Movement_BlaineForwardMovement
+	waitmovement 0
+	trainerbattle_no_intro TRAINER_RIVAL_CYNDAQUIL_1, OlivineCity_Gym_Text_BlaineWin
+	msgbox OlivineCity_Gym_Text_BlainePostFirstFight, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_OLIVINE_CITY_GYM_BLAINE, OlivineCity_Gym_Movement_BlaineBackMovement
+	waitmovement 0
+	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	msgbox OlivineCity_Gym_Text_SurgePreSecondFight, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, OlivineCity_Gym_Movement_SurgeForwardMovement
+	waitmovement 0
+	trainerbattle_no_intro TRAINER_RIVAL_TOTODILE_1, OlivineCity_Gym_Text_SurgeWin
+	msgbox OlivineCity_Gym_Text_SurgePostSecondFight, MSGBOX_DEFAULT
+	message OlivineCity_Gym_Text_ReceivedMineralBadge
+	waitmessage
+	call Common_EventScript_PlayGymBadgeFanfare
+	msgbox OlivineCity_Gym_Text_SurgeBadgeSpeech, MSGBOX_DEFAULT
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_DEFEATED_OLIVINE_CITY_GYM
+	addvar VAR_NUM_BADGES, 1
+	setvar VAR_0x8008, 6
+	call Common_EventScript_SetGymTrainers
+	giveitem ITEM_TM_IRON_TAIL
+	msgbox OlivineCity_Gym_Text_SurgeSecondTMSpeech, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, OlivineCity_Gym_Movement_SurgeBackMovement
+	waitmovement 0
+	applymovement LOCALID_OLIVINE_CITY_GYM_BLAINE, OlivineCity_Gym_Movement_BlaineForwardMovement
+	waitmovement 0
+	msgbox OlivineCity_Gym_Text_BlainePreTMLine, MSGBOX_DEFAULT
+	giveitem ITEM_TM_IRON_TAIL
+	msgbox OlivineCity_Gym_Text_BlaineFirstTMSpeech, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_OLIVINE_CITY_GYM_BLAINE, OlivineCity_Gym_Movement_BlaineBackMovement
+	waitmovement 0
+	setvar VAR_OLIVINE_CITY_STATE, 8
+	setvar VAR_MAHOGANY_TOWN_STATE, 17
+	closemessage
+	release
+	end
+
+
+
+
+
+OlivineCity_Gym_EventScript_Surge::
+	lock
+	faceplayer
+	goto_if_set FLAG_DEFEATED_OLIVINE_CITY_GYM, OlivineCity_Gym_EventScript_Surge_Defeated
+	msgbox OlivineCity_Gym_Text_SurgeIntro, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_OLIVINE_GYM_CHALLENGE, FALSE
+	switch VAR_RESULT
+	case 0, OlivineCity_Gym_EventScript_SurgeAskFightBlaineFirst
+	case 1, OlivineCity_Gym_EventScript_SurgeAskFightSurgeFirst
+	case MULTI_B_PRESSED, OlivineCity_Gym_EventScript_SurgeDeclineChallenge
+	goto OlivineCity_Gym_EventScript_SurgeDeclineChallenge
+
+OlivineCity_Gym_EventScript_SurgeAskFightBlaineFirst::
+	msgbox OlivineCity_Gym_Text_SurgeAskBlaineFirst, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_YESNO, FALSE
+	switch VAR_RESULT
+	case MULTI_B_PRESSED, OlivineCity_Gym_EventScript_SurgeDeclineChallenge
+	case 0, OlivineCity_Gym_EventScript_SurgeConfirmedFightBlaineFirst
+	goto OlivineCity_Gym_EventScript_SurgeDeclineChallenge
+
+OlivineCity_Gym_EventScript_SurgeConfirmedFightBlaineFirst::
+	msgbox OlivineCity_Gym_Text_SurgeReactionToBeingSecond, MSGBOX_DEFAULT
+	closemessage
+	goto OlivineCity_Gym_EventScript_GymFightBlaineFirst
+
+OlivineCity_Gym_EventScript_SurgeAskFightSurgeFirst::
+	msgbox OlivineCity_Gym_Text_SurgeAskSurgeFirst, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_YESNO, FALSE
+	switch VAR_RESULT
+	case MULTI_B_PRESSED, OlivineCity_Gym_EventScript_SurgeDeclineChallenge
+	case 0, OlivineCity_Gym_EventScript_SurgeConfirmedFightSurgeFirst
+	goto OlivineCity_Gym_EventScript_SurgeDeclineChallenge
+
+OlivineCity_Gym_EventScript_SurgeConfirmedFightSurgeFirst::
+	msgbox OlivineCity_Gym_Text_SurgeReactionToBeingFirst, MSGBOX_DEFAULT
+	closemessage
+	goto OlivineCity_Gym_EventScript_GymFightSurgeFirst
+
+OlivineCity_Gym_EventScript_GymFightSurgeFirst::
+	fadescreen FADE_TO_BLACK
+	callnative RemoveFollowingPokemon
+	setobjectxy OBJ_EVENT_ID_PLAYER, 8, 8
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
+	applymovement LOCALID_OLIVINE_CITY_GYM_BLAINE, Common_Movement_FaceDown
+	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, Common_Movement_FaceDown
+	waitmovement 0
+	waitmovement 0
+	waitmovement 0
+	fadescreen FADE_FROM_BLACK
+	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	msgbox OlivineCity_Gym_Text_SurgePreFirstFight, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, OlivineCity_Gym_Movement_SurgeForwardMovement
+	waitmovement 0
+	trainerbattle_no_intro TRAINER_RIVAL_TOTODILE_1, OlivineCity_Gym_Text_SurgeWin
+	msgbox OlivineCity_Gym_Text_SurgePostFirstFight, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, OlivineCity_Gym_Movement_SurgeBackMovement
+	waitmovement 0
+	applymovement LOCALID_OLIVINE_CITY_GYM_BLAINE, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	msgbox OlivineCity_Gym_Text_BlainePreSecondFight, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_OLIVINE_CITY_GYM_BLAINE, OlivineCity_Gym_Movement_BlaineForwardMovement
+	waitmovement 0
+	trainerbattle_no_intro TRAINER_RIVAL_CYNDAQUIL_1, OlivineCity_Gym_Text_BlaineWin
+	msgbox OlivineCity_Gym_Text_BlainePostSecondFight, MSGBOX_DEFAULT
+	message OlivineCity_Gym_Text_ReceivedMineralBadge
+	waitmessage
+	call Common_EventScript_PlayGymBadgeFanfare
+	msgbox OlivineCity_Gym_Text_BlaineBadgeSpeech, MSGBOX_DEFAULT
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_DEFEATED_OLIVINE_CITY_GYM
+	addvar VAR_NUM_BADGES, 1
+	setvar VAR_0x8008, 6
+	call Common_EventScript_SetGymTrainers
+	giveitem ITEM_TM_IRON_TAIL
+	msgbox OlivineCity_Gym_Text_BlaineSecondTMSpeech, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_OLIVINE_CITY_GYM_BLAINE, OlivineCity_Gym_Movement_BlaineBackMovement
+	waitmovement 0
+	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, OlivineCity_Gym_Movement_SurgeForwardMovement
+	waitmovement 0
+	msgbox OlivineCity_Gym_Text_SurgePreTMLine, MSGBOX_DEFAULT
+	giveitem ITEM_TM_IRON_TAIL
+	msgbox OlivineCity_Gym_Text_SurgeFirstTMSpeech, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, OlivineCity_Gym_Movement_SurgeBackMovement
+	waitmovement 0
+	setvar VAR_OLIVINE_CITY_STATE, 8
+	setvar VAR_MAHOGANY_TOWN_STATE, 17
+	closemessage
+	release
+	end
+
+
+
+
+
+
+
+OlivineCity_Gym_Movement_SurgeForwardMovement:
+	walk_left
+	walk_down
+	step_end
+
+OlivineCity_Gym_Movement_SurgeBackMovement:
+	walk_up
+	walk_right
+	face_down
+	step_end
+
+OlivineCity_Gym_Movement_BlaineBackMovement:
+	walk_up
+	walk_left
+	face_down
+	step_end
+
+OlivineCity_Gym_Movement_BlaineForwardMovement:
+	walk_right
+	walk_down
+	step_end
+
+OlivineCity_Gym_EventScript_SurgeDeclineChallenge::
+	msgbox OlivineCity_Gym_Text_SurgeDeclineChallenge, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+OlivineCity_Gym_EventScript_BlaineDeclineChallenge::
+	msgbox OlivineCity_Gym_Text_BlaineDeclineChallenge, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+OlivineCity_Gym_EventScript_Surge_Defeated::
+	msgbox OlivineCity_Gym_Text_SurgePostLoss, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+OlivineCity_Gym_EventScript_Blaine_Defeated::
+	msgbox OlivineCity_Gym_Text_BlainePostLoss, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+

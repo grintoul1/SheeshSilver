@@ -16,7 +16,7 @@ OlivineCity_MapScript_ClearWeather::
 	end
 
 OlivineCity_EventScript_CityTrigger:: @FLAGHEAP
-	setflag FLAG_HIDE_OLIVINE_CITY_GYM_JASMINE
+	setflag FLAG_HIDE_OLIVINE_CITY_GYM_LEADERS
 	setflag FLAG_HIDE_OLIVINE_SILVER
 	setflag FLAG_VISITED_OLIVINE_CITY
 	clearflag FLAG_SAFARI_ZONE_WEST_EXPANSION

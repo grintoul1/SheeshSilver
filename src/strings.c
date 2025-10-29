@@ -2218,3 +2218,6 @@ const u8 gText_Var1DotVar2_Metric[]                 = _("{STR_VAR_1}.{STR_VAR_2}
 const u8 gText_Corviknight[] = _("CORVIKNIGHT");
 const u8 gText_Escavalier[] = _("ESCAVALIER");
 const u8 gText_Tinkaton[] = _("TINKATON");
+
+const u8 gText_Blaine[] = _("BLAINE");
+const u8 gText_Surge[] = _("SURGE");

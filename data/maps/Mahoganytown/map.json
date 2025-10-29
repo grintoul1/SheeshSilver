@@ -564,7 +564,7 @@
       "y": 13,
       "elevation": 0,
       "var": "VAR_MAHOGANY_TOWN_STATE",
-      "var_value": "7",
+      "var_value": "16",
       "script": "MahoganyTown_EventScript_MerchantTrigger"
     },
     {
@@ -654,7 +654,7 @@
       "y": 14,
       "elevation": 0,
       "var": "VAR_MAHOGANY_TOWN_STATE",
-      "var_value": "7",
+      "var_value": "16",
       "script": "MahoganyTown_EventScript_MerchantTrigger"
     }
   ],

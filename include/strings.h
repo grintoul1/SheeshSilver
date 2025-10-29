@@ -3284,4 +3284,9 @@ extern const u8 gText_Corviknight[];
 extern const u8 gText_Escavalier[];
 extern const u8 gText_Tinkaton[];
 
+//new strings for olivine gym
+extern const u8 gText_Blaine[];
+extern const u8 gText_Surge[];
+
+
 #endif // GUARD_STRINGS_H

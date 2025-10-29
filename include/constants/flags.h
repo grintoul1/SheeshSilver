@@ -998,7 +998,7 @@
 #define FLAG_CAUGHT_RAIKOU                                          0x3B3
 #define FLAG_HIDE_ROUTE39_SHADOW                                    0x3B4
 #define FLAG_HIDE_OLIVINE_SILVER                                    0x3B5
-#define FLAG_HIDE_OLIVINE_CITY_GYM_JASMINE                          0x3B6
+#define FLAG_HIDE_OLIVINE_CITY_GYM_LEADERS                          0x3B6
 #define FLAG_HIDE_LIGHTHOUSE_JASMINE                                0x3B7
 #define FLAG_HIDE_ROUTE42_EUSINE                                    0x3B8
 #define FLAG_HIDE_ROUTE42_SUICUNE                                   0x3B9
