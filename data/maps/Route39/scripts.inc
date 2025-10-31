@@ -43,6 +43,7 @@ Route39_EventScript_LegendaryTrigger::
 
 	turnobject LOCALID_R39_BAOBA DIR_EAST
 	turnobject OBJ_EVENT_ID_PLAYER DIR_WEST
+
 Route39_EventScript_ChooseLegend::
 	msgbox Route39_Text_ChooseLegend, MSGBOX_DEFAULT
 	multichoice 20, 8, MULTI_GOLDSILVER, FALSE
@@ -114,8 +115,8 @@ Route39_Movement_Baoba4:
 	step_end
 
 Route39_EventScript_LegendaryTriggerGold::
-	setvar VAR_LUGIA_OR_HOOH, 2
-	goto Route39_EventScript_BaobaIntro
+	msgbox Route39_Text_BaobaReadTheGameTitle, MSGBOX_DEFAULT
+	goto Route39_EventScript_ChooseLegend
 
 Route39_EventScript_LegendaryTriggerSilver::
 	setvar VAR_LUGIA_OR_HOOH, 1
@@ -140,6 +141,14 @@ Route39_Text_ChooseLegend::
 	.string "shadow belong to a POKéMON?\p"
 	.string "Did you get a good look at it?\n"
 	.string "I can't tell what color it was...$"
+
+Route39_Text_BaobaReadTheGameTitle::
+	.string "...\p"
+	.string "Really...?\p"
+	.string "The game is called 'Sheesh Silver', and\n"
+	.string "you think you just saw Ho-Oh fly by?\p"
+	.string "How did you even manage to figure out\n"
+	.string "how to download this game?$"	
 
 Route39_Text_BaobaIntro::
 	.string "How strange...\p"

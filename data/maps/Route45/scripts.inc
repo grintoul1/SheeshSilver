@@ -193,6 +193,7 @@ Route45_EventScript_Potter::
     closemessage
     trainerbattle_no_intro TRAINER_RIVAL_TOTODILE_1, Route45_Text_PotterWin
     msgbox Route45_Text_PotterAfter, MSGBOX_DEFAULT
+    giveitem ITEM_CLEAR_BELL
     closemessage
     applymovement LOCALID_POTTER, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
