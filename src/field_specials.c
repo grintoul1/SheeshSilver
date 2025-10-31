@@ -4817,3 +4817,11 @@ void SwitchMonAbility(void)
         gSpecialVar_Result = FALSE;
     }
 }
+
+void TeleportCamera(void)
+{
+    MoveCameraAndRedrawMap(gSpecialVar_0x8004 - gSaveBlock1Ptr->pos.x,
+                           gSpecialVar_0x8005 - gSaveBlock1Ptr->pos.y);
+}
+
+

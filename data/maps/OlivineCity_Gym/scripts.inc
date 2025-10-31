@@ -499,6 +499,9 @@ OlivineCity_Gym_EventScript_GymFightBlaineFirst::
 	fadescreen FADE_TO_BLACK
 	callnative RemoveFollowingPokemon
 	setobjectxy OBJ_EVENT_ID_PLAYER, 8, 8
+	setvar VAR_0x8004, 8
+    setvar VAR_0x8005, 8
+    special TeleportCamera
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
 	applymovement LOCALID_OLIVINE_CITY_GYM_BLAINE, Common_Movement_FaceDown
 	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, Common_Movement_FaceDown
