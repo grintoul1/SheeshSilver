@@ -1,3 +1,5 @@
+.set LOCALID_POTTER, 25
+
 Route45_MapScripts::
 	.byte 0
 
@@ -180,3 +182,64 @@ Route45_Text_CamperQuentinAfter:
 Route45_Text_Sign:
     .string "ROUTE 45\n"
     .string "MOUNTAIN RD. AHEAD$"
+
+
+
+
+Route45_EventScript_Potter::
+    lock
+    faceplayer
+    msgbox Route45_Text_PotterBefore, MSGBOX_DEFAULT
+    closemessage
+    trainerbattle_no_intro TRAINER_RIVAL_TOTODILE_1, Route45_Text_PotterWin
+    msgbox Route45_Text_PotterAfter, MSGBOX_DEFAULT
+    closemessage
+    applymovement LOCALID_POTTER, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	delay 30
+	setfieldeffectargument 0, 1
+	dofieldeffect FLDEFF_NPCFLY_OUT
+	delay 15
+	removeobject LOCALID_POTTER
+    setflag FLAG_HIDE_ROUTE45_POTTER
+	waitfieldeffect FLDEFF_NPCFLY_OUT
+    delay 20
+	setvar VAR_GOLDENROD_CITY_STATE, 6
+	clearflag FLAG_HIDE_GOLDENROD_ROCKETS
+	setflag FLAG_HIDE_GOLDENROD_ROCKET_SCOUT
+	setflag FLAG_HIDE_GOLDENROD_NPCS
+	clearflag FLAG_HIDE_ROCKET_GOLDENROD_RADIOTOWER_1
+    goto Route45_EventScript_RocketTrigger
+
+Route45_EventScript_RocketTrigger::
+    lock
+	pokenavcall ElmPhoneRadioTowerRocketTakeoverText
+	waitmessage
+    delay 10
+	release
+	end
+
+ElmPhoneRadioTowerRocketTakeoverText:
+	.string "PROF.ELM: {PLAYER}, how are\n"
+	.string "things going?\p"
+	.string "I called because something weird\n"
+	.string "is happening with the radio\l"
+	.string "broadcasts.\p"
+	.string "They were talking about TEAM\n"
+	.string "ROCKET.\p"
+	.string "{PLAYER}, do you know anything\n"
+	.string "about it?\p"
+	.string "Maybe TEAM ROCKET has returned.\n"
+	.string "No, that just can't be true.\p"
+	.string "Sorry to bug you.\n"
+	.string "Take care!$"
+
+Route45_Text_PotterBefore:
+    .string "Before text.$"
+
+Route45_Text_PotterWin:
+    .string "WP.$"
+
+Route45_Text_PotterAfter:
+    .string "Hope this works.$"
+

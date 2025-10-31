@@ -41,6 +41,7 @@ GoldenrodCity_RadioTower_5F_EventScript_Petrel::
 	giveitem ITEM_BASEMENT_KEY
 	setvar VAR_GOLDENROD_CITY_STATE, 7
 	clearflag FLAG_HIDE_GOLDENROD_UNDERGROUND_KIMONO
+	clearflag FLAG_HIDE_GOLDENROD_UNDERGROUND_LUCY
 	closemessage
 	release
 	end

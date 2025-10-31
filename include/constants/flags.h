@@ -712,9 +712,9 @@
 #define FLAG_HIDE_CLIFF_EDGE_GATE_ENGINEERS  0x299 // Unused Flag
 #define FLAG_HIDE_MAHOGANY_TOWN_FRONTIER_NPCS  0x29A // Unused Flag
 #define FLAG_HIDE_SAFARIZONEGATE_THORTON  0x29B // Unused Flag
-#define FLAG_UNUSED_0x29C  0x29C // Unused Flag
+#define FLAG_HIDE_ROUTE45_POTTER  0x29C // Unused Flag
 #define FLAG_UNUSED_0x29D  0x29D // Unused Flag
-#define FLAG_UNUSED_0x29E  0x29E // Unused Flag
+#define FLAG_HIDE_GOLDENROD_UNDERGROUND_LUCY  0x29E // Unused Flag
 #define FLAG_UNUSED_0x29F  0x29F // Unused Flag
 #define FLAG_UNUSED_0x2A0  0x2A0 // Unused Flag
 #define FLAG_UNUSED_0x2A1  0x2A1 // Unused Flag

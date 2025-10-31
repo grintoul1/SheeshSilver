@@ -1,4 +1,5 @@
 .set LOCALID_GOLDENROD_UNDERGROUND_KIMONO, 12
+.set LOCALID_GOLDENROD_UNDERGROUND_LUCY, 13
 
 GoldenrodCity_UndergroundTunnel_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, GoldenrodCity_UndergroundTunnel_OnLoad
@@ -71,9 +72,9 @@ GoldenrodCity_UndergroundTunnel_Movement_Kimono_WalkToPlayerBot:
 	step_end
 
 GoldenrodCity_UndergroundTunnel_Movement_Kimono_WalkToPlayerTop:
+	walk_left
+	walk_left
 	walk_up
-	walk_left
-	walk_left
 	walk_left
 	walk_left
 	step_end
@@ -443,3 +444,134 @@ GoldenrodUnderground_Text_KeyOpenedDoor:
 
 GoldenrodUnderground_Text_NoEntry:
     .string "NO ENTRY BEYOND THIS POINT$"
+
+
+
+
+
+
+
+
+
+
+GoldenrodCity_UndergroundTunnel_EventScript_Lucy::
+	lock
+	faceplayer
+	msgbox GoldenrodCity_UndergroundTunnel_Text_LucyIntro, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_DAHLIACHALLENGE, FALSE 
+	switch VAR_RESULT
+	case 0, GoldenrodCity_UndergroundTunnel_EventScript_LucyBattleNormal
+	case 1, GoldenrodCity_UndergroundTunnel_EventScript_LucyBattleHard
+	case MULTI_B_PRESSED, GoldenrodCity_UndergroundTunnel_EventScript_DeclineLucyChallenge
+	goto GoldenrodCity_UndergroundTunnel_EventScript_DeclineLucyChallenge
+
+GoldenrodCity_UndergroundTunnel_EventScript_LucyBattleNormal::
+	msgbox GoldenrodCity_UndergroundTunnel_Text_LucyPreBattleNormal, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_RIVAL_CYNDAQUIL_1, GoldenrodCity_UndergroundTunnel_Text_LucyWin
+	msgbox GoldenrodCity_UndergroundTunnel_Text_LucyNormalAfter, MSGBOX_DEFAULT
+	giveitem ITEM_POTION, 2
+	msgbox GoldenrodCity_UndergroundTunnel_Text_LucyLeaving, MSGBOX_DEFAULT
+	closemessage
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_0, 11, GoldenrodCity_UndergroundTunnel_EventScript_LucyLeave1
+	call_if_ge VAR_TEMP_0, 12, GoldenrodCity_UndergroundTunnel_EventScript_LucyLeave2
+	waitmovement 0
+	setflag FLAG_HIDE_GOLDENROD_UNDERGROUND_LUCY
+	removeobject LOCALID_GOLDENROD_UNDERGROUND_LUCY
+	fadedefaultbgm
+	release
+	end
+
+GoldenrodCity_UndergroundTunnel_EventScript_LucyBattleHard::
+	msgbox GoldenrodCity_UndergroundTunnel_Text_LucyPreBattleHard, MSGBOX_DEFAULT
+	closemessage
+	@special SetRandomStatus
+	trainerbattle_no_intro TRAINER_RIVAL_CYNDAQUIL_1, GoldenrodCity_UndergroundTunnel_Text_LucyWin
+	msgbox GoldenrodCity_UndergroundTunnel_Text_LucyHardAfter, MSGBOX_DEFAULT
+	giveitem ITEM_POTION, 4
+	msgbox GoldenrodCity_UndergroundTunnel_Text_LucyLeaving, MSGBOX_DEFAULT
+	closemessage
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_0, 11, GoldenrodCity_UndergroundTunnel_EventScript_LucyLeave1
+	call_if_ge VAR_TEMP_0, 12, GoldenrodCity_UndergroundTunnel_EventScript_LucyLeave2
+	waitmovement 0
+	setflag FLAG_HIDE_GOLDENROD_UNDERGROUND_LUCY
+	removeobject LOCALID_GOLDENROD_UNDERGROUND_LUCY
+	fadedefaultbgm
+	release
+	end
+
+GoldenrodCity_UndergroundTunnel_EventScript_DeclineLucyChallenge::
+	msgbox GoldenrodCity_UndergroundTunnel_Text_DeclineLucyChallenge, MSGBOX_DEFAULT
+	closemessage
+	fadedefaultbgm
+	release
+	end
+
+GoldenrodCity_UndergroundTunnel_Text_LucyIntro:
+    .string "Yo, which fight?$"
+
+GoldenrodCity_UndergroundTunnel_Text_LucyPreBattleNormal:
+    .string "Cool, normal fight.$"
+
+GoldenrodCity_UndergroundTunnel_Text_LucyWin:
+    .string "You win! Yay!$"
+
+GoldenrodCity_UndergroundTunnel_Text_LucyNormalAfter:
+    .string "Here, 2 scales.$"
+
+GoldenrodCity_UndergroundTunnel_Text_LucyLeaving:
+    .string "K bye.$"
+
+GoldenrodCity_UndergroundTunnel_Text_LucyPreBattleHard:
+    .string "Cool, hard fight.$"
+
+GoldenrodCity_UndergroundTunnel_Text_LucyHardAfter:
+    .string "Here, 4 scales.$"
+
+GoldenrodCity_UndergroundTunnel_Text_DeclineLucyChallenge:
+    .string "Cool, no fight.$"
+
+
+
+GoldenrodCity_UndergroundTunnel_EventScript_LucyLeave1:
+	applymovement LOCALID_GOLDENROD_UNDERGROUND_LUCY, GoldenrodCity_UndergroundTunnel_Movement_LucyLeave1
+	waitmovement 0
+	return
+
+GoldenrodCity_UndergroundTunnel_EventScript_LucyLeave2:
+	applymovement LOCALID_GOLDENROD_UNDERGROUND_LUCY, GoldenrodCity_UndergroundTunnel_Movement_LucyLeave2
+	waitmovement 0
+	return
+
+GoldenrodCity_UndergroundTunnel_Movement_LucyLeave1:
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+GoldenrodCity_UndergroundTunnel_Movement_LucyLeave2:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+
+
+
+
+
+
+
