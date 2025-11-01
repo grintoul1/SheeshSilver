@@ -17,7 +17,7 @@ WhirlIslands_B1F_EventScript_Item_PP_Max::
 
 WhirlIslands_B1F_EventScript_CrasherWake::
 	trainerbattle_single TRAINER_EUGENE, WhirlIslands_B1F_Text_CrasherWakeSeen, WhirlIslands_B1F_Text_CrasherWakeBeaten
-	msgbox Route39_Text_CrasherWakeAfter, MSGBOX_AUTOCLOSE
+	msgbox WhirlIslands_B1F_Text_CrasherWakeAfter, MSGBOX_AUTOCLOSE
 	end
 
 WhirlIslands_B1F_Text_CrasherWakeSeen:
