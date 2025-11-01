@@ -233,8 +233,8 @@ EventScript_ResetAllMapFlags::
 	clearflag FLAG_HIDE_AZALEA_TOWN_CUT_MASTER
 	clearflag FLAG_UNUSED_UNSET6
 	clearflag FLAG_UNUSED_UNSET7
-	clearflag FLAG_UNUSED_UNSET8
-	clearflag FLAG_UNUSED_UNSET9
+	// clearflag FLAG_UNUSED_UNSET8
+	// clearflag FLAG_UNUSED_UNSET9
 	clearflag FLAG_BADGE09_GET
 	clearflag FLAG_BADGE10_GET
 	clearflag FLAG_BADGE11_GET
@@ -276,7 +276,7 @@ EventScript_ResetAllMapFlags::
 	setvar VAR_TOHJO_FALLS_GIOVANNI_STATE, 0
 	setvar VAR_ROUTE22_GIOVANNI_STATE, 0
 	setvar VAR_ROUTE27_BAOBA_CALL, 0
-	setvar VAR_UNUSED_HNS_VAR6, 0
+	// setvar VAR_UNUSED_HNS_VAR6, 0
 	setvar VAR_UNUSED_HNS_VAR7, 0
 
 	additem ITEM_EXP_SHARE

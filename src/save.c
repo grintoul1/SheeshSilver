@@ -947,14 +947,14 @@ u8 LoadGameSave(u8 saveType)
         FlagClear(FLAG_HIDE_AZALEA_TOWN_CUT_MASTER);
         FlagClear(FLAG_UNUSED_UNSET6);
         FlagClear(FLAG_UNUSED_UNSET7);
-        FlagClear(FLAG_UNUSED_UNSET8);
-        FlagClear(FLAG_UNUSED_UNSET9);
+        // FlagClear(FLAG_UNUSED_UNSET8);
+        // FlagClear(FLAG_UNUSED_UNSET9);
         VarSet(VAR_TOHJO_FALLS_GIOVANNI_STATE, 0);
         VarSet(VAR_ROUTE22_GIOVANNI_STATE, 0);
         VarSet(VAR_ROUTE27_BAOBA_CALL, 0);
         VarSet(VAR_THORTON_STATE, 0);
         // VarSet(VAR_UNUSED_HNS_VAR5, 0);
-        VarSet(VAR_UNUSED_HNS_VAR6, 0);
+        // VarSet(VAR_UNUSED_HNS_VAR6, 0);
         VarSet(VAR_UNUSED_HNS_VAR7, 0);
         gSaveBlock1Ptr->versionId = 2;
     }
