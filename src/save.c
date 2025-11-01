@@ -955,7 +955,7 @@ u8 LoadGameSave(u8 saveType)
         VarSet(VAR_THORTON_STATE, 0);
         // VarSet(VAR_UNUSED_HNS_VAR5, 0);
         // VarSet(VAR_UNUSED_HNS_VAR6, 0);
-        VarSet(VAR_UNUSED_HNS_VAR7, 0);
+        VarSet(VAR_SLOWPOKE_WELL_B2B_STATE, 0);
         gSaveBlock1Ptr->versionId = 2;
     }
     if (VarGet(VAR_ROUTE27_STATE) >= 1){

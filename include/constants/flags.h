@@ -792,7 +792,7 @@
 #define FLAG_GOT_POISON_BARB                                        0x2E5
 #define FLAG_HIDE_SUDOWOODO                                         0x2E6
 #define FLAG_HIDE_UNION_CAVE_LAPRAS                                 0x2E7
-#define FLAG_GOT_CHARCOAL                                           0x2E8
+#define FLAG_GOT_FIRE_STONE                                         0x2E8
 #define FLAG_HIDE_CELEBI                                            0x2E9
 #define FLAG_HIDE_ILEX_FOREST_KURT                                  0x2EA
 #define FLAG_MOVE_TUTOR_TAUGHT_HEADBUTT                             0x2EB

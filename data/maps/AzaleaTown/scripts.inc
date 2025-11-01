@@ -31,13 +31,14 @@ AzaleaTown_EventScript_Trigger:: @flagheap
 	clearflag FLAG_HIDE_AZALEA_TOWN_ROCKETS
 	clearflag FLAG_HIDE_AZALEA_TOWN_WELL_ROCKET
 	clearflag FLAG_HIDE_KURT_1
-	clearflag FLAG_GOT_CHARCOAL
+	clearflag FLAG_GOT_FIRE_STONE
 	clearflag FLAG_HIDE_AZALEA_TOWN_FARFETCHD
 	clearflag FLAG_HIDE_AZALEA_TOWN_CUT_MASTER
 	clearflag FLAG_MOVE_TUTOR_TAUGHT_HEADBUTT
 
 	removeitem ITEM_HM_SURF
 	setvar VAR_AZALEA_TOWN_STATE, 1
+	setvar VAR_SLOWPOKE_WELL_B2B_STATE, 1
 	end
 
 AzaleaTown_EventScript_Rocket1::

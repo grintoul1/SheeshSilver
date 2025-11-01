@@ -26,6 +26,7 @@ AzaleaTown_KurtsHouse_EventScript_KurtBefore::
 	removeobject LOCALID_AZALEA_TOWN_KURT_BEFORE
 	setflag FLAG_HIDE_KURT_1
 	setflag FLAG_HIDE_AZALEA_TOWN_WELL_ROCKET
+	setvar VAR_SLOWPOKE_WELL_B2B_STATE, 1
 	setvar VAR_AZALEA_TOWN_STATE, 2
 	release
 	end

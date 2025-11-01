@@ -283,7 +283,7 @@ EventScript_ResetAllMapFlags::
 	setvar VAR_ROUTE22_GIOVANNI_STATE, 0
 	setvar VAR_ROUTE27_BAOBA_CALL, 0
 	// setvar VAR_UNUSED_HNS_VAR6, 0
-	setvar VAR_UNUSED_HNS_VAR7, 0
+	setvar VAR_SLOWPOKE_WELL_B2B_STATE, 0
 
 	additem ITEM_EXP_SHARE
 
