@@ -3,7 +3,7 @@
   "name": "NewBarkTown_Lab",
   "layout": "LAYOUT_NEW_BARK_TOWN_LAB",
   "music": "MUS_HG_ELM_LAB",
-  "region_map_section": "MAPSEC_NEW_BARK_TOWN",
+  "region_map_section": "MAPSEC_PROF_ELMS_LAB",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_NONE",
