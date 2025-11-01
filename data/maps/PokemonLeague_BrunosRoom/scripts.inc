@@ -12,6 +12,7 @@ PokemonLeague_BrunosRoom_OnResume::
 	special DoPokemonLeagueLightingEffect
 	clearflag FLAG_DEFEATED_BRUNO                                          
 	clearflag FLAG_DEFEATED_JASMINE
+	setvar VAR_BRUNOS_ROOM_STATE, 1
 	end
 
 PokemonLeague_BrunosRoom_EventScript_Bruno::

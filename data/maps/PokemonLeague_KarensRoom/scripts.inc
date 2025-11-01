@@ -12,6 +12,7 @@ PokemonLeague_KarensRoom_OnResume::
 	special DoPokemonLeagueLightingEffect
 	clearflag FLAG_DEFEATED_KAREN                                          
 	clearflag FLAG_DEFEATED_MORTY
+	setvar VAR_KARENS_ROOM_STATE, 1
 	end
 
 PokemonLeague_KarensRoom_EventScript_Karen::

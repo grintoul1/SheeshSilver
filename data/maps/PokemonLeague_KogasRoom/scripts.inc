@@ -12,6 +12,7 @@ PokemonLeague_KogasRoom_OnResume::
 	special DoPokemonLeagueLightingEffect
 	clearflag FLAG_DEFEATED_KOGA                                          
 	clearflag FLAG_DEFEATED_GIOVANNI
+	setvar VAR_KOGAS_ROOM_STATE, 1
 	end
 
 PokemonLeague_KogasRoom_EventScript_Koga::
