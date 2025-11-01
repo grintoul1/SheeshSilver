@@ -13,12 +13,6 @@ Route36_OnTransition:
 Route36_EventScript_RockSmashGuy::
 	lock
 	faceplayer
-	goto_if_set FLAG_HIDE_SUDOWOODO, Route36_EventScript_RockSmashGuy2
-	msgbox Route36_Text_RockSmashGuy1, MSGBOX_DEFAULT
-	closemessage
-	release
-	end
-Route36_EventScript_RockSmashGuy2::
 	goto_if_set FLAG_RECEIVED_HM_ROCK_SMASH, Route36_EventScript_RockSmashGuy3
 	msgbox Route36_Text_RockSmashGuy2, MSGBOX_DEFAULT
 	giveitem ITEM_HM_ROCK_SMASH
@@ -65,10 +59,6 @@ Route36_EventScript_Arthur::
 	end
 Route36_EventScript_ArthurYes::
 	msgbox Route36_Text_ArthurGivesGift, MSGBOX_DEFAULT
-	giveitem ITEM_HARD_STONE
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_GOT_HARD_STONE
-	msgbox Route36_Text_ArthurGaveGift, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -225,9 +215,7 @@ Route36_Text_RockSmashGuy1:
 	.string "But I couldn't! I'm a failure!$"
 
 Route36_Text_RockSmashGuy2:
-	.string "Did you clear that wretched tree?\p"
-	.string "I'm impressed!\n"
-	.string "I want you to have this.$"
+	.string "Quick! Take This!$"
 
 Route36_Text_RockSmashGuy3:
 	.string "That happens to be ROCK SMASH.\p"
@@ -283,12 +271,7 @@ Route36_Text_ArthurNope:
 	.string "Not quite!$"
 
 Route36_Text_ArthurGivesGift:
-	.string "Here. You can have this.$"
-
-Route36_Text_ArthurGaveGift:
-	.string "ARTHUR: A POKéMON that uses rock-\n"
-	.string "type moves should hold on to that.\p"
-	.string "It pumps up rock-type attacks.$"
+	.string "Yup.$"
 
 Route36_Text_ArthurThursday:
 	.string "ARTHUR: I'm ARTHUR of Thursday.\n"
