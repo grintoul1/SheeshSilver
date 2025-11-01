@@ -715,8 +715,8 @@
 #define FLAG_HIDE_ROUTE45_POTTER  0x29C // Unused Flag
 #define FLAG_UNUSED_0x29D  0x29D // Unused Flag
 #define FLAG_HIDE_GOLDENROD_UNDERGROUND_LUCY  0x29E // Unused Flag
-#define FLAG_UNUSED_0x29F  0x29F // Unused Flag
-#define FLAG_UNUSED_0x2A0  0x2A0 // Unused Flag
+#define FLAG_RECEIVED_MUSCLE_BAND  0x29F // Unused Flag
+#define FLAG_RECEIVED_WISE_GLASSES  0x2A0 // Unused Flag
 #define FLAG_UNUSED_0x2A1  0x2A1 // Unused Flag
 #define FLAG_UNUSED_0x2A2  0x2A2 // Unused Flag
 #define FLAG_UNUSED_0x2A3  0x2A3 // Unused Flag
@@ -1245,7 +1245,7 @@
 #define FLAG_ITEM_ROUTE_31_ANTIDOE                                  0x4A1 
 #define FLAG_ITEM_ROUTE_31_POKEBALL                                 0x4A2 
 #define FLAG_ITEM_VIOLET_CITY_PECHA_BERRY                           0x4A3 
-#define FLAG_ITEM_VIOLET_CITY_RARE_CANDY                            0x4A4 
+#define FLAG_ITEM_VIOLET_CITY_SHELL_BELL                            0x4A4 
 #define FLAG_ITEM_VIOLET_CITY_HYPER_POTION                          0x4A5 
 #define FLAG_EXP_SHARE                                              0x4A6 //EXP SHARE
 #define FLAG_ITEM_SPROUT_TOWER_PARALYZE_HEAL                        0x4A7 

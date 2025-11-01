@@ -242,8 +242,8 @@ VioletCity_EventScript_GymSageTower::
 	release
 	end
 
-VioletCity_EventScript_ItemRareCandy::
-	finditem ITEM_RARE_CANDY
+VioletCity_EventScript_ShellBell::
+	finditem ITEM_SHELL_BELL
 	end
 
 VioletCity_EventScript_ItemPechaBerry::
