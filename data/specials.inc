@@ -583,6 +583,7 @@ gSpecials::
 	def_special RemoveSafariBalls
 	def_special ShowBugContestChosenMon
 	def_special DoPokemonLeagueLightingEffect
+	def_special StopPokemonLeagueLightingEffectTask
 	def_special SetVermilionTrashCans
 	def_special SwitchMonAbility
 	@def_special HealNoneFaintedPartyMons

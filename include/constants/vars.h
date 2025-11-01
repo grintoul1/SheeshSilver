@@ -172,9 +172,9 @@
 #define VAR_TOHJO_FALLS_GIOVANNI_STATE                   0x4098
 #define VAR_LILYCOVE_CONTEST_LOBBY_STATE                 0x4099 //Not used in HnS but may be later
 #define VAR_ROUTE22_GIOVANNI_STATE                       0x409A
-#define VAR_ROUTE27_BAOBA_CALL                              0x409B 
+#define VAR_ROUTE27_BAOBA_CALL                           0x409B 
 #define VAR_THORTON_STATE                                0x409C
-#define VAR_UNUSED_HNS_VAR5                              0x409D 
+#define VAR_BRUNOS_ROOM_STATE                            0x409D 
 #define VAR_UNUSED_HNS_VAR6                              0x409E
 #define VAR_UNUSED_HNS_VAR7                              0x409F// HnS Vars end
 #define VAR_SLATEPORT_HARBOR_STATE                       0x40A0
@@ -201,10 +201,10 @@
 #define VAR_TRICK_HOUSE_ENTER_FROM_CORRIDOR              0x40B5
 #define VAR_TRICK_HOUSE_PUZZLE_7_STATE_2                 0x40B6 // Leftover from RS, never set
 #define VAR_SLATEPORT_FAN_CLUB_STATE                     0x40B7
-#define VAR_POTTER_STATE                                0x40B8 // Unused Var
+#define VAR_POTTER_STATE                                 0x40B8 // Unused Var
 #define VAR_MT_PYRE_STATE                                0x40B9
 #define VAR_NEW_MAUVILLE_STATE                           0x40BA
-#define VAR_UNUSED_0x40BB                                0x40BB // Unused Var
+#define VAR_KOGAS_ROOM_STATE                             0x40BB // Unused Var
 #define VAR_BRAVO_TRAINER_BATTLE_TOWER_ON                0x40BC
 #define VAR_JAGGED_PASS_ASH_WEATHER                      0x40BD
 #define VAR_GLASS_WORKSHOP_STATE                         0x40BE

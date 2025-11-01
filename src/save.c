@@ -935,10 +935,10 @@ u8 LoadGameSave(u8 saveType)
         FlagSet(FLAG_HIDE_ROUTE22_GIOVANNI_SILVER);
         //FlagSet(FLAG_UNUSED_SET3);
         //FlagSet(FLAG_UNUSED_SET4);
-        FlagSet(FLAG_UNUSED_SET5);
-        FlagSet(FLAG_UNUSED_SET6);
-        FlagSet(FLAG_UNUSED_SET7);
-        FlagSet(FLAG_UNUSED_SET8);
+        // FlagSet(FLAG_UNUSED_SET5);
+        // FlagSet(FLAG_UNUSED_SET6);
+        // FlagSet(FLAG_UNUSED_SET7);
+        // FlagSet(FLAG_UNUSED_SET8);
         FlagSet(FLAG_UNUSED_SET9);
         FlagClear(FLAG_RECEIVED_ODD_EGG);
         FlagClear(FLAG_VISITED_KANTO);
@@ -953,7 +953,7 @@ u8 LoadGameSave(u8 saveType)
         VarSet(VAR_ROUTE22_GIOVANNI_STATE, 0);
         VarSet(VAR_ROUTE27_BAOBA_CALL, 0);
         VarSet(VAR_THORTON_STATE, 0);
-        VarSet(VAR_UNUSED_HNS_VAR5, 0);
+        // VarSet(VAR_UNUSED_HNS_VAR5, 0);
         VarSet(VAR_UNUSED_HNS_VAR6, 0);
         VarSet(VAR_UNUSED_HNS_VAR7, 0);
         gSaveBlock1Ptr->versionId = 2;

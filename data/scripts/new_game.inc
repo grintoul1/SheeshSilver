@@ -202,10 +202,10 @@ EventScript_ResetAllMapFlags::
 	setflag FLAG_HIDE_ROUTE22_GIOVANNI_SILVER
 	// setflag FLAG_UNUSED_SET3
 	// setflag FLAG_UNUSED_SET4
-	setflag FLAG_UNUSED_SET5
-	setflag FLAG_UNUSED_SET6
-	setflag FLAG_UNUSED_SET7
-	setflag FLAG_UNUSED_SET8
+	// setflag FLAG_UNUSED_SET5
+	// setflag FLAG_UNUSED_SET6
+	// setflag FLAG_UNUSED_SET7
+	// setflag FLAG_UNUSED_SET8
 	setflag FLAG_UNUSED_SET9
 	
 	clearflag FLAG_COMPLETED_AERODACTYL_PUZZLE

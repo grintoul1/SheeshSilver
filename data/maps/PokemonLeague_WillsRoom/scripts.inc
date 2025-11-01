@@ -89,24 +89,23 @@ PokemonLeague_WillsRoom_EventScript_WillPostIntro::
 PokemonLeague_WillsRoom_EventScript_WillFight::
 	msgbox PokemonLeague_WillsRoom_Text_WillFight, MSGBOX_DEFAULT
 	closemessage
+	special StopPokemonLeagueLightingEffectTask
 	fadescreen FADE_TO_BLACK
 	callnative RemoveFollowingPokemon
-	setobjectxy OBJ_EVENT_ID_PLAYER, 6, 6
-	setobjectxy LOCALID_WILLSROOM_WILL, 6, 5
+	setobjectxy OBJ_EVENT_ID_PLAYER, 6, 7
+	setobjectxy LOCALID_WILLSROOM_WILL, 6, 6
 	setobjectxy LOCALID_WILLSROOM_BUGSY, 8, 3
 	setvar VAR_0x8004, 6
-    setvar VAR_0x8005, 6
+    setvar VAR_0x8005, 7
     special TeleportCamera
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
 	applymovement LOCALID_WILLSROOM_WILL, Common_Movement_FaceDown
 	applymovement LOCALID_WILLSROOM_BUGSY, Common_Movement_FaceDown
 	waitmovement 0
 	waitmovement 0
-	waitmovement 0
-	delay_16
+	waitmovement 10
 	fadescreen FADE_FROM_BLACK
-	applymovement LOCALID_WILLSROOM_WILL, Common_Movement_WalkInPlaceDown
-	waitmovement 0 
+	special DoPokemonLeagueLightingEffect
 	msgbox PokemonLeague_WillsRoom_Text_WillPreFight, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_TEMP_3
@@ -238,24 +237,23 @@ PokemonLeague_WillsRoom_EventScript_BugsyPostIntro::
 PokemonLeague_WillsRoom_EventScript_BugsyFight::
 	msgbox PokemonLeague_WillsRoom_Text_BugsyFight, MSGBOX_DEFAULT
 	closemessage
+	special StopPokemonLeagueLightingEffectTask
 	fadescreen FADE_TO_BLACK
 	callnative RemoveFollowingPokemon
-	setobjectxy OBJ_EVENT_ID_PLAYER, 6, 6
-	setobjectxy LOCALID_WILLSROOM_BUGSY, 6, 5
+	setobjectxy OBJ_EVENT_ID_PLAYER, 6, 7
+	setobjectxy LOCALID_WILLSROOM_BUGSY, 6, 6
 	setobjectxy LOCALID_WILLSROOM_WILL, 4, 3
 	setvar VAR_0x8004, 6
-    setvar VAR_0x8005, 6
+    setvar VAR_0x8005, 7
     special TeleportCamera
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
 	applymovement LOCALID_WILLSROOM_WILL, Common_Movement_FaceDown
 	applymovement LOCALID_WILLSROOM_BUGSY, Common_Movement_FaceDown
 	waitmovement 0
 	waitmovement 0
-	waitmovement 0
-	delay_16
+	waitmovement 10
 	fadescreen FADE_FROM_BLACK
-	applymovement LOCALID_WILLSROOM_WILL, Common_Movement_WalkInPlaceDown
-	waitmovement 0 
+	special DoPokemonLeagueLightingEffect 
 	msgbox PokemonLeague_WillsRoom_Text_BugsyPreFight, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_TEMP_3
