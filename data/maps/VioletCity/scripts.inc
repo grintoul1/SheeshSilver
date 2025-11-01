@@ -246,8 +246,8 @@ VioletCity_EventScript_ShellBell::
 	finditem ITEM_SHELL_BELL
 	end
 
-VioletCity_EventScript_ItemPechaBerry::
-	finditem ITEM_PECHA_BERRY
+VioletCity_EventScript_ItemBerryJuice::
+	finditem ITEM_BERRY_JUICE
 	end
 
 VioletCity_EventScript_ItemHyperPotion::

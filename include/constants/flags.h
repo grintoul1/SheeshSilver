@@ -1244,7 +1244,7 @@
 #define FLAG_ITEM_ROUTE_29_POTION                                   0x4A0 //HnS ItemFlags Block 1
 #define FLAG_ITEM_ROUTE_31_ANTIDOE                                  0x4A1 
 #define FLAG_ITEM_ROUTE_31_POKEBALL                                 0x4A2 
-#define FLAG_ITEM_VIOLET_CITY_PECHA_BERRY                           0x4A3 
+#define FLAG_ITEM_VIOLET_CITY_BERRY_JUICE                           0x4A3 
 #define FLAG_ITEM_VIOLET_CITY_SHELL_BELL                            0x4A4 
 #define FLAG_ITEM_VIOLET_CITY_HYPER_POTION                          0x4A5 
 #define FLAG_EXP_SHARE                                              0x4A6 //EXP SHARE
