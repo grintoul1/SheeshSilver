@@ -1278,8 +1278,8 @@
 #define FLAG_ITEM_SLOWPOKE_WELL_RAIN_DANCE                          0x4C2 
 #define FLAG_ITEM_ILEX_FOREST_ETHER                                 0x4C3 
 #define FLAG_ITEM_ILEX_FOREST_SUPER_POTION                          0x4C4 
-#define FLAG_ITEM_ILEX_FOREST_FULL_HEAL                             0x4C5 
-#define FLAG_ITEM_ILEX_FOREST_TM_SUNNY_DAY                          0x4C6 
+#define FLAG_ITEM_ILEX_FOREST_SWEET_APPLE                           0x4C5 
+#define FLAG_ITEM_ILEX_FOREST_TART_APPLE                            0x4C6 
 #define FLAG_ITEM_ROUTE34_SUPERPOTION                               0x4C7 
 #define FLAG_ITEM_ROUTE34_RARECANDY                                 0x4C8 
 #define FLAG_ITEM_ROUTE34_SOFTSAND                                  0x4C9 
@@ -1332,8 +1332,8 @@
 #define FLAG_DEFEATED_BLACKTHORN_GYM                                0x4F7
 #define FLAG_DEFEATED_RED                                           0x4F8
 
-#define FLAG_UNUSED_0x4F9                                           0x4F9 // Unused Flag
-#define FLAG_UNUSED_0x4FA                                           0x4FA // Unused Flag
+#define FLAG_BUGSY_GIFT_TM                                          0x4F9 // Unused Flag
+#define FLAG_BUGSY_GIFT_STONE                                       0x4FA // Unused Flag
 
 #define FLAG_DEFEATED_ELITE_4_WILL                                  0x4FB
 #define FLAG_DEFEATED_ELITE_4_KOGA                                  0x4FC

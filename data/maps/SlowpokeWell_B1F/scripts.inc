@@ -1,6 +1,6 @@
 .set LOCALID_WELL_KURT, 19
+.set LOCALID_WELL_B2BGRUNT23, 23
 .set LOCALID_WELL_B2BGRUNT24, 24
-.set LOCALID_WELL_B2BGRUNT25, 25
 
 SlowpokeWell_B1F_MapScripts::
 	.byte 0
@@ -31,20 +31,20 @@ SlowpokeWell_B1F_EventScript_B2B::
 	lock
 	playbgm MUS_HG_ENCOUNTER_ROCKET, TRUE
 	playse SE_PIN
-	applymovement LOCALID_WELL_B2BGRUNT24, Common_Movement_ExclamationMark
+	applymovement LOCALID_WELL_B2BGRUNT23, Common_Movement_ExclamationMark
 	delay 60
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
 	waitmovement 0 
-	msgbox SlowpokeWell_B1F_Text_Grunt24PreFight, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_GRUNT_21, SlowpokeWell_B1F_Text_Grunt24Beaten
+	msgbox SlowpokeWell_B1F_Text_Grunt23PreFight, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_GRUNT_21, SlowpokeWell_B1F_Text_Grunt23Beaten
 	playbgm MUS_HG_ENCOUNTER_ROCKET, TRUE
 	playse SE_PIN
-	applymovement LOCALID_WELL_B2BGRUNT25, Common_Movement_ExclamationMark
+	applymovement LOCALID_WELL_B2BGRUNT24, Common_Movement_ExclamationMark
 	delay 60
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
 	waitmovement 0 
-	msgbox SlowpokeWell_B1F_Text_Grunt25PreFight, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_GRUNT_21, SlowpokeWell_B1F_Text_Grunt25Beaten
+	msgbox SlowpokeWell_B1F_Text_Grunt24PreFight, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_GRUNT_21, SlowpokeWell_B1F_Text_Grunt24Beaten
 	setvar VAR_SLOWPOKE_WELL_B2B_STATE, 2
 	release
 	end
@@ -53,24 +53,30 @@ SlowpokeWell_B1F_EventScript_B2B::
 
 
 
-SlowpokeWell_B1F_Text_Grunt24PreFight:
+SlowpokeWell_B1F_Text_Grunt23PreFight:
 	.string "You may think you're strong, kid, but\n"
 	.string "you're all alone.\p"
 	.string "There's no way you stand a chance\n"
 	.string "against both of us.\p"
 	.string "You're going down!$"
 
-SlowpokeWell_B1F_Text_Grunt24Beaten:
+SlowpokeWell_B1F_Text_Grunt23Beaten:
 	.string "Geez, okay, okay!\n"
 	.string "What's with you!?$"
 
-SlowpokeWell_B1F_Text_Grunt25PreFight:
+SlowpokeWell_B1F_Text_Grunt24PreFight:
 	.string "Nyeh heh heh! Just as we planned!\p"
 	.string "Now you're all weak and scared, I'm\n"
 	.string "going to finish you off!$"
 
-SlowpokeWell_B1F_Text_Grunt25Beaten:
+SlowpokeWell_B1F_Text_Grunt24Beaten:
 	.string "What!? Unbelievable!$"
+
+SlowpokeWell_B1F_EventScript_Grunt23::
+	lock
+	msgbox SlowpokeWell_B1F_Text_Grunt23, MSGBOX_DEFAULT
+	closemessage
+	end
 
 SlowpokeWell_B1F_EventScript_Grunt24::
 	lock
@@ -78,18 +84,12 @@ SlowpokeWell_B1F_EventScript_Grunt24::
 	closemessage
 	end
 
-SlowpokeWell_B1F_EventScript_Grunt25::
-	lock
-	msgbox SlowpokeWell_B1F_Text_Grunt25, MSGBOX_DEFAULT
-	closemessage
-	end
-
-SlowpokeWell_B1F_Text_Grunt25:
+SlowpokeWell_B1F_Text_Grunt24:
 	.string "Losing two on one to a child...\p"
 	.string "Where did I go wrong with my life to end\n"
 	.string "up here...?$"
 
-SlowpokeWell_B1F_Text_Grunt24:
+SlowpokeWell_B1F_Text_Grunt23:
 	.string "You may have beaten us, but there's no\n"
 	.string "way you'll get past PROTON!$"
 

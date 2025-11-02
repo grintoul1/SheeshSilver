@@ -310,7 +310,7 @@
       "movement_range_y": 5,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "5",
-      "script": "SlowpokeWell_B1F_EventScript_Grunt24",
+      "script": "SlowpokeWell_B1F_EventScript_Grunt23",
       "flag": "FLAG_HIDE_AZALEA_TOWN_ROCKETS"
     },
     {
@@ -323,7 +323,7 @@
       "movement_range_y": 5,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "5",
-      "script": "SlowpokeWell_B1F_EventScript_Grunt25",
+      "script": "SlowpokeWell_B1F_EventScript_Grunt24",
       "flag": "FLAG_HIDE_AZALEA_TOWN_ROCKETS"
     },
     {

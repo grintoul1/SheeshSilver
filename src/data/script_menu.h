@@ -883,6 +883,17 @@ static const struct MenuAction MultichoiceList_DahliaChallenge[] =
     {gText_Exit},
 };
 
+static const struct MenuAction MultichoiceList_BugsyStones[] = 
+{
+    {gText_WaterStone},
+    {gText_LeafStone},
+    {gText_ThunderStone},
+    {gText_ShinyStone},
+    {gText_SunStone},
+    {gText_IceStone},
+    {gText_Exit},
+};
+
 static const struct MenuAction MultichoiceList_ElderQuiz1[] = 
 {
     {gText_Pal},
@@ -1079,7 +1090,8 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_5FLOORS]                    = MULTICHOICE(MultichoiceList_5Floors),
     [MULTI_DAHLIACHALLENGE]            = MULTICHOICE(MultichoiceList_DahliaChallenge),
     [MULTI_STEVEN_GIFTS]               = MULTICHOICE(MultichoiceList_StevenGifts),
-    [MULTI_OLIVINE_GYM_CHALLENGE]      = MULTICHOICE(MultichoiceList_OlivineGymChallenge)
+    [MULTI_OLIVINE_GYM_CHALLENGE]      = MULTICHOICE(MultichoiceList_OlivineGymChallenge),
+    [MULTI_BUGSY_STONES]               = MULTICHOICE(MultichoiceList_BugsyStones),
 
 };
 

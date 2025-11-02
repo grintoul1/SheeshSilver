@@ -1159,7 +1159,7 @@ const u8 gText_PokenavMatchCall_TrainerPokemon[] = _("TRAINER'S POKéMON");
 const u8 gText_PokenavMatchCall_SelfIntroduction[] = _("SELF-INTRODUCTION");
 const u8 gText_Pokenav_ClearButtonList[] = _("{CLEAR 0x80}");
 const u8 gText_PokenavMap_ZoomedOutButtons[] = _("{A_BUTTON}ZOOM {B_BUTTON}CANCEL");
-extern const u8 gText_PokenavMap_CancelOnly[] = _("{B_BUTTON} Cancel");
+const u8 gText_PokenavMap_CancelOnly[] = _("{B_BUTTON} Cancel");
 const u8 gText_PokenavMap_ZoomedInButtons[] = _("{A_BUTTON}FULL {B_BUTTON}CANCEL");
 const u8 gText_PokenavCondition_MonListButtons[] = _("{A_BUTTON}CONDITION {B_BUTTON}CANCEL");
 const u8 gText_PokenavCondition_MonStatusButtons[] = _("{A_BUTTON}MARKINGS {B_BUTTON}CANCEL");
@@ -2215,9 +2215,16 @@ const u8 gText_FORMS_Buttons_Submenu_Decapped_PE[]  = _("{START_BUTTON}Evos");
 const u8 gText_FORMS_NONE[]                         = _("{STR_VAR_1} has no alternate forms.");
 const u8 gText_Var1DotVar2_Metric[]                 = _("{STR_VAR_1}.{STR_VAR_2}cm");
 
-const u8 gText_Corviknight[] = _("CORVIKNIGHT");
-const u8 gText_Escavalier[] = _("ESCAVALIER");
-const u8 gText_Tinkaton[] = _("TINKATON");
+const u8 gText_Corviknight[]                        = _("CORVIKNIGHT");
+const u8 gText_Escavalier[]                         = _("ESCAVALIER");
+const u8 gText_Tinkaton[]                           = _("TINKATON");
 
-const u8 gText_Blaine[] = _("BLAINE");
-const u8 gText_Surge[] = _("SURGE");
+const u8 gText_Blaine[]                             = _("BLAINE");
+const u8 gText_Surge[]                              = _("SURGE");
+
+const u8 gText_WaterStone[]                         = _("WATER STONE");
+const u8 gText_LeafStone[]                          = _("LEAF STONE");
+const u8 gText_ThunderStone[]                       = _("THUNDER STONE");
+const u8 gText_ShinyStone[]                         = _("SHINY STONE");
+const u8 gText_SunStone[]                           = _("SUN STONE");
+const u8 gText_IceStone[]                           = _("ICE STONE");

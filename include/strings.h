@@ -3288,5 +3288,13 @@ extern const u8 gText_Tinkaton[];
 extern const u8 gText_Blaine[];
 extern const u8 gText_Surge[];
 
+//new strings for bugsy gift
+extern const u8 gText_WaterStone[];
+extern const u8 gText_LeafStone[];
+extern const u8 gText_ThunderStone[];
+extern const u8 gText_ShinyStone[];
+extern const u8 gText_SunStone[];
+extern const u8 gText_IceStone[];
+
 
 #endif // GUARD_STRINGS_H

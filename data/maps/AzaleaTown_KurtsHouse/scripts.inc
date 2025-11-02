@@ -91,7 +91,7 @@ AzaleaTown_KurtsHouse_EventScript_ReturnFromWell::
 	lock
 	turnobject OBJ_EVENT_ID_PLAYER, DIR_NORTH
 	msgbox KurtsHouse_Text_KurtHonoredToMakeBalls, MSGBOX_DEFAULT
-	giveitem ITEM_FAST_BALL
+	giveitem ITEM_WATER_STONE
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
 	msgbox KurtsHouse_Text_KurtBallsFromApricorns, MSGBOX_DEFAULT
 	closemessage
@@ -430,6 +430,9 @@ KurtsHouse_Text_KurtHonoredToMakeBalls:
 	.string "I like your style!\p"
 	.string "I would be honored to make\n"
 	.string "BALLS for a trainer like you.\p"
+	.string "Sadly, I haven't been able to make any\n"
+	.string "recently, though I do have something\l"
+	.string "else for you.\p"
 	.string "This is all I have now, \n"
 	.string "but take it.$"
 
