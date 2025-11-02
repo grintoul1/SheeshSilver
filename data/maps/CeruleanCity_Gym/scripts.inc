@@ -196,6 +196,7 @@ CeruleanCity_Gym_EventScript_Misty::
 	setvar VAR_0x8008, 2
 	call Common_EventScript_SetGymTrainers
 	msgbox CeruleanGym_Text_MistyTm, MSGBOX_DEFAULT
+	giveitem ITEM_HEART_SCALE, 4
 	giveitem ITEM_TM_WATER_PULSE
 	setvar VAR_AZALEA_TOWN_STATE, 5
 	closemessage
@@ -211,9 +212,10 @@ AzaleaTown_Gym_Text_ReceivedHiveBadge:
 	.string "{PLAYER} received HIVEBADGE.$"
 
 AzaleaTown_Gym_Text_HiveBadgeSpeechMisty:
-	.string "Sorry. I lost my cool there. You know, if\n"
-	.string "I get to battle strong trainers like\l"
-	.string "you, then running this gym isn't so bad.\p"
+	.string "Sorry. I lost my cool there.\p"
+	.string "You know, if I get to battle strong\n"
+	.string "trainers like you, then running this gym\l"
+	.string "isn't so bad.\p"
 	.string "Do you know the benefits\n"
 	.string "of the HIVEBADGE?\p"
 	.string "If you have it, POKéMON up\n"
@@ -258,8 +260,8 @@ CeruleanGym_Text_Note1:
 	.string "too. GYM TRAINERS$"
 
 CeruleanGym_Text_MistyIntro:
-	.string "Let me guess. You're here for a badge?\n"
-	.string "It's true that I was asked to be the\l"
+	.string "Let me guess. You're here for a badge?\p"
+	.string "It's true that I was asked to be the\n"
 	.string "new GYM LEADER here, but...\p"
 	.string "Ugh! They didn't say anything about all\n"
 	.string "the little pests in this place!\p"
@@ -280,12 +282,13 @@ CeruleanGym_Text_ReceivedBadge:
 	.string "{PLAYER} received CASCADEBADGE.$"
 
 CeruleanGym_Text_MistyFightDone:
-	.string "MISTY: Are there many strong\n"
-	.string "trainers in JOHTO? Like you, I\l"
-	.string "mean.\p"
-	.string "I'm going to travel one day, so\n"
-	.string "I can battle some skilled\l"
-	.string "trainers.$"
+	.string "By the way...\p"
+	.string "Did you see BUGSY on your way here?\p"
+	.string "I blew up at him the last time we met\n"
+	.string "and feel kind of bad about it.\p"
+	.string "He's a good kid...\p"
+	.string "If you see him, tell him me and\n"
+	.string "GOLISOPOD are doing just fine, alright?$"
 
 CeruleanGym_Text_MistyRematch:
 	.string "MISTY: Wow, you're the KANTO\n"
@@ -299,8 +302,7 @@ CeruleanGym_Text_MistyRematchDefeat:
 	.string "MISTY: You really are good…$"
 
 CeruleanGym_Text_SwimmerfDianaSeen:
-	.string "Sorry about being away. Let's get\n"
-	.string "on with it!$"
+	.string "Let's get on with it!$"
 
 CeruleanGym_Text_SwimmerfDianaBeaten:
 	.string "I give up! You're the winner!$"
@@ -323,7 +325,7 @@ CeruleanGym_Text_SwimmerfBrianaAfter:
 
 CeruleanGym_Text_SwimmermParkerSeen:
 	.string "Glub…\p"
-	.string "I'm first! Come and get me!$"
+	.string "Come and get me!$"
 
 CeruleanGym_Text_SwimmermParkerBeaten:
 	.string "This can't be…$"
@@ -336,8 +338,11 @@ CeruleanGym_Text_SwimmermParkerAfter:
 
 CeruleanGym_Text_GuideIntro:
 	.string "Yo! CHAMP in making!\p"
-	.string "Since MISTY was away, I went out\p"
-	.string "for some fun too. He-he-he.$"
+	.string "The new GYM LEADER here, MISTY, uses\n"
+	.string "WATER-type POKéMON.\p"
+	.string "If you have any GRASS-type or\n"
+	.string "ELECTRIC-type POKéMON, now is the time\l"
+	.string "to put them to good use!$"
 
 CeruleanGym_Text_GuideWin:
 	.string "Hoo, you showed me how tough you\n"
@@ -347,6 +352,6 @@ CeruleanGym_Text_GuideWin:
 
 CeruleanGym_Text_MistyTm:
 	.string "Here, take this too.\n"
-	.string "It's much more elegant than Bugsy's\l" 
-	.string "U-Turn, so promise you'll use it, okay?$"
+	.string "It's just as good as Bugsy's U-Turn,\l" 
+	.string "so promise you'll use it, okay?$"
 

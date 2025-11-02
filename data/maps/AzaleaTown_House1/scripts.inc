@@ -34,7 +34,7 @@ AzaleaTown_House1_EventScript_Boss4::
 AzaleaTown_House1_EventScript_Apprentice::
 	lock
 	faceplayer
-	goto_if_ge VAR_AZALEA_TOWN_STATE, 7, AzaleaTown_House1_EventScript_Apprentice3
+	goto_if_ge VAR_AZALEA_TOWN_STATE, 3, AzaleaTown_House1_EventScript_Apprentice3
 	goto_if_set FLAG_HIDE_AZALEA_TOWN_ROCKETS, AzaleaTown_House1_EventScript_Apprentice2
 	msgbox CharcoalKiln_Text_Apprentice1, MSGBOX_DEFAULT
 	closemessage
