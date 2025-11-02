@@ -1,14 +1,19 @@
-.set LOCALID_GOLDENROD_ROCKET_SCOUT, 11
-.set LOCALID_GOLDENROD_CITY_SILVER, 35
-.set LOCALID_GOLDENROD_CITY_LITTLEGIRL, 36
-.set LOCALID_GOLDENROD_CITY_AZURILL, 37
+.set LOCALID_GOLDENROD_ROCKET_SCOUT, 10
+.set LOCALID_GOLDENROD_CITY_SILVER, 34
+.set LOCALID_GOLDENROD_CITY_LITTLEGIRL, 35
+.set LOCALID_GOLDENROD_CITY_AZURILL, 36
+.set LOCALID_GOLDENROD_CITY_GAMECORNERGUARD, 37
 
 GoldenrodCity_MapScripts::
 	.byte 0
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, GoldenrodCity_OnFrame
 
+GoldenrodCity_EventScript_MoveGameCornerGuard::
+	setobjectxyperm LOCALID_GOLDENROD_CITY_GAMECORNERGUARD, 28, 30
+	end
+
 GoldenrodCity_OnFrame::
-goto_if_eq VAR_GOLDENROD_SILVER_STATE, 1, GoldenrodCity_MapScript_Hide_Silver
+	goto_if_eq VAR_GOLDENROD_SILVER_STATE, 1, GoldenrodCity_MapScript_Hide_Silver
 	end
 
 GoldenrodCity_MapScript_Hide_Silver:
@@ -17,7 +22,6 @@ GoldenrodCity_MapScript_Hide_Silver:
 	end
 
 GoldenrodCity_EventScript_Trigger:: @flagheap
-	call_if_unset FLAG_SHOWN_ELM_TOGEPI, GoldenrodCity_Elm_Togepi_Call
 	setflag FLAG_VISITED_GOLDENROD_CITY
 	setflag FLAG_HIDE_GOLDENROD_ROCKETS
 	setflag FLAG_HIDE_GOLDENROD_BILL
@@ -55,6 +59,7 @@ GoldenrodCity_EventScript_Trigger:: @flagheap
 	clearflag FLAG_GOT_MAGNET
 	clearflag FLAG_HIDE_GOLDENROD_CITY_LITTLEGIRL
 	clearflag FLAG_HIDE_GOLDENROD_CITY_AZURILL
+	clearflag FLAG_GOT_TYPE_BOOSTING_ITEMS
 
 	setvar VAR_BUG_CONTEST_STATE, 0
 	setvar VAR_KENYA, 0
@@ -77,7 +82,6 @@ GoldenrodCity_Trigger_Silver::
 	playse SE_BANG
 	applymovement LOCALID_GOLDENROD_CITY_SILVER, GoldenrodCity_Movement_Silver1
 	applymovement OBJ_EVENT_ID_PLAYER, GoldenrodCity_Movement_Player1
-
 	waitmovement OBJ_EVENT_ID_PLAYER
 	waitmovement LOCALID_GOLDENROD_CITY_SILVER
 	turnobject OBJ_EVENT_ID_PLAYER, DIR_NORTH
@@ -91,10 +95,10 @@ GoldenrodCity_Trigger_Silver::
 	turnobject LOCALID_GOLDENROD_CITY_SILVER, DIR_SOUTH
 	msgbox GoldenrodCity_Text_Silver3, MSGBOX_DEFAULT
 	closemessage
-
 	call_if_eq VAR_STARTER_MON, 0, GoldenrodCity_Silver_Battle_Cyndaquil
 	call_if_eq VAR_STARTER_MON, 1, GoldenrodCity_Silver_Battle_Totodile
 	call_if_eq VAR_STARTER_MON, 2, GoldenrodCity_Silver_Battle_Chikorita
+	playbgm MUS_HG_ENCOUNTER_RIVAL, TRUE
 	msgbox GoldenrodCity_Text_RivalAfter, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_GOLDENROD_CITY_SILVER, GoldenrodCity_Movement_Silver_Leave
@@ -433,8 +437,6 @@ GoldenrodCity_EventScript_LittleGirl::
 	faceplayer
 	msgbox GoldenrodCity_Text_LittleGirl, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_GOLDENROD_CITY_LITTLEGIRL, GoldenrodCity_LittleGirl_MovementFaceLeft
-	waitmovement 0
 	release
 	end
 
@@ -444,10 +446,6 @@ GoldenrodCity_Text_LittleGirl:
 	.string "my Azurill starts dancing!\p"
 	.string "Maybe if you get a RADIO, yours will\n"
 	.string "too!$"
-
-GoldenrodCity_LittleGirl_MovementFaceLeft:
-	face_left
-	step_end
 
 GoldenrodCity_EventScript_Azurill::
 	lock
@@ -634,3 +632,38 @@ GoldenrodCity_Text_MoveTutorBut:
 
 GoldenrodCity_Text_MoveTutorNotEnoughCoins:
 	.string "…You don't have enough coins…$"
+
+GoldenrodCity_EventScript_GameCornerGuard::
+	lock
+	faceplayer 
+	goto_if_set FLAG_GOT_HAX_ITEMS, GoldenrodCity_EventScript_GameCornerGuardGiven
+	msgbox GoldenrodCity_Text_GameCornerGuardItemLove, MSGBOX_DEFAULT
+	giveitem ITEM_FOCUS_BAND 
+	giveitem ITEM_QUICK_CLAW
+	giveitem ITEM_BRIGHT_POWDER
+	setflag FLAG_GOT_HAX_ITEMS
+	goto GoldenrodCity_EventScript_GameCornerGuardGiven
+
+GoldenrodCity_EventScript_GameCornerGuardGiven::
+	msgbox GoldenrodCity_Text_GameCornerGuardGiven, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+GoldenrodCity_Text_GameCornerGuardItemLove:
+	.string "Whoa, kid. You're way too young to go in\n"
+	.string "here.\p"
+	.string "As a responsible adult, it's my duty to\n"
+	.string "instead give you a gambling alternative\l"
+	.string "to develop your addiciton now, so that\l"
+	.string "you're ready to take on the slots when\l"
+	.string "you're older.\p"
+	.string "Here, take these.$"
+
+GoldenrodCity_Text_GameCornerGuardGiven:
+	.string "Isn't gambling in POKéMON battles fun?\p"
+	.string "Just remember, if someone else loses,\n"
+	.string "it's because they're bad.\p"
+	.string "If you lose, it's because you're\n"
+	.string "unlucky! What can you do, eh?$"
+

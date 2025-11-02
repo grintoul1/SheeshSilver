@@ -805,7 +805,7 @@
 #define FLAG_GOT_FRUSTRATION                                        0x2F2
 #define FLAG_HIDE_GOLDENROD_BILL                                    0x2F3
 #define FLAG_GOT_EEVEE                                              0x2F4
-#define FLAG_FIXED_TRAIN                                            0x2F5//unused
+#define FLAG_GOT_TYPE_BOOSTING_ITEMS                                0x2F5//unused
 #define FLAG_GOLDENROD_MACHOKE_1                                    0x2F6
 #define FLAG_GOLDENROD_MACHOKE_2                                    0x2F7
 #define FLAG_GOLDENROD_MACHOKE_3                                    0x2F8
@@ -836,7 +836,7 @@
 #define FLAG_GOT_HIDDEN_POWER                                       0x311
 #define FLAG_GOT_SPELL_TAG                                          0x312 
 #define FLAG_HIDE_DRAGONS_DEN_CAVERN_SILVER                         0x313
-#define FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR                          0x314//unused
+#define FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR                          0x314 //unused
 #define FLAG_HIDE_DRAGONS_DEN_CAVERN_LANCE                          0x315
 #define FLAG_HIDE_DRAGONS_DEN_SHRINE_CLAIR                          0x316
 #define FLAG_GOT_DRATINI                                            0x317
@@ -1340,7 +1340,7 @@
 #define FLAG_DEFEATED_ELITE_4_BRUNO                                 0x4FD
 #define FLAG_DEFEATED_ELITE_4_KAREN                                 0x4FE
 
-#define FLAG_UNUSED_0x4FF                                           0x4FF // Unused Flag
+#define FLAG_GOT_HAX_ITEMS                                          0x4FF // Unused Flag
 
 // Trainer Flags
 // Trainer flags occupy 0x500 - 0x85F, the last 9 of which are unused
