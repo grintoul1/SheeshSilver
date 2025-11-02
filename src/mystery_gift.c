@@ -135,7 +135,7 @@ void ClearSavedWonderCardAndRelated(void)
     ClearSavedTrainerIds();
     ClearRamScript();
     ClearMysteryGiftFlags();
-    ClearMysteryGiftVars();
+    // ClearMysteryGiftVars();
     ClearEReaderTrainer(&gSaveBlock2Ptr->frontier.ereaderTrainer);
 }
 

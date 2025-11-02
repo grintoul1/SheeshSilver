@@ -7,16 +7,6 @@ Route15_OnTransition:
 	callnative SetTimeBasedEncounters
 	end
 
-Route15_EventScript_Colette::
-	trainerbattle_single TRAINER_COLETTE Route15_Text_TeacherColetteSeen, Route15_Text_TeacherColetteBeaten
-	msgbox Route15_Text_TeacherColetteAfterBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route15_EventScript_Hillary::
-	trainerbattle_single TRAINER_HILLARY Route15_Text_TeacherHillarySeen, Route15_Text_TeacherHillaryBeaten
-	msgbox Route15_Text_TeacherHillaryAfterBattle, MSGBOX_AUTOCLOSE
-	end
-
 Route15_EventScript_Kipp::
 	trainerbattle_single TRAINER_KIPP Route15_Text_SchoolboyKippSeen, Route15_Text_SchoolboyKippBeaten
 	msgbox Route15_Text_SchoolboyKippAfterBattle, MSGBOX_AUTOCLOSE
@@ -44,28 +34,6 @@ Route15_EventScript_Sign::
 Route15_EventScript_PPup::
 	finditem ITEM_PP_UP
 	end
-
-Route15_Text_TeacherColetteSeen:
-	.string "Have you forgotten anything?$"
-
-Route15_Text_TeacherColetteBeaten:
-	.string "Kyaaah!$"
-
-Route15_Text_TeacherColetteAfterBattle:
-	.string "Before I became a teacher, I used\n"
-	.string "to forget a lot of things.$"
-
-Route15_Text_TeacherHillarySeen:
-	.string "On sunny days, I think that the\n"
-	.string "kids would rather be playing in the\l"
-	.string "schoolyard than studying in class.$"
-
-Route15_Text_TeacherHillaryBeaten:
-	.string "I didn't want to lose…$"
-
-Route15_Text_TeacherHillaryAfterBattle:
-	.string "Studying is important, but\n"
-	.string "exercise is just as vital.$"
 
 Route15_Text_SchoolboyKippSeen:
 	.string "Hang on. I have to phone my mom.$"

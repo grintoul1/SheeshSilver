@@ -68,6 +68,8 @@ GoldenrodCity_EventScript_Trigger:: @flagheap
 	setvar VAR_ELEVATOR, 0
 	setvar VAR_GOLDENROD_CITY_STATE, 1
 	setvar VAR_GOLDENROD_SILVER_STATE, 1
+	setvar VAR_WHITNEY_GYM_B2B_STATE, 1
+
 	release
 	end
 
