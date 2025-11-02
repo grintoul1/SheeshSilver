@@ -1281,7 +1281,7 @@
 #define FLAG_ITEM_ILEX_FOREST_SWEET_APPLE                           0x4C5 
 #define FLAG_ITEM_ILEX_FOREST_TART_APPLE                            0x4C6 
 #define FLAG_ITEM_ROUTE34_SUPERPOTION                               0x4C7 
-#define FLAG_ITEM_ROUTE34_RARECANDY                                 0x4C8 
+#define FLAG_ITEM_ROUTE34_SYRUPY_APPLE                              0x4C8 
 #define FLAG_ITEM_ROUTE34_SOFTSAND                                  0x4C9 
 #define FLAG_ITEM_GOLDENROD_UNDERGROUND_COIN_CASE                   0x4CA 
 #define FLAG_ITEM_GOLDENROD_UNDERGROUND_SUPER_POTION                0x4CB 
