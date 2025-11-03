@@ -381,3 +381,122 @@ Route39_Text_TrainerTips:
 	.string "drop out of trees.\p"
 	.string "Use HEADBUTT on any tree\n"
 	.string "you see!$"
+
+Route39_EventScript_Jo::
+	trainerbattle_double TRAINER_JO_AND_ZOE, Route39_Text_TwinsJoAndZoe1Seen, Route39_Text_TwinsJoAndZoe1Beaten, Route104_Text_GinaNotEnoughMons
+	special GetPlayerBigGuyGirlString
+	msgbox Route39_Text_TwinsJoAndZoe1After, MSGBOX_AUTOCLOSE
+	end
+
+Route39_EventScript_Zoe::
+	trainerbattle_double TRAINER_JO_AND_ZOE, Route39_Text_TwinsJoAndZoe2Seen, Route39_Text_TwinsJoAndZoe2Beaten, Route104_Text_GinaNotEnoughMons
+	msgbox Route39_Text_TwinsJoAndZoe2After, MSGBOX_AUTOCLOSE
+	end
+
+Route39_Text_TwinsJoAndZoe1Seen:
+	.string "We'll show you POKéMON moves that\n"
+	.string "will blow you away!$"
+
+Route39_Text_TwinsJoAndZoe1Beaten:
+	.string "Oh… We lost…$"
+
+Route39_Text_TwinsJoAndZoe1After:
+	.string "We'll get you back for this...$"
+
+Route39_Text_TwinsJoAndZoe2Seen:
+	.string "Watch this!$"
+
+Route39_Text_TwinsJoAndZoe2Beaten:
+	.string "We couldn't win…$"
+
+Route39_Text_TwinsJoAndZoe2After:
+	.string "Aw man... I wanted to win...$"
+
+Route39_EventScript_FisherRalph::
+	trainerbattle_single TRAINER_RALPH Route39_Text_FisherRalph1_Seen, Route39_Text_FisherRalph1_Beaten
+	msgbox Route39_Text_FisherRalph1_After, MSGBOX_AUTOCLOSE
+	end
+
+Route39_EventScript_YoungsterGordon::
+	trainerbattle_single TRAINER_GORDON Route39_Text_YoungsterGordon_Seen, Route39_Text_YoungsterGordon_Beaten
+	msgbox Route39_Text_YoungsterGordon_After, MSGBOX_AUTOCLOSE
+	end
+
+Route39_EventScript_CamperRoland::
+	trainerbattle_single TRAINER_ROLAND Route39_Text_CamperRoland_Seen, Route39_Text_CamperRoland_Beaten
+	msgbox Route39_Text_CamperRoland_After, MSGBOX_AUTOCLOSE
+	end
+
+Route39_EventScript_BirdkeeperPeter::
+	trainerbattle_single TRAINER_PETER Route39_Text_BirdKeeperPeter_Seen, Route39_Text_BirdKeeperPeter_Beaten
+	msgbox Route39_Text_BirdKeeperPeter_After, MSGBOX_AUTOCLOSE
+	end
+
+Route39_Text_FisherRalph1_Seen:
+	.string "I'm really good at both\n"
+	.string "fishing and POKéMON.\p"
+	.string "I'm not about to lose to any kid!$"
+
+Route39_Text_FisherRalph1_Beaten:
+	.string "Tch! I tried to rush\n"
+	.string "things…$"
+
+Route39_Text_FisherRalph1_After:
+	.string "Fishing is a lifelong\n"
+	.string "passion.\p"
+	.string "POKéMON are lifelong friends!$"
+
+Route39_Text_YoungsterGordon_Seen:
+	.string "I found some good POKéMON\n"
+	.string "in the grass!\p"
+	.string "I think they'll do it for me!$"
+
+Route39_Text_YoungsterGordon_Beaten:
+	.string "Darn. I thought I could win.$"
+
+Route39_Text_YoungsterGordon_After:
+	.string "The grass is full of\n"
+	.string "clingy things.$"
+
+Route39_Text_CamperRoland_Seen:
+	.string "That glance… It's intriguing.$"
+
+Route39_Text_CamperRoland_Beaten:
+	.string "Hmmm. This is disappointing.$"
+
+Route39_Text_CamperRoland_After:
+	.string "If you don't want to battle,\n"
+	.string "just avoid eye contact.$"
+
+Route39_Text_BirdKeeperPeter_Seen:
+	.string "That BADGE! It's from ECRUTEAK CITY!\n"
+	.string "You beat ERIKA?$"
+
+Route39_Text_BirdKeeperPeter_Beaten:
+	.string "I know what my weaknesses are.$"
+
+Route39_Text_BirdKeeperPeter_After:
+	.string "I should train again at the\n"
+	.string "GYM in ECRUTEAK CITY.$"
+
+Route39_EventScript_Raticate::
+	lock
+	faceplayer
+	msgbox Route39_Text_Raticate, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+Route39_Text_Raticate:
+	.string "RATICATE: RrrrrrrRAT! RATI!$"
+
+Route39_EventScript_Furret::
+	lock
+	faceplayer
+	msgbox Route39_Text_Furret MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+Route39_Text_Furret:
+	.string "FURRET: Furret!$"
