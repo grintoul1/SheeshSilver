@@ -297,3 +297,21 @@ Route42_Text_TeaPartyGirl2:
 Route42_Text_TeaPartyDad:
 	.string "Yes, dearest!\n"
 	.string "Right away, honey bun!$"
+
+Route42_2F_EventScript_Nerd::
+	trainerbattle_single TRAINER_HUGH Route42_2F_Text_SupernerdHughSeen, Route42_2F_Text_SupernerdHughBeaten
+	msgbox Route42_2F_Text_SupernerdHughAfter, MSGBOX_AUTOCLOSE
+	end
+
+Route42_2F_Text_SupernerdHughSeen::
+	.string "Yo! MARKUS!$"
+
+Route42_2F_Text_SupernerdHughBeaten:
+	.string "Sorry, my mistake.\n"
+	.string "I misjudged you.$"
+
+Route42_2F_Text_SupernerdHughAfter:
+	.string "I was investigating MT.MORTAR,\n"
+	.string "but my pal's gone AWOL.\p"
+	.string "I came out here to look for him, but\n"
+	.string "what if he's still inside...?$"
