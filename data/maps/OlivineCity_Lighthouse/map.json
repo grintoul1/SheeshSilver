@@ -16,8 +16,8 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_WOMAN_3",
-      "x": 19,
-      "y": 9,
+      "x": 18,
+      "y": 3,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
@@ -146,8 +146,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SAILOR",
-      "x": 126,
-      "y": 12,
+      "x": 130,
+      "y": 3,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 4,
@@ -185,8 +185,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
-      "x": 149,
-      "y": 3,
+      "x": 142,
+      "y": -2,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
@@ -198,8 +198,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
-      "x": 135,
-      "y": 14,
+      "x": 131,
+      "y": 4,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
@@ -211,8 +211,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
-      "x": 125,
-      "y": 15,
+      "x": 129,
+      "y": 4,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
@@ -224,8 +224,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
-      "x": 119,
-      "y": 13,
+      "x": 124,
+      "y": 4,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
@@ -272,91 +272,91 @@
     },
     {
       "x": 5,
-      "y": 12,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "2"
     },
     {
-      "x": 34,
-      "y": 10,
+      "x": 40,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "1"
     },
     {
-      "x": 36,
-      "y": 3,
+      "x": 34,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "4"
     },
     {
-      "x": 62,
-      "y": 3,
+      "x": 69,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "3"
     },
     {
-      "x": 69,
-      "y": 3,
+      "x": 67,
+      "y": -4,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "7"
     },
     {
-      "x": 75,
-      "y": 3,
+      "x": 63,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "8"
     },
     {
       "x": 97,
-      "y": 5,
+      "y": -4,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "5"
     },
     {
-      "x": 104,
-      "y": 3,
+      "x": 98,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "6"
     },
     {
-      "x": 90,
-      "y": 5,
+      "x": 92,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "11"
     },
     {
-      "x": 96,
-      "y": 11,
+      "x": 98,
+      "y": -4,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "12"
     },
     {
-      "x": 120,
-      "y": 4,
+      "x": 127,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "9"
     },
     {
-      "x": 127,
-      "y": 8,
+      "x": 125,
+      "y": -4,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "10"
     },
     {
-      "x": 129,
-      "y": 15,
+      "x": 121,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "14"
@@ -370,126 +370,112 @@
     },
     {
       "x": 166,
-      "y": 7,
+      "y": 10,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "37"
     },
     {
       "x": 167,
-      "y": 7,
+      "y": 10,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "38"
     },
     {
       "x": 136,
-      "y": 7,
+      "y": 11,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "19"
     },
     {
       "x": 137,
-      "y": 7,
+      "y": 11,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "20"
     },
     {
       "x": 107,
-      "y": 7,
+      "y": 11,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "0"
     },
     {
       "x": 108,
-      "y": 7,
+      "y": 11,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "0"
     },
     {
       "x": 107,
-      "y": 11,
+      "y": 12,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "25"
     },
     {
       "x": 108,
-      "y": 11,
+      "y": 12,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "26"
     },
     {
       "x": 97,
-      "y": 4,
+      "y": -5,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "29"
     },
     {
       "x": 98,
-      "y": 4,
+      "y": -5,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "30"
     },
     {
       "x": 78,
-      "y": 11,
+      "y": 12,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "0"
     },
     {
       "x": 79,
-      "y": 11,
+      "y": 12,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "0"
     },
     {
       "x": 78,
-      "y": 12,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "31"
     },
     {
       "x": 79,
-      "y": 12,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "32"
     },
     {
       "x": 67,
-      "y": 5,
+      "y": -3,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "0"
     },
     {
       "x": 68,
-      "y": 5,
-      "elevation": 0,
-      "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 49,
-      "y": 12,
-      "elevation": 0,
-      "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 50,
-      "y": 12,
+      "y": -3,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "0"
@@ -497,41 +483,55 @@
     {
       "x": 49,
       "y": 13,
+      "elevation": 0,
+      "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 50,
+      "y": 13,
+      "elevation": 0,
+      "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 49,
+      "y": 14,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "35"
     },
     {
       "x": 50,
-      "y": 13,
+      "y": 14,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "36"
     },
     {
       "x": 20,
-      "y": 13,
+      "y": 14,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "0"
     },
     {
       "x": 21,
-      "y": 13,
+      "y": 14,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "0"
     },
     {
       "x": 136,
-      "y": 6,
+      "y": 10,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "15"
     },
     {
       "x": 137,
-      "y": 6,
+      "y": 10,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_LIGHTHOUSE",
       "dest_warp_id": "16"
