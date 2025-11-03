@@ -47,9 +47,9 @@ EcruteakCity_PokemonCenter1F_Text_PokefanM_Mobile:
 	.string "It's a little past OLIVINE CITY.$"
 
 EcruteakCity_PokemonCenter1F_Text_CooltrainerF:
-	.string "MORTY, the GYM LEADER, is soooo\n"
+	.string "ERIKA, the GYM LEADER, is soooo\n"
 	.string "cool.\p"
-	.string "His POKéMON are really tough too.$"
+	.string "Her POKéMON are really tough too.$"
 
 EcruteakCity_PokemonCenter1F_Text_GymGuide:
 	.string "LAKE OF RAGE…\p"

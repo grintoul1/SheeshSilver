@@ -206,3 +206,50 @@ CeladonCity_Gym_Text_GymStatuePlayerWon::
     .string "LEADER: ERIKA\p"
     .string "WINNING TRAINERS:\n"
 	.string "BOFA, SUGMA, {PLAYER}$"
+
+CeladonCity_Gym_EventScript_Quinn::
+	trainerbattle_single TRAINER_QUINN, CeladonCity_Gym_Text_CooltrainerFQuinn_Seen, CeladonCity_Gym_Text_CooltrainerFQuinn_Beaten
+	msgbox CeladonCity_Gym_Text_CooltrainerFQuinn_AfterBattle, MSGBOX_AUTOCLOSE
+	end
+
+CeladonCity_Gym_Text_CooltrainerFQuinn_Seen:
+	.string "You there! Want to battle?$"
+
+CeladonCity_Gym_Text_CooltrainerFQuinn_Beaten:
+	.string "Down and out…$"
+
+CeladonCity_Gym_Text_CooltrainerFQuinn_AfterBattle:
+	.string "You're strong.\p"
+	.string "You obviously must have trained\n"
+	.string "hard.$"
+
+CeladonCity_Gym_EventScript_Hope::
+	trainerbattle_single TRAINER_HOPE, CeladonCity_Gym_Text_PicnickerHope_Seen, CeladonCity_Gym_Text_PicnickerHope_Beaten
+	msgbox CeladonCity_Gym_Text_PicnickerHope_AfterBattle, MSGBOX_AUTOCLOSE
+	end
+
+CeladonCity_Gym_EventScript_Sharon::
+	trainerbattle_single TRAINER_SHARON, CeladonCity_Gym_Text_PicnickerSharon_Seen, CeladonCity_Gym_Text_PicnickerSharon_Beaten
+	msgbox CeladonCity_Gym_Text_PicnickerSharon_AfterBattle, MSGBOX_AUTOCLOSE
+	end
+
+CeladonCity_Gym_Text_PicnickerHope_Seen:
+	.string "I have a feeling that I can win.\p"
+	.string "Let's see if I'm right!$"
+
+CeladonCity_Gym_Text_PicnickerHope_Beaten:
+	.string "Aww, you are too strong.$"
+
+CeladonCity_Gym_Text_PicnickerHope_AfterBattle:
+	.string "Sigh... being a GYM trainer is hard work.$"
+
+CeladonCity_Gym_Text_PicnickerSharon_Seen:
+	.string "Um…\n"
+	.string "I…$"
+
+CeladonCity_Gym_Text_PicnickerSharon_Beaten:
+	.string "…$"
+
+CeladonCity_Gym_Text_PicnickerSharon_AfterBattle:
+	.string "……I'll go train some more…$"
+
