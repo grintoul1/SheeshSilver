@@ -152,11 +152,12 @@ OlivineCity_EventScript_DahliaTrigger::
 	playse SE_PIN
 	applymovement LOCALID_OLIVINE_DAHLIA, Common_Movement_ExclamationMark
 	delay 60
-	playbgm MUS_DP_ENCOUNTER_CHAMPION, TRUE
+	playbgm MUS_HG_B_ARCADE, TRUE
 	getplayerxy VAR_TEMP_0, VAR_TEMP_1
 	call_if_eq VAR_TEMP_1, 45, OlivineCity_EventScript_DahliaWalkToPlayer1
 	call_if_eq VAR_TEMP_1, 46, OlivineCity_EventScript_DahliaWalkToPlayer2
 	call_if_eq VAR_TEMP_1, 47, OlivineCity_EventScript_DahliaWalkToPlayer3
+	goto_if_eq VAR_DAHLIA_STATE, 2, OlivineCity_EventScript_ChallengedByDahliaPostIntro
 	goto OlivineCity_EventScript_ChallengedByDahlia
 
 OlivineCity_EventScript_DahliaWalkToPlayer1::
@@ -226,8 +227,32 @@ OlivineCity_Movement_DahliaWalkBack3::
 	face_right
 	step_end
 
+OlivineCity_Movement_DahliaThinking::
+	face_left
+	waitmovement 30
+	face_right
+	step_end
+
 OlivineCity_EventScript_ChallengedByDahlia::
+	setvar VAR_DAHLIA_STATE, 2
 	msgbox OlivineCity_Text_DahliaEncounter, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_OLIVINE_DAHLIA, Common_Movement_FaceLeft
+	waitmovement 0
+	msgbox OlivineCity_Text_DahliaEncounter2, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_OLIVINE_DAHLIA, Common_Movement_FaceRight
+	waitmovement 0
+	msgbox OlivineCity_Text_DahliaEncounterPostIntro, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_DAHLIACHALLENGE, FALSE 
+	switch VAR_RESULT
+	case 0, OlivineCity_EventScript_DahliaBattleNormal
+	case 1, OlivineCity_EventScript_DahliaBattleHard
+	case MULTI_B_PRESSED, OlivineCity_EventScript_DeclineDahliaChallenge
+	goto OlivineCity_EventScript_DeclineDahliaChallenge
+
+OlivineCity_EventScript_ChallengedByDahliaPostIntro::
+	msgbox OlivineCity_Text_DahliaEncounterPostIntro, MSGBOX_DEFAULT
 	multichoice 20, 6, MULTI_DAHLIACHALLENGE, FALSE 
 	switch VAR_RESULT
 	case 0, OlivineCity_EventScript_DahliaBattleNormal
@@ -239,8 +264,9 @@ OlivineCity_EventScript_DahliaBattleNormal::
 	msgbox OlivineCity_Text_DahliaBattleNormal, MSGBOX_DEFAULT
 	closemessage
 	trainerbattle_no_intro TRAINER_DAHLIA_NORMAL, OlivineCity_Text_DahliaWin
+	playbgm MUS_HG_B_ARCADE, TRUE
 	msgbox OlivineCity_Text_DahliaNormalAfter, MSGBOX_DEFAULT
-	giveitem ITEM_POTION, 2
+	giveitem ITEM_HEART_SCALE, 2
 	msgbox OlivineCity_Text_DahliaLeaving, MSGBOX_DEFAULT
 	closemessage
 	getplayerxy VAR_TEMP_0, VAR_TEMP_1
@@ -250,17 +276,22 @@ OlivineCity_EventScript_DahliaBattleNormal::
 	waitmovement 0
 	setflag FLAG_HIDE_OLIVINE_DAHLIA
 	removeobject LOCALID_OLIVINE_DAHLIA
-	setvar VAR_DAHLIA_STATE, 2
+	setvar VAR_DAHLIA_STATE, 3
 	fadedefaultbgm
 	release
 	end
 
 OlivineCity_EventScript_DahliaBattleHard::
+	setweather WEATHER_RAIN
+	doweather
 	msgbox OlivineCity_Text_DahliaBattleHard, MSGBOX_DEFAULT
 	closemessage
 	trainerbattle_no_intro TRAINER_DAHLIA_HARD, OlivineCity_Text_DahliaWin
+	playbgm MUS_HG_B_ARCADE, TRUE
+	setweather WEATHER_SHADE
+	doweather
 	msgbox OlivineCity_Text_DahliaHardAfter, MSGBOX_DEFAULT
-	giveitem ITEM_POTION, 4
+	giveitem ITEM_HEART_SCALE, 4
 	msgbox OlivineCity_Text_DahliaLeaving, MSGBOX_DEFAULT
 	closemessage
 	getplayerxy VAR_TEMP_0, VAR_TEMP_1
@@ -270,7 +301,7 @@ OlivineCity_EventScript_DahliaBattleHard::
 	waitmovement 0
 	setflag FLAG_HIDE_OLIVINE_DAHLIA
 	removeobject LOCALID_OLIVINE_DAHLIA
-	setvar VAR_DAHLIA_STATE, 2
+	setvar VAR_DAHLIA_STATE, 3
 	fadedefaultbgm
 	release
 	end
@@ -326,30 +357,92 @@ OlivineCity_Movement_DahliaLeave2::
 	step_end
 
 OlivineCity_Text_DahliaEncounter:
-	.string "W Placeholder.$"
+	.string "...Aha!\p"
+	.string "I knew it! A strong trainer, lucky me!\p"
+	.string "You're exactly the kind of person I was\n"
+	.string "looking to run into. Let me explain.\p"
+	.string "My name is DAHLIA. I run the BATTLE\n"
+	.string "ARCADE in a land far away from here.\p"
+	.string "DAHLIA: The BATTLE ARCADE is a facility\n"
+	.string "where trainers battle under randomly\l"
+	.string "chosen conditions, testing both their\l"
+	.string "luck and skill.\p"
+	.string "...Or so I thought.\p"
+	.string "Recently, I battled an incredibly\n"
+	.string "strong trainer, who managed to win even\l"
+	.string "when the ARCADE gave him a forfeit.\p"
+	.string "Afterwards, he said to me, 'A tougher\n"
+	.string "fight simply means I come out the other\l"
+	.string "side a stronger trainer.'$"
+
+OlivineCity_Text_DahliaEncounter2:
+	.string "That got me thinking...$"
+
+OlivineCity_Text_DahliaEncounterPostIntro:
+	.string "I want to know.\p"
+	.string "Is it better to always have good luck\n"
+	.string "and an easy path to victory?\p"
+	.string "Or does bad luck and struggle make us\n"
+	.string "stronger in the long run?\p"
+	.string "Say we were to battle right now, would\n"
+	.string "you wish for a hard opponent, or a\l"
+	.string "normal opponent?\p"
+	.string "What'll it be?$"
 
 OlivineCity_Text_DeclineDahliaChallenge:
-	.string "LOL SCARED BOZO.$"
+	.string "Oh, you want to think over your answer?\n"
+	.string "Guess that makes two of us!\p"
+	.string "I'll be waiting here for when you're\n"
+	.string "ready then.$"
 
 OlivineCity_Text_DahliaBattleNormal:
-	.string "K den normal fight.$"
+	.string "Hoping your good luck lasts forever,\n"
+	.string "are you? We'll see about that!$"
 
 OlivineCity_Text_DahliaBattleHard:
-	.string "K den hard fight.$"
+	.string "Interesting! So you're the type to opt\n"
+	.string "into adversity, are you?\p"
+	.string "In that case, let's see just how strong\n"
+	.string "the hardship you've endured has made\l"
+	.string "you!$"
 
 OlivineCity_Text_DahliaWin:
-	.string "You might be that guy.$"
+	.string "Incredible! No matter the source of\n"
+	.string "your strength, I can't deny that you\l"
+	.string "are one skilled trainer!$"
 
 OlivineCity_Text_DahliaNormalAfter:
-	.string "I took the L normal.\p"
-	.string "Have two potions.$"
+	.string "So that's that, then.\p"
+	.string "You know, I think you're right. If you\n"
+	.string "take on the more difficult challenge\l"
+	.string "every time, eventually you will lose\l"
+	.string "more than you would have otherwise by\l"
+	.string "letting luck take its natural course.\p"
+	.string "Thank you for showing me your point of\n"
+	.string "view. Here, I want you to have these.\l"
+	.string "It's two HEART SCALES.$"
 
 OlivineCity_Text_DahliaHardAfter:
-	.string "I took the L hard.\p"
-	.string "Have four potions.$"
+	.string "So that's that, then.\p"
+	.string "You know, I think you're right. If you\n"
+	.string "take on the more difficult challenge\l"
+	.string "every time, eventually you will learn\l"
+	.string "how to overcome mountains you\l"
+	.string "otherwise would never be able to climb.\p"
+	.string "Thank you for showing me your point of\n"
+	.string "view. Here, I want you to have these.\l"
+	.string "It's four HEART SCALES.$"
 
 OlivineCity_Text_DahliaLeaving:	
-	.string "Peace out. Hope this works.$"
+	.string "The real luck I had was running into you\n"
+	.string "today, {PLAYER}.\p"
+	.string "You know, I think the other FRONTIER\n"
+	.string "BRAINS would love to meet you.\p"
+	.string "Maybe keep an eye out for them on the\n"
+	.string "rest of your journey.\p"
+	.string "Who knows? Maybe I'll be lucky enough\n"
+	.string "to run into you again someday.\l"
+	.string "Bye bye for now!$"
 
 OlivineCity_EventScript_Sailor1::
 	lock
