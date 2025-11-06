@@ -7,11 +7,6 @@ Route17_OnTransition:
 	callnative SetTimeBasedEncounters
 	end
 
-Route17_EventScript_Riley::
-	trainerbattle_single TRAINER_RILEY Route17_Text_BikerRileySeen, Route17_Text_BikerRileyBeaten
-	msgbox Route17_Text_BikerRileyAfterBattle, MSGBOX_AUTOCLOSE
-	end
-
 Route17_EventScript_Joel::
 	trainerbattle_single TRAINER_JOEL Route17_Text_BikerJoelSeen, Route17_Text_BikerJoelBeaten
 	msgbox Route17_Text_BikerJoelAfterBattle, MSGBOX_AUTOCLOSE
@@ -26,15 +21,6 @@ Route17_EventScript_Charles::
 	trainerbattle_single TRAINER_CHARLES Route17_Text_BikerCharlesSeen, Route17_Text_BikerCharlesBeaten
 	msgbox Route17_Text_BikerCharlesAfterBattle, MSGBOX_AUTOCLOSE
 	end
-
-Route17_Text_BikerRileySeen:
-	.string "Hey, you! You're from JOHTO, huh?$"
-
-Route17_Text_BikerRileyBeaten:
-	.string "Whoa, you kick!$"
-
-Route17_Text_BikerRileyAfterBattle:
-	.string "Don't get cocky, you JOHTO punk!$"
 
 Route17_Text_BikerJoelSeen:
 	.string "Wow. That's a cool BICYCLE!$"

@@ -271,10 +271,23 @@ RocketHideout_B2F_Text_ArianaHoldIt:
     .string "ARIANA: Hold it right there!$"
 
 RocketHideout_B2F_Text_ArcherIntro:
-	.string "ARCHER: I be saying some shit.$"
+	.string "ARCHER: So, it's indeed true, then.\p"
+	.string "A mere child has been able to infiltrate\n"
+	.string "our base this easily.\p"
+	.string "Not that our Grunts are the pick of the\n"
+	.string "litter when it comes to battling\l"
+	.string "prowess, but it's a remarkable feat to\l"
+	.string "show bravery in the face of such an\l"
+	.string "overwhelming force of opposition.\p"
+	.string "A shame, really. Were you not so\n"
+	.string "righteous in your goals, you'd make a\l"
+	.string "useful piece for TEAM ROCKET's goals.\p"
+	.string "As it is, your noble cause ends here and\n"
+	.string "now.$"
 
 RocketHideout_B2F_Text_ArianaChallenge:
-    .string "ARIANA: We can't let a brat like you\n"
+	.string "ARIANA: That's right.\n"
+    .string "We can't let a brat like you\l"
     .string "do as you please forever.\p"
     .string "It'll hurt Team Rocket's pride over\n"
     .string "and over again. Making it lessen,\l"
@@ -295,19 +308,26 @@ RocketHideout_B2F_Text_LanceInterrupt:
     .string "sneaky.\p"
     .string "Allow me to join the battle!$"
 
-RocketHideout_B2F_Text_ArcherAngry:
-	.string "ARCHER: GRRRR NO WAY!$"
-
 RocketHideout_B2F_Text_ArianaOutraged:
     .string "ARIANA: What? You had an accomplice?\n"
-    .string "Where is your sense of dignity?\p"
-    .string "As interim boss in place of Giovanni,\n"
-    .string "I'll show you how wrong it is to meddle\l"
-    .string "with Team Rocket!$"
+    .string "Where is your sense of dignity?$"
+
+RocketHideout_B2F_Text_ArcherAngry:
+	.string "ARCHER: Ah, now the truth makes itself\n"
+	.string "clear. I should have known.\p"
+	.string "No matter.\p"
+	.string "If your friend here is the real driving\n"
+	.string "force behind your success, that simply\l"
+	.string "means you are the weakest link in this\l"
+	.string "scenario.\p"
+	.string "I'm afraid your feebleness will let down\n"
+	.string "the very friend you wish to help. A pity.$"
 
 RocketHideout_B2F_Text_LanceChooseMons:
     .string "LANCE: Quickly {PLAYER}, choose\n"
-	.string "your POKéMON!$"
+	.string "your POKéMON!\p"
+	.string "Together, we'll make them regret\n"
+	.string "underestimating you!$"
 
 RocketHideout_B2F_EventScript_ReadyForBattlePrompt::
 	msgbox RocketHideout_B2F_Text_LanceChooseMons, MSGBOX_DEFAULT
@@ -355,9 +375,13 @@ RocketHideout_B2F_EventScript_GruntTrainer::
 
 RocketHideout_B2F_EventScript_DefeatedAriana::
 	clearflag FLAG_ROCKETHIDEOUT2_BATTLE
-	msgbox RocketHideout_Text_ArcherRetreat, MSGBOX_DEFAULT
-	closemessage
+	applymovement LOCALID_ROCKETHIDEOUT2_ARIANA, Common_Movement_WalkInPlaceUp
+	waitmovement 0
 	msgbox RocketHideout_Text_ArianaRetreat, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_ROCKETHIDEOUT2_ARCHER, Common_Movement_WalkInPlaceLeft
+	waitmovement 0
+	msgbox RocketHideout_Text_ArcherRetreat, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
 	applymovement LOCALID_ROCKETHIDEOUT2_LANCE, Common_Movement_WalkUp1
@@ -617,7 +641,10 @@ RocketHideout_B2F_Movement_DragoniteFinalExit:
 	step_end
 
 RocketHideout_B2F_Text_GruntLoss:
-    .string "....................$"
+    .string "I stand corrected. Both of you are much\n"
+    .string "more troublesome than I had imagined.\p"
+    .string "Consider yourself let off with just a\n"
+    .string "warning this time as a reward.$"
 
 RocketHideout_B2F_Text_ArianaLoss:
     .string "Tch, you really are strong.\n"
@@ -626,19 +653,26 @@ RocketHideout_B2F_Text_ArianaLoss:
     .string "you could become an Executive.$"
 
 RocketHideout_Text_ArcherRetreat:
-    .string "ARCHER: 6 7$"
+    .string "ARCHER: Don't spend too long patting\n"
+	.string "yourselves on the back.\p"
+	.string "A single fleeting victory thanks to the\n"
+	.string "element of surprise will not be enough\l"
+	.string "to save you next time.\p"
+	.string "Especially when our true leader returns\n"
+	.string "to his former glory...\p"
+	.string "Why don't you get back to your little\n"
+	.string "BADGE hunt for the time being?\p"
+	.string "If you know what's good for you, you'll\n"
+	.string "stay out my way from now on.\p"
+	.string "I hope we never see each other again,\n"
+	.string "for your own sake. Farewell.$"
 
 RocketHideout_Text_ArianaRetreat:
     .string "ARIANA: But that's fine.\n"
     .string "The broadcast experiment was a\l"
     .string "total success.\p"
     .string "It doesn't matter what happens to\n"
-    .string "this hideout now.\p"
-    .string "We have much bigger plans.\n"
-    .string "You'll come to appreciate Team\l"
-    .string "Rocket's true power soon enough.\p"
-    .string "Enjoy yourself while you can...\n"
-    .string "Hee hee hee...$"
+    .string "this hideout now.$"
 
 RocketHideout_Text_LanceStepBack:
     .string "Sorry, {PLAYER}. I saw how well you\n"
@@ -672,16 +706,17 @@ RocketHideout_B2F_Text_LanceElectrodeDone:
     .string "you on behalf of all the\l"
     .string "POKéMON.\p"
     .string "Oh, yes. You should take this.\n"
-    .string "I found it here, but I don't\l"
-    .string "have any need for it.$"
+    .string "I found it here, but I already\l"
+    .string "have my own.$"
 
 RocketHideout_B2F_Text_LanceWhirlpool:
-    .string "That's WHIRLPOOL. Teach it to a\n"
-    .string "POKéMON to get across wild water.\p"
-    .string "But keep this in mind.\p"
-    .string "You can use that out of battle\n"
-    .string "only with the BADGE from\l"
-    .string "MAHOGANY GYM.$"
+    .string "That's the LIFE ORB. It increases your\n"
+    .string "POKéMON's power, but at a cost of its\l"
+    .string "own health.\p"
+    .string "It can be a curse in the hands of an\n"
+    .string "inexperienced trainer, but I'm sure\l"
+    .string "someone of your calibre can make good\l"
+	.string "use of it.$"
 
 RocketHideout_B2F_Text_LanceMonMaster:
     .string "{PLAYER}…\p"

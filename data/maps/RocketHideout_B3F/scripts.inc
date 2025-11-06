@@ -1,10 +1,10 @@
 .set LOCALID_ROCKETHIDEOUT3_LANCE, 3
 .set LOCALID_ROCKETHIDEOUT3_DRAGONITE, 2
 .set LOCALID_ROCKETHIDEOUT3_SILVER, 5
-.set LOCALID_ROCKETHIDEOUT3_GIOVANNI, 16
-.set LOCALID_ROCKETHIDEOUT3_PETREL, 15
-.set LOCALID_ROCKETHIDEOUT3_MURKROW, 14
-.set LOCALID_ROCKETHIDEOUT3_MURKROWSTAIRS, 17
+.set LOCALID_ROCKETHIDEOUT3_GIOVANNI, 14
+.set LOCALID_ROCKETHIDEOUT3_PETREL, 13
+.set LOCALID_ROCKETHIDEOUT3_MURKROW, 12
+.set LOCALID_ROCKETHIDEOUT3_MURKROWSTAIRS, 15
 
 RocketHideout_B3F_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, RocketHideout_B3F_OnFrame
@@ -76,8 +76,6 @@ RocketHideout_B3F_Movement_DragoniteLeave:
 	delay_8
 	delay_8
 	walk_down
-	walk_left
-	walk_left
 	walk_left
 	walk_left
 	walk_left
@@ -187,22 +185,20 @@ RocketHideout_Silver_Battle_Chikorita::
 	return
 
 RocketHideout_Text_RivalWin:
-	.string "What that dragon tamer said... Maybe\n"
-	.string "there's some truth to it after all.$"
+	.string "...$"
 
 RocketHideout_Text_RivalAfter:
-    .string "…I don't understand…\p"
-    .string "Is what that LANCE guy said true?\p"
-    .string "That I don't treat POKéMON properly?\p"
-    .string "Love…\p"
-    .string "Trust…\p"
-    .string "Are they really what I lack?\p"
-    .string "Are they keeping me from winning?\p"
-    .string "I… I just don't understand.\p"
-    .string "But it's not going to end here.\p"
-    .string "Not now. Not because of this.\p"
-    .string "I won't give up my dream of becoming\n"
-    .string "the world's best POKéMON trainer!$"
+    .string ".....................................\p"
+    .string "This doesn't prove anything.\p"
+    .string "That-\p"
+	.string "It was just a fluke. How could it\n"
+    .string "be anything else?\p"
+    .string "Don't think I'm going to forget this\n"
+    .string "though. I will get my revenge.\p"
+    .string "Next time we meet, I swear you're going\n"
+    .string "down.\p"
+    .string "Don't you dare lose to anyone\n"
+    .string "else until then, you hear me?$"
 
 RocketHideout_Text_RivalLoss:
 	.string "I knew it. Bleeding hearts like you are\p"
@@ -283,16 +279,6 @@ RocketHideout_B3F_EventScript_Eto::
 RocketHideout_B3F_EventScript_IncrementPasswordEto::
 	addvar VAR_ROCKET_PASSWORD, 1
 	setflag FLAG_GOT_PASSWORD_FROM_ETO
-	end
-
-RocketHideout_B3F_EventScript_Ross::
-	trainerbattle_single TRAINER_ROSS RocketHideout_B3F_Text_ScientistRossSeen, RocketHideout_B3F_Text_ScientistRossBeaten
-	msgbox RocketHideout_B3F_Text_ScientistRossAfter, MSGBOX_AUTOCLOSE
-	end
-
-RocketHideout_B3F_EventScript_Mitch::
-	trainerbattle_single TRAINER_MITCH RocketHideout_B3F_Text_ScientistMitchSeen, RocketHideout_B3F_Text_ScientistMitchBeaten
-	msgbox RocketHideout_B3F_Text_ScientistMitchAfter, MSGBOX_AUTOCLOSE
 	end
 
 RocketHideout_B3F_EventScript_Item_IceHeal::
@@ -701,8 +687,8 @@ RocketHideout_B3F_Text_GruntM28Seen:
     .string "Hah! You're nuts, but you have\n"
     .string "guts!\p"
     .string "I'll warn you, I got better!\p"
-    .string "If you can beat me, I'll tell\l"
-    .string "you a password to the boss's\n"
+    .string "If you can beat me, I'll tell\n"
+    .string "you a password to the boss's\l"
     .string "room!$"
 
 RocketHideout_B3F_Text_GruntM28Beaten:
@@ -712,34 +698,3 @@ RocketHideout_B3F_Text_GruntM28After:
     .string "Hyuck-hyuck-hyuck!\p"
     .string "The password to the boss's room…\p"
     .string "Uh…, I think it is RATICATE TAIL.$"
-
-RocketHideout_B3F_Text_ScientistRossSeen:
-    .string "I used to work for SILPH, but now\n"
-    .string "I run research for TEAM ROCKET.\p"
-    .string "A meddlesome child like you needs\n"
-    .string "to be punished.$"
-
-RocketHideout_B3F_Text_ScientistRossBeaten:
-    .string "A mere tactical error cost me…$"
-
-RocketHideout_B3F_Text_ScientistRossAfter:
-    .string "A radio signal that drives\n"
-    .string "POKéMON mad…\p"
-    .string "My experiment is a complete\n"
-    .string "success.\p"
-    .string "My promotion is assured. This\n"
-    .string "loss means absolutely nothing.$"
-
-RocketHideout_B3F_Text_ScientistMitchSeen:
-    .string "I don't care that POKéMON are hurt\n"
-    .string "by our experiment.$"
-
-RocketHideout_B3F_Text_ScientistMitchBeaten:
-    .string "Thinking is my strong suit, not\n"
-    .string "battling.$"
-
-RocketHideout_B3F_Text_ScientistMitchAfter:
-    .string "If we turn up the power of our\n"
-    .string "radio signal for broadcast\l"
-    .string "nationwide…\p"
-    .string "The very thought excites me!$"
