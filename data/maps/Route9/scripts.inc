@@ -22,11 +22,6 @@ Route9_EventScript_Edna::
 	msgbox Route9_Text_PicnickerEdnaAfter, MSGBOX_AUTOCLOSE
 	end
 
-Route9_EventScript_Sid::
-	trainerbattle_single TRAINER_SID Route9_Text_CamperSidSeen, Route9_Text_CamperSidBeaten
-	msgbox Route9_Text_CamperSidAfter, MSGBOX_AUTOCLOSE
-	end
-
 Route9_EventScript_Tim::
 	trainerbattle_single TRAINER_TIM Route9_Text_HikerTimSeen, Route9_Text_HikerTimBeaten
 	msgbox Route9_Text_HikerTimAfter, MSGBOX_AUTOCLOSE
@@ -64,16 +59,6 @@ Route9_Text_PicnickerHeidiAfter:
 	.string "We bake lots of goodies and share\n"
 	.string "them all around.\p"
 	.string "They're delicious!$"
-
-Route9_Text_CamperSidSeen:
-	.string "Hey, you! Don't litter!$"
-
-Route9_Text_CamperSidBeaten:
-	.string "I was just pointing out…$"
-
-Route9_Text_CamperSidAfter:
-	.string "Sorry. You weren't littering. It\n"
-	.string "was my mistake.$"
 
 Route9_Text_PicnickerEdnaSeen:
 	.string "People shouldn't leave any litter\n"

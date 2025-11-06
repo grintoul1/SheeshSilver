@@ -74,6 +74,7 @@ MahoganyTown_EventScript_TownTrigger::
 	setvar VAR_LAKE_OF_RAGE_FISHERMAN, 0
 	setvar VAR_ICE_PATH_STATE, 0
 	setvar VAR_ROUTE27_BAOBA_CALL, 0
+	setvar VAR_ALL_B2B_STATE, 1
 
 	setvar VAR_MAHOGANY_TOWN_STATE, 1
 

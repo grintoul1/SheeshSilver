@@ -22,16 +22,6 @@ Route8_EventScript_Zeke::
 	msgbox Route8_Text_BikerZekeAfter, MSGBOX_AUTOCLOSE
 	end
 
-Route8_EventScript_Sam::
-	trainerbattle_single TRAINER_SAM, Route8_Text_SupernerdSamSeen, Route8_Text_SupernerdSamBeaten
-	msgbox Route8_Text_SupernerdSamAfter, MSGBOX_AUTOCLOSE
-	end
-
-Route8_EventScript_Tom::
-	trainerbattle_single TRAINER_TOM, Route8_Text_SupernerdTomSeen, Route8_Text_SupernerdTomBeaten
-	msgbox Route8_Text_SupernerdTomAfter, MSGBOX_AUTOCLOSE
-	end
-
 Route8_Text_BikerDwayneSeen:
 	.string "We're the KANTO POKéMON FEDERATION\n"
 	.string "trainer group.\p"
@@ -67,26 +57,6 @@ Route8_Text_BikerZekeBeaten:
 Route8_Text_BikerZekeAfter:
 	.string "We'll try not to disturb anyone\n"
 	.string "from now on…$"
-
-Route8_Text_SupernerdSamSeen:
-	.string "How does the MAGNET TRAIN work?$"
-
-Route8_Text_SupernerdSamBeaten:
-	.string "I just want to see the MAGNET\n"
-	.string "TRAIN…$"
-
-Route8_Text_SupernerdSamAfter:
-	.string "The power of magnets is awesome!$"
-
-Route8_Text_SupernerdTomSeen:
-	.string "Hm… You've got many GYM BADGES.$"
-
-Route8_Text_SupernerdTomBeaten:
-	.string "Just as I thought… You're tough!$"
-
-Route8_Text_SupernerdTomAfter:
-	.string "GYM BADGES give you advantages in\n"
-	.string "battles.$"
 
 Route8_Text_LockedDoor:
 	.string "It's locked…$"
