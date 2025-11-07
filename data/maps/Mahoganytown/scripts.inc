@@ -334,50 +334,117 @@ MahoganyTown_Text_CaitlinIntroPart2:
 	.string "Darach...\p"
 	.string "This person is staring at me...$"
 
-MahoganyTown_Text_DarachPokemonIntro:
-	.string "DARACH: Where we dropping bois?$"
+MahoganyTown_Text_DarachIntro:
+	.string "DARACH: Greetings, fellow trainer.\n"
+	.string "My name is DARACH.\p"
+	.string "I am fortunate enough to have served\n"
+	.string "as the BATTLE CASTLE valet for some time.\p"
+	.string "I have heard great tales of your\n"
+	.string "battling skill from my dear friend,\l"
+	.string "DAHLIA, and hoped you might humble me\l"
+	.string "in fulfilling a request of mine.\p"
+	.string "You see, Lady Caitlin here has recently\n"
+	.string "taken to battling again.\p"
+	.string "While I am of the opinion that we would\n"
+	.string "be at our strongest working as a team,\l"
+	.string "Lady Caitlin believes our styles would\l"
+	.string "be too difficult to fit together.\p"
+	.string "I therefore hoped you might do us the\n"
+	.string "honour of helping us reach a\l"
+	.string "conclusion, one way or the other.\p"
+	.string "Naturally, you will be compensated for\n"
+	.string "your efforts.\p"
+	.string "As it is my duty to appease her ladyship\n"
+	.string "first and foremost, the reward will be\l"
+	.string "more handsome should you choose to\l"
+	.string "face us one at a time.$"
+
+
+MahoganyTown_Text_DarachPostIntro:
+	.string "So, what say you, {PLAYER}? How would\n"
+	.string "you fight us both in this instance?$"
 
 MahoganyTown_Text_DarachPreBattleNormal:
-	.string "Normal fight esketit.$"
+	.string "A double battle it shall be, then.\n"
+	.string "En Garde, {PLAYER}!$"
 
 MahoganyTown_Text_DarachWin:
-	.string "Bruhhhhhhh.$"
-
-MahoganyTown_Text_DarachNormalAfter:
-	.string "DARACH: Normal L god dayum.$"
-
-MahoganyTown_Text_CaitlinPreBattleNormal:
-	.string "CAITLIN: Normal fight part TUAH.$"
+	.string "Bravo! What an incredible show!$"
 
 MahoganyTown_Text_CaitlinWin:
-	.string "What the frick...$"
+	.string "...$"
 
 MahoganyTown_Text_DarachNormalGiveNormalReward:
-	.string "DARACH: ACCIO 2 POTIONS.$"
+	.string "DARACH: It seems that I was wrong.\n"
+	.string "Or...\l"
+	.string "No, that isn't right.\p"
+	.string "I believe we displayed great strength\n"
+	.string "in our teamwork. And yet, your own\l"
+	.string "brilliance managed to shine even\l"
+	.string "brighter. Remarkable!\p"
+	.string "As promised, here is your reward. Don't\n"
+	.string "be shy, you have more than earned it.$"
 
 MahoganyTown_Text_DarachLeaving:
-	.string "Peace nerd + fart x 69.$"
+	.string "Please, do come and visit us at the\n"
+	.string "BATTLE CASTLE whenever you can.\p"
+	.string "Lady Caitlin seems quite taken with\n"
+	.string "your fighting style. I'm sure she would\l"
+	.string "appreciate seeing it once more.$"
 
 MahoganyTown_Text_CaitlinLeaving:
-	.string "CAITLIN: I'm finna whip this ho.$"
+	.string "CAITLIN: See you, {PLAYER}...\n"
+	.string "Let us battle again someday.$"
 
 MahoganyTown_Text_DarachPreBattleHard:
-	.string "Hard fight esketit.$"
+	.string "Two single battles it shall be, then.\n"
+	.string "You'll be fighting me first.\p"
+	.string "En Garde, {PLAYER}!$"
 
 MahoganyTown_Text_DarachHardAfter:
-	.string "DARACH: Hard L god dayum.$"
+	.string "DARACH: A fantastic battle. Let us see\n"
+	.string "if you can maintain that valiant spirit.$"
 
 MahoganyTown_Text_CaitlinPreBattleHard:
-	.string "CAITLIN: Hard fight part TUAH.$"
+	.string "CAITLIN: I'm up next.\p"
+	.string "...Good luck.$"
 
 MahoganyTown_Text_DarachHardGiveHardReward:
-	.string "DARACH: ACCIO 4 POTIONS.$"
+	.string "DARACH: I don't believe it.\p"
+	.string "Lady Caitlin's theory was indeed true,\n"
+	.string "and yet, you still managed to blow us\l"
+	.string "away with your masterful display.\p"
+	.string "For your commendable efforts, please\n"
+	.string "accept this reward from us both.$"
 
 MahoganyTown_Text_DeclineDarachChallenge:
-	.string "FAK OFF M8.$"
+	.string "Oh, my apologies. You require more time\n"
+	.string "to prepare?\p"
+	.string "We will be waiting here for you,\n"
+	.string "whenever you are ready.$"
 
 MahoganyTown_Text_CaitlinDisappointed:
-	.string "CAITLIN: Sigh............$"
+	.string "CAITLIN: But I want to battle now...$"
+
+MahoganyTown_Text_DarachCaitlinDoubleIntro:
+	.string "DARACH: Prepare for trouble.\p"
+	.string "CAITLIN: Make it double.$"
+
+MahoganyTown_Text_DarachCaitlinDoubleDefeat:
+	.string "DARACH: G\n"
+	.string "CAITLIN: G$"
+
+MahoganyTown_Text_DarachCaitlinWin:
+	.string "DARACH: DARACH: Bravo! What an incredible show!\n"
+	.string "CAITLIN: ...$"
+
+MahoganyTown_Text_DarachCaitlinNeedTwoMons:
+	.string "DARACH: I respect your enthusiasm,\n"
+	.string "but...\p"
+	.string "It appears you don't have enough\n"
+	.string "POKéMON on you battle us in this way.\p"
+	.string "Perhaps if you make some additions to\n"
+	.string "your party, we may do as you wish.$"
 
 MahoganyTown_EventScript_CaitlinLeave1::
 	walk_right
@@ -426,8 +493,23 @@ MahoganyTown_EventScript_CaitlinIntro::
 	end
 
 MahoganyTown_EventScript_DarachIntro::
-	msgbox MahoganyTown_Text_DarachPokemonIntro, MSGBOX_DEFAULT
-	multichoice 20, 6, MULTI_DAHLIACHALLENGE, FALSE 
+	lock
+	faceplayer
+	playbgm MUS_HG_B_CASTLE, TRUE
+	goto_if_eq VAR_DAHLIA_STATE, 4, MahoganyTown_EventScript_DarachPostIntro
+	msgbox MahoganyTown_Text_DarachIntro, MSGBOX_DEFAULT
+	closemessage
+	msgbox MahoganyTown_Text_DarachPostIntro, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_DARACH_CAITLIN, FALSE 
+	switch VAR_RESULT
+	case 0, MahoganyTown_EventScript_DarachCaitlinBattleNormal
+	case 1, MahoganyTown_EventScript_DarachCaitlinBattleHard
+	case MULTI_B_PRESSED, MahoganyTown_EventScript_DeclineDarachChallenge
+	goto MahoganyTown_EventScript_DeclineDarachChallenge
+
+MahoganyTown_EventScript_DarachPostIntro::
+	msgbox MahoganyTown_Text_DarachPostIntro, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_DARACH_CAITLIN, FALSE 
 	switch VAR_RESULT
 	case 0, MahoganyTown_EventScript_DarachCaitlinBattleNormal
 	case 1, MahoganyTown_EventScript_DarachCaitlinBattleHard
@@ -436,13 +518,6 @@ MahoganyTown_EventScript_DarachIntro::
 
 MahoganyTown_EventScript_DarachCaitlinBattleNormal::
 	msgbox MahoganyTown_Text_DarachPreBattleNormal, MSGBOX_DEFAULT
-	closemessage
-	trainerbattle_no_intro TRAINER_RIVAL_CYNDAQUIL_1, MahoganyTown_Text_DarachWin
-	msgbox MahoganyTown_Text_DarachNormalAfter, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_WalkInPlaceRight
-	waitmovement 0
-	msgbox MahoganyTown_Text_CaitlinPreBattleNormal, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_WalkRight1
 	applymovement LOCALID_MAHOGANY_CAITLIN_POKEMON, Common_Movement_WalkRight1
@@ -454,13 +529,14 @@ MahoganyTown_EventScript_DarachCaitlinBattleNormal::
 	waitmovement 0
 	waitmovement 0
 	waitmovement 0
-	trainerbattle_no_intro TRAINER_RIVAL_TOTODILE_1, MahoganyTown_Text_CaitlinWin
+	trainerbattle_no_intro TRAINER_ANN_AND_ANNE, MahoganyTown_Text_DarachCaitlinWin
+	playbgm MUS_HG_B_CASTLE, TRUE
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
 	applymovement LOCALID_MAHOGANY_DARACH, Common_Movement_WalkInPlaceRight
 	waitmovement 0
 	waitmovement 0
 	msgbox MahoganyTown_Text_DarachNormalGiveNormalReward, MSGBOX_DEFAULT
-	giveitem ITEM_POTION, 2
+	giveitem ITEM_HEART_SCALE, 2
 	msgbox MahoganyTown_Text_DarachLeaving, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_WalkInPlaceUp
@@ -489,6 +565,7 @@ MahoganyTown_EventScript_DarachCaitlinBattleNormal::
 	removeobject LOCALID_MAHOGANY_DARACH
 	removeobject LOCALID_MAHOGANY_CAITLIN
 	removeobject LOCALID_MAHOGANY_CAITLIN_POKEMON
+	fadedefaultbgm
 	release
 	end
 
@@ -496,6 +573,7 @@ MahoganyTown_EventScript_DarachCaitlinBattleHard::
 	msgbox MahoganyTown_Text_DarachPreBattleHard, MSGBOX_DEFAULT
 	closemessage
 	trainerbattle_no_intro TRAINER_RIVAL_CHIKORITA_1, MahoganyTown_Text_DarachWin
+	playbgm MUS_HG_B_CASTLE, TRUE
 	msgbox MahoganyTown_Text_DarachHardAfter, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_WalkInPlaceRight
@@ -513,12 +591,13 @@ MahoganyTown_EventScript_DarachCaitlinBattleHard::
 	waitmovement 0
 	waitmovement 0
 	trainerbattle_no_intro TRAINER_RIVAL_TOTODILE_1, MahoganyTown_Text_CaitlinWin
+	playbgm MUS_HG_B_CASTLE, TRUE
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
 	applymovement LOCALID_MAHOGANY_DARACH, Common_Movement_WalkInPlaceRight
 	waitmovement 0
 	waitmovement 0
 	msgbox MahoganyTown_Text_DarachHardGiveHardReward, MSGBOX_DEFAULT
-	giveitem ITEM_POTION, 4
+	giveitem ITEM_HEART_SCALE, 4
 	msgbox MahoganyTown_Text_DarachLeaving, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_MAHOGANY_CAITLIN, Common_Movement_WalkInPlaceUp
@@ -547,6 +626,7 @@ MahoganyTown_EventScript_DarachCaitlinBattleHard::
 	removeobject LOCALID_MAHOGANY_DARACH
 	removeobject LOCALID_MAHOGANY_CAITLIN
 	removeobject LOCALID_MAHOGANY_CAITLIN_POKEMON
+	fadedefaultbgm
 	release
 	end
 
@@ -557,6 +637,8 @@ MahoganyTown_EventScript_DeclineDarachChallenge::
 	waitmovement 0
 	msgbox MahoganyTown_Text_CaitlinDisappointed, MSGBOX_DEFAULT
 	closemessage
+	setvar VAR_DAHLIA_STATE, 4
+	fadedefaultbgm
 	release
 	end
 

@@ -3296,5 +3296,7 @@ extern const u8 gText_ShinyStone[];
 extern const u8 gText_SunStone[];
 extern const u8 gText_IceStone[];
 
+//new strings for darach caitlin
+extern const u8 gText_B2B[];
 
 #endif // GUARD_STRINGS_H

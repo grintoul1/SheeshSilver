@@ -141,6 +141,7 @@
 #define MULTI_STEVEN_GIFTS                 130
 #define MULTI_OLIVINE_GYM_CHALLENGE        131
 #define MULTI_BUGSY_STONES                 132
+#define MULTI_DARACH_CAITLIN               133
 
 
 // Lilycove SS Tidal Multichoice Selections

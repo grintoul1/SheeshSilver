@@ -2228,3 +2228,5 @@ const u8 gText_ThunderStone[]                       = _("THUNDER STONE");
 const u8 gText_ShinyStone[]                         = _("SHINY STONE");
 const u8 gText_SunStone[]                           = _("SUN STONE");
 const u8 gText_IceStone[]                           = _("ICE STONE");
+
+const u8 gText_B2B[]                                = _("B2B");
