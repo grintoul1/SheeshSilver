@@ -75,6 +75,7 @@ MahoganyTown_EventScript_TownTrigger::
 	setvar VAR_ICE_PATH_STATE, 0
 	setvar VAR_ROUTE27_BAOBA_CALL, 0
 	setvar VAR_ALL_B2B_STATE, 1
+	setvar VAR_GYM_WEATHER_STATE, 1
 
 	setvar VAR_MAHOGANY_TOWN_STATE, 1
 
@@ -375,8 +376,8 @@ MahoganyTown_Text_CaitlinWin:
 	.string "...$"
 
 MahoganyTown_Text_DarachNormalGiveNormalReward:
-	.string "DARACH: It seems that I was wrong.\n"
-	.string "Or...\l"
+	.string "DARACH: It seems that I was wrong.\p"
+	.string "Or...\n"
 	.string "No, that isn't right.\p"
 	.string "I believe we displayed great strength\n"
 	.string "in our teamwork. And yet, your own\l"

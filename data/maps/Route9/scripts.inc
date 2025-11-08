@@ -7,11 +7,6 @@ Route9_OnTransition:
 	callnative SetTimeBasedEncounters
 	end
 
-Route9_EventScript_Dean::
-	trainerbattle_single TRAINER_DEAN Route9_Text_CamperDeanSeen, Route9_Text_CamperDeanBeaten
-	msgbox Route9_Text_CamperDeanAfter, MSGBOX_AUTOCLOSE
-	end
-
 Route9_EventScript_Heidi::
 	trainerbattle_single TRAINER_HEIDI Route9_Text_PicnickerHeidiSeen, Route9_Text_PicnickerHeidiBeaten
 	msgbox Route9_Text_PicnickerHeidiAfter, MSGBOX_AUTOCLOSE
@@ -35,18 +30,6 @@ Route9_EventScript_Sidney::
 Route9_EventScript_Sign::
 	msgbox Route9_Text_Sign, MSGBOX_SIGN
 	end
-
-Route9_Text_CamperDeanSeen:
-	.string "I came to explore ROCK TUNNEL.$"
-
-Route9_Text_CamperDeanBeaten:
-	.string "Whoa! Danger, man.$"
-
-Route9_Text_CamperDeanAfter:
-	.string "My POKéMON were hurt before even\n"
-	.string "entering ROCK TUNNEL.\p"
-	.string "I'd better take them to a POKéMON\n"
-	.string "CENTER right away.$"
 
 Route9_Text_PicnickerHeidiSeen:
 	.string "Have you ever been to a picnic?\p"
