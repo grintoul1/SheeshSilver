@@ -259,7 +259,7 @@ MahoganyTown_Gym_EventScript_Dean::
 	end
 
 MahoganyTown_Gym_Text_CamperDeanSeen:
-	.string "hink you're ready to take on PRYCE?\n"
+	.string "Think you're ready to take on PRYCE?\n"
 	.string "We'll see about that!$"
 
 MahoganyTown_Gym_Text_CamperDeanBeaten:
