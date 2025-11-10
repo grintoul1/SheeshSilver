@@ -39,36 +39,6 @@ Route25_Text_Misty:
 	.string "If you're ready for a real splash,\n"
 	.string "meet me at the FIGHTING DOJO!$"
 
-Route25_EventScript_Dudley::
-	trainerbattle_single TRAINER_DUDLEY Route25_Text_SchoolboyDudleySeen, Route25_Text_SchoolboyDudleyBeaten
-	msgbox Route25_Text_SchoolboyDudleyAfter, MSGBOX_AUTOCLOSE
-	end
-
-Route25_EventScript_Ellen::
-	trainerbattle_single TRAINER_ELLEN Route25_Text_LassEllenSeen, Route25_Text_LassEllenBeaten
-	msgbox Route25_Text_LassEllenAfter, MSGBOX_AUTOCLOSE
-	end
-
-Route25_EventScript_Joe::
-	trainerbattle_single TRAINER_JOE Route25_Text_SchoolboyJoeSeen, Route25_Text_SchoolboyJoeBeaten
-	msgbox Route25_Text_SchoolboyJoeAfter, MSGBOX_AUTOCLOSE
-	end
-
-Route25_EventScript_Laura::
-	trainerbattle_single TRAINER_LAURA Route25_Text_LassLauraSeen, Route25_Text_LassLauraBeaten
-	msgbox Route25_Text_LassLauraAfter, MSGBOX_AUTOCLOSE
-	end
-
-Route25_EventScript_Lloyd::
-	trainerbattle_single TRAINER_LLOYD Route25_Text_CamperLloydSeen, Route25_Text_CamperLloydBeaten
-	msgbox Route25_Text_CamperLloydAfter, MSGBOX_AUTOCLOSE
-	end
-
-Route25_EventScript_Shannon::
-	trainerbattle_single TRAINER_SHANNON Route25_Text_LassShannonSeen, Route25_Text_LassShannonBeaten
-	msgbox Route25_Text_LassShannonAfter, MSGBOX_AUTOCLOSE
-	end
-
 Route25_EventScript_Pat::
 	trainerbattle_single TRAINER_PAT Route25_Text_SupernerdPatSeen, Route25_Text_SupernerdPatBeaten
 	msgbox Route25_Text_SupernerdPatAfter, MSGBOX_AUTOCLOSE
@@ -387,73 +357,6 @@ Route25_Text_MistyDate:
 	.string "I'll be happy to take you on.\p"
 	.string "I'm MISTY, the GYM LEADER in\n"
 	.string "CERULEAN.$"
-
-Route25_Text_SchoolboyDudleySeen:
-	.string "Beat the six of us trainers to\n"
-	.string "win a fabulous prize!\p"
-	.string "Think you've got what it takes?$"
-
-Route25_Text_SchoolboyDudleyBeaten:
-	.string "Whoo! Good stuff.$"
-
-Route25_Text_SchoolboyDudleyAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
-
-Route25_Text_LassEllenSeen:
-	.string "I'm second.\n"
-	.string "Now it's serious!$"
-
-Route25_Text_LassEllenBeaten:
-	.string "How could I lose?$"
-
-Route25_Text_LassEllenAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
-
-Route25_Text_SchoolboyJoeSeen:
-	.string "Here's No. 3!\n"
-	.string "I won't be easy.$"
-
-Route25_Text_SchoolboyJoeBeaten:
-	.string "Ow! Stomped flat!$"
-
-Route25_Text_SchoolboyJoeAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
-
-Route25_Text_LassLauraSeen:
-	.string "I'm No. 4!\n"
-	.string "Getting tired?$"
-
-Route25_Text_LassLauraBeaten:
-	.string "I lost too…$"
-
-Route25_Text_LassLauraAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
-
-Route25_Text_CamperLloydSeen:
-	.string "OK! I'm No. 5.\n"
-	.string "I'll stomp you!$"
-
-Route25_Text_CamperLloydBeaten:
-	.string "Whoa! Too much.$"
-
-Route25_Text_CamperLloydAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
-
-Route25_Text_LassShannonSeen:
-	.string "I'm the last in line, but I tell\n"
-	.string "you, I'm tough!$"
-
-Route25_Text_LassShannonBeaten:
-	.string "You're kidding.$"
-
-Route25_Text_LassShannonAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
 
 Route25_Text_SupernerdPatSeen:
 	.string "Mufufufu…\p"

@@ -163,19 +163,9 @@ Route14_Movement_EusineLeave:
 	walk_fast_up
 	step_end
 
-Route14_EventScript_Carter::
-	trainerbattle_single TRAINER_CARTER Route14_Text_PokefanmCarterSeen, Route14_Text_PokefanmCarterBeaten
-	msgbox Route14_Text_PokefanmCarterAfterBattle, MSGBOX_AUTOCLOSE
-	end
-
 Route14_EventScript_Roy::
 	trainerbattle_single TRAINER_ROY Route14_Text_BirdKeeperRoySeen, Route14_Text_BirdKeeperRoyBeaten
 	msgbox Route14_Text_BirdKeeperRoyAfterBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route14_EventScript_Trevor::
-	trainerbattle_single TRAINER_TREVOR Route14_Text_PokefanmTrevorSeen, Route14_Text_PokefanmTrevorBeaten
-	msgbox Route14_Text_PokefanmTrevorAfterBattle, MSGBOX_AUTOCLOSE
 	end
 
 
@@ -201,17 +191,6 @@ Route14_Text_Eusine:
 	.string "Who'll find it first?\n"
 	.string "I challenge you!$"
 
-Route14_Text_PokefanmCarterSeen:
-	.string "Let me tell you, I had a hard time\n"
-	.string "catching my prized POKéMON.$"
-
-Route14_Text_PokefanmCarterBeaten:
-	.string "Awaaah!$"
-
-Route14_Text_PokefanmCarterAfterBattle:
-	.string "TOTODILE, CYNDAQUIL, CHIKORITA…\p"
-	.string "I think that's a well-balanced mix.$"
-
 Route14_Text_BirdKeeperRoySeen:
 	.string "My dream is to fly with my beloved\n"
 	.string "bird POKéMON.$"
@@ -222,19 +201,6 @@ Route14_Text_BirdKeeperRoyBeaten:
 Route14_Text_BirdKeeperRoyAfterBattle:
 	.string "You have POKéMON that know the HM\n"
 	.string "move FLY, don't you? I envy you.$"
-
-Route14_Text_PokefanmTrevorSeen:
-	.string "Hi. Did you know…?\p"
-	.string "POKéMON get more friendly if you\n"
-	.string "train them in a place that they\l"
-	.string "remember.$"
-
-Route14_Text_PokefanmTrevorBeaten:
-	.string "Where did I meet this SCIZOR?$"
-
-Route14_Text_PokefanmTrevorAfterBattle:
-	.string "If only there were an easy way to\n"
-	.string "identify where I got my POKéMON…$"
 
 Route14_EventScript_Pidgeotto::
 	lockall

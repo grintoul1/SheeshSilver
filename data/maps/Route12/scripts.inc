@@ -7,11 +7,6 @@ Route12_OnTransition:
 	callnative SetTimeBasedEncounters
 	end
 
-Route12_EventScript_Martin::
-	trainerbattle_single TRAINER_MARTIN Route12_Text_FisherMartinSeen, Route12_Text_FisherMartinBeaten
-	msgbox Route12_Text_FisherMartinAfterBattle, MSGBOX_AUTOCLOSE
-	end
-
 Route12_EventScript_Stephen::
 	trainerbattle_single TRAINER_STEPHEN Route12_Text_FisherStephenSeen, Route12_Text_FisherStephenBeaten
 	msgbox Route12_Text_FisherStephenAfterBattle, MSGBOX_AUTOCLOSE
@@ -52,16 +47,6 @@ Route12_EventScript_Tentacruel::
 Route12_Text_NewFisher:
 	.string "Careful, something vicious lives in\n"
 	.string "these waters.$"
-
-Route12_Text_FisherMartinSeen:
-	.string "Patience is the key to both\n"
-	.string "fishing and POKéMON.$"
-
-Route12_Text_FisherMartinBeaten:
-	.string "Gwaaah!$"
-
-Route12_Text_FisherMartinAfterBattle:
-	.string "I'm too impatient for fishing…$"
 
 Route12_Text_FisherStephenSeen:
 	.string "I feel so content, fishing while\n"

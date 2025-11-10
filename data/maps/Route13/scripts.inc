@@ -17,11 +17,6 @@ Route13_EventScript_Joshua::
 	msgbox Route13_Text_PokefanmJoshuaAfterBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route13_EventScript_Kenny::
-	trainerbattle_single TRAINER_KENNY Route13_Text_HikerKennySeen, Route13_Text_HikerKennyBeaten
-	msgbox Route13_Text_HikerKennyAfterBattle, MSGBOX_AUTOCLOSE
-	end
-
 Route13_EventScript_TrainerTips::
 	msgbox Route13_Text_TrainerTips, MSGBOX_SIGN
 	end
@@ -55,19 +50,6 @@ Route13_Text_PokefanmJoshuaAfterBattle:
 	.string "You look like you have many\n"
 	.string "POKéMON,\p"
 	.string "but PIKACHU is still the best.$"
-
-Route13_Text_HikerKennySeen:
-	.string "I should go to ROCK TUNNEL to get\n"
-	.string "myself an ONIX.$"
-
-Route13_Text_HikerKennyBeaten:
-	.string "I lost…$"
-
-Route13_Text_HikerKennyAfterBattle:
-	.string "Geological features don't appear\n"
-	.string "to change.\p"
-	.string "But they actually change, little\n"
-	.string "by little.$"
 
 Route13_Text_TrainerTips:
 	.string "TRAINER TIPS\p"
