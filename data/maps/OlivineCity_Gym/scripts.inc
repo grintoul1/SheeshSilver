@@ -195,33 +195,25 @@ OlivineCity_Gym_EventScript_GymGuideAfter::
 	end
 
 OlivineCity_Gym_Text_GymGuideText:
-	.string "JASMINE uses the newly discovered\n"
-	.string "STEEL-type.\p"
-	.string "She's known for having not one,\n"
-	.string "but two aces.\p"
-	.string "The first is a metal bug that can\n"
-	.string "use a technique to boost its ATTACK.\p"
-	.string "While fire will hurt it, it can\n"
-	.string "sometimes endure powerful blows.\p"
-	.string "The second is a giant iron snake\n"
-	.string "with lots of powerful moves.\p"
-	.string "Approach it with caution.\p"
-	.string "It may look slow, but I've seen it\n"
-	.string "strike first with shocking displays\l"
-	.string "of SPEED.$"
+	.string "You know, to tell you the truth, I\n"
+	.string "looked the old gym leader a lot more\l"
+	.string "than these two newcomers...$"
 
 OlivineCity_Gym_Text_GymGuideWinText:
-	.string "That was awesome.\p"
-	.string "The STEEL-type, huh?\p"
-	.string "That was a close encounter of an\n"
-	.string "unknown kind!$"
+	.string "That was awesome!\p"
+	.string "Maybe that'll put a dent in the egos of\n"
+	.string "those two!$"
 
 OlivineCity_Gym_Text_GymGuidePreText:
-	.string "JASMINE, the GYM LEADER, is at the\n"
-	.string "LIGHTHOUSE.\p"
+	.string "JASMINE, the old GYM LEADER, is at\n"
+	.string "the LIGHTHOUSE.\p"
 	.string "She's been tending to a sick POKéMON.\p"
 	.string "A strong trainer has to be\n"
-	.string "compassionate.$"
+	.string "compassionate.\p"
+	.string "The replacement leaders?\n"
+	.string "I'm afraid I can't say.\p"
+	.string "I'm not convinced they take their\n"
+	.string "posts very seriously...$"
 
 OlivineCity_Gym_EventScript_Jasmine::
 	lock
@@ -348,106 +340,169 @@ OlivineCity_Gym_Text_GymStatueCertified:
 
 
 OlivineCity_Gym_Text_BlainePostLoss:
-	.string "I have lost already.$"
+	.string "What, still here? Haven't you got\n"
+	.string "better things to do than gloat about\l"
+	.string "your victory to an old man?$"
 
 OlivineCity_Gym_Text_BlaineIntro:
-	.string "BLAINE: (Explaining rules here.)\p"
-	.string "Who will you fight first?$"
+	.string "BLAINE: Hmm... You're a little young to\n"
+	.string "be taking this challenge, aren't you?\p"
+	.string "Bah, who cares? Maybe the new JOHTO\n"
+	.string "generation has a stronger spine than\l"
+	.string "the other sorry challengers we've had\l"
+	.string "here thus far.\p"
+	.string "Here's the deal, kid.\p"
+	.string "If you want to get a BADGE from us,\n"
+	.string "you'll have to take us both on, one\l"
+	.string "after the other.\p"
+	.string "We'll heal your POKéMON between fights,\n"
+	.string "but any fainted POKéMON stay down, so\l"
+	.string "make sure you don't overcommit early.$"
+
+OlivineCity_Gym_Text_BlainePostIntro:
+	.string "Right then, down to business. Who gets\n"
+	.string "the honour of the first challenge?$"
 
 OlivineCity_Gym_Text_BlaineAskBlaineFirst:
-	.string "Want to fight me first?$"
+	.string "Reckon you have what it takes to beat\n"
+	.string "this old timer, do you?$"
 
 OlivineCity_Gym_Text_BlaineDeclineChallenge:
-	.string "OK, come back later then.$"
+	.string "Hm? Is that so? Don't wait around too\n"
+	.string "long, then.\p"
+	.string "You may have all the time in the world,\n"
+	.string "but I certainly don't. Wahahaha!$"
 
 OlivineCity_Gym_Text_BlaineReactionToBeingFirst:
-	.string "BLAINE: OK, I'm up first.$"
+	.string "Wicked! Let's turn up the heat!$"
 
 OlivineCity_Gym_Text_BlaineAskSurgeFirst:
-	.string "Want to fight Surge first?$"
+	.string "Fancy fighting G.I. Joe over here first,\n"
+	.string "do ya?$"
 
 OlivineCity_Gym_Text_BlaineReactionToBeingSecond:
-	.string "OK, Surge is up first.$"
+	.string "Ah, I understand. Save the toughest\n"
+	.string "fight for last, eh, kid? You got it.$"
 
 OlivineCity_Gym_Text_BlainePreFirstFight:
-	.string "I'm fighting first now.$"
+	.string "Wahaha! You better have brought some\n"
+	.string "BURN HEAL!$"
 
 OlivineCity_Gym_Text_BlaineWin:
-	.string "GG! - Blaine.$"
+	.string "Dang. Blown to smithereens.$"
 
 OlivineCity_Gym_Text_BlainePostFirstFight:
-	.string "BLAINE: You won my first fight.\p"
-	.string "Face Surge second now.$"
+	.string "Heh, I like you! You're tougher than you\n"
+	.string "look.\p"
+	.string "Just a shame I'll be relying on this guy\n"
+	.string "here to save my behind...$"
 
 OlivineCity_Gym_Text_BlainePreTMLine:
-	.string "Have this TM.$"
+	.string "BLAINE: Here, take this. You've got\n"
+	.string "enough fiery hot passion to handle it.$"
 
 OlivineCity_Gym_Text_BlaineFirstTMSpeech:
-	.string "This TM does this.\p"
-	.string "OK cya.$"
+	.string "You'd better get that last BADGE, you\n"
+	.string "hear? We can't be having folks thinking\l"
+	.string "that us KANTO leaders are just all talk!$"
 
 OlivineCity_Gym_Text_BlainePreSecondFight:
-	.string "BLAINE: I'm fighting second now.$"
+	.string "BLAINE: Heh, you've got style kid, I'll\n"
+	.string "give you that.\p"
+	.string "Let's see if you can still keep up when\n"
+	.string "things start to get hot!$"
 
 OlivineCity_Gym_Text_BlainePostSecondFight:
-	.string "BLAINE: OK, you beat us both.\p"
-	.string "Have this badge.$"
+	.string "Man, what a battle! Alright, that made\n"
+	.string "me feel alive again. Take this BADGE.$"
 
 OlivineCity_Gym_Text_BlaineBadgeSpeech:
-	.string "This badge does this.\p"
-	.string "Have this TM too.$"
-
-OlivineCity_Gym_Text_BlaineSecondTMSpeech:
-	.string "This TM does this.$"
+	.string "Here, take this too. You've got enough\n"
+	.string "fiery hot passion to handle it.$"
 
 
 
 
 OlivineCity_Gym_Text_SurgePostLoss:
-	.string "You have already beat me.$"
+	.string "You already got a BADGE, what else do\n"
+	.string "you want?\p"
+	.string "Scram! Learn when to get lost!$"
 
 OlivineCity_Gym_Text_SurgeIntro:
-	.string "SURGE: (Explaining rules here.)\p"
-	.string "Who will you fight first?$"
+	.string "SURGE: Aww, did the little JOHTO baby\n"
+	.string "get lost? Want me to walk you back to\l"
+	.string "the TRAINER SCHOOL?\p"
+	.string "...\p"
+	.string "Those badges- You beat ERIKA and\n"
+	.string "MISTY?\p"
+	.string "Fine then. Let me give you the rundown.\n"
+	.string "There's two of us, one of you.\p"
+	.string "You'll fight us in a row. I'll heal your\n"
+	.string "POKéMON that are still standing between\l"
+	.string "between battles, but anyone down for\l"
+	.string "the count will be left on the\l"
+	.string "battlefield.\p"
+	.string "Not that I'm planning on letting you go\n"
+	.string "until all your POKéMON are zapped into\l"
+	.string "submission!$"
+
+OlivineCity_Gym_Text_SurgePostIntro:
+	.string "Let's get to it then. Me or grandpa,\n"
+	.string "who's it gonna be first?$"
 
 OlivineCity_Gym_Text_SurgePreSecondFight:
-	.string "SURGE: I'm fighting second now.$"
+	.string "SURGE: Hahaha! No more delaying to save\n"
+	.string "you now. You're gonna get fried!$"
 
 OlivineCity_Gym_Text_SurgeDeclineChallenge:
-	.string "OK, come back later then.$"
+	.string "What, you scared? Go cry to your mummy\n"
+	.string "about it!$"
 
 OlivineCity_Gym_Text_SurgeWin:
-	.string "GG! - Surge.$"
+	.string "Huh? What a shock! You're the real deal!$"
 
 OlivineCity_Gym_Text_SurgePostSecondFight:
-	.string "SURGE: OK, you beat us both.\p"
-	.string "Have this badge.$"
+	.string "I hate to admit it, but you're crazy\n"
+	.string "strong. Fine then.\l"
+	.string "Take this BADGE and wear it with pride.$"
 
 OlivineCity_Gym_Text_SurgeBadgeSpeech:
-	.string "This badge does this.\p"
-	.string "Have this TM too.$"
+	.string "While we're at it, take this too.\p"
+	.string "Let the whole world know how terrifying\n"
+	.string "electric POKéMON can be.$"
 
 OlivineCity_Gym_Text_SurgeSecondTMSpeech:
-	.string "This TM does this.$"
+	.string "Now get out of here. You've got that\n"
+	.string "last BADGE to earn, don't ya?\p"
+	.string "If you lose before taking on the\n"
+	.string "POKéMON LEAGUE, I'll never forgive you.\l"
+	.string "Give em' hell for me, yeah?$"
 
 OlivineCity_Gym_Text_SurgeAskBlaineFirst:
-	.string "Want to fight Blaine first?$"
+	.string "You wanna go at gramps first, eh?$"
 
 OlivineCity_Gym_Text_SurgeReactionToBeingSecond:
-	.string "OK, Blaine is up first.$"
+	.string "Pfft.\p"
+	.string "If you were so scared to fight me, you\n"
+	.string "should've ran while you had the chance!$"
 
 OlivineCity_Gym_Text_SurgeAskSurgeFirst:
-	.string "Want to fight me first?$"
+	.string "Hah! You got guts, I'll say that much.\n"
+	.string "Sure you want to take me on first?$"
 
 OlivineCity_Gym_Text_SurgeReactionToBeingFirst:
-	.string "SURGE: OK, I'm up first.$"
+	.string "You're on! You'll learn to regret this,\n"
+	.string "but you've got my respect!$"
 
 OlivineCity_Gym_Text_SurgePreFirstFight:
-	.string "I'm fighting first now.$"
+	.string "Here I come! Get ready for the most\n"
+	.string "electrifying battle you've ever had!$"
 
 OlivineCity_Gym_Text_SurgePostFirstFight:
-	.string "SURGE: You won my first fight.\p"
-	.string "Face Blaine second now.$"
+	.string "Ugh, what gives? It's not like I eased\n"
+	.string "up on the gas.\p"
+	.string "You'd better not lose to the pensioner\n"
+	.string "here, or I'm gonna get really mad...$"
 
 OlivineCity_Gym_Text_SurgePreTMLine:
 	.string "Have this TM.$"
@@ -461,7 +516,19 @@ OlivineCity_Gym_EventScript_Blaine::
 	lock
 	faceplayer
 	goto_if_set FLAG_DEFEATED_OLIVINE_CITY_GYM, OlivineCity_Gym_EventScript_Blaine_Defeated
+	goto_if_set FLAG_OLIVINE_GYM_EXPLAINED, OlivineCity_Gym_EventScript_BlaineIntroExplained
 	msgbox OlivineCity_Gym_Text_BlaineIntro, MSGBOX_DEFAULT
+	closemessage
+	msgbox OlivineCity_Gym_Text_BlainePostIntro, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_OLIVINE_GYM_CHALLENGE, FALSE
+	switch VAR_RESULT
+	case 0, OlivineCity_Gym_EventScript_BlaineAskFightBlaineFirst
+	case 1, OlivineCity_Gym_EventScript_BlaineAskFightSurgeFirst
+	case MULTI_B_PRESSED, OlivineCity_Gym_EventScript_BlaineDeclineChallenge
+	goto OlivineCity_Gym_EventScript_BlaineDeclineChallenge
+
+OlivineCity_Gym_EventScript_BlaineIntroExplained::
+	msgbox OlivineCity_Gym_Text_BlainePostIntro, MSGBOX_DEFAULT
 	multichoice 20, 6, MULTI_OLIVINE_GYM_CHALLENGE, FALSE
 	switch VAR_RESULT
 	case 0, OlivineCity_Gym_EventScript_BlaineAskFightBlaineFirst
@@ -564,7 +631,19 @@ OlivineCity_Gym_EventScript_Surge::
 	lock
 	faceplayer
 	goto_if_set FLAG_DEFEATED_OLIVINE_CITY_GYM, OlivineCity_Gym_EventScript_Surge_Defeated
+	goto_if_set FLAG_OLIVINE_GYM_EXPLAINED, OlivineCity_Gym_EventScript_SurgeIntroExplained
 	msgbox OlivineCity_Gym_Text_SurgeIntro, MSGBOX_DEFAULT
+	closemessage
+	msgbox OlivineCity_Gym_Text_SurgePostIntro, MSGBOX_DEFAULT
+	multichoice 20, 6, MULTI_OLIVINE_GYM_CHALLENGE, FALSE
+	switch VAR_RESULT
+	case 0, OlivineCity_Gym_EventScript_SurgeAskFightBlaineFirst
+	case 1, OlivineCity_Gym_EventScript_SurgeAskFightSurgeFirst
+	case MULTI_B_PRESSED, OlivineCity_Gym_EventScript_SurgeDeclineChallenge
+	goto OlivineCity_Gym_EventScript_SurgeDeclineChallenge
+
+OlivineCity_Gym_EventScript_SurgeIntroExplained::
+	msgbox OlivineCity_Gym_Text_SurgePostIntro, MSGBOX_DEFAULT
 	multichoice 20, 6, MULTI_OLIVINE_GYM_CHALLENGE, FALSE
 	switch VAR_RESULT
 	case 0, OlivineCity_Gym_EventScript_SurgeAskFightBlaineFirst
@@ -641,15 +720,15 @@ OlivineCity_Gym_EventScript_GymFightSurgeFirst::
 	setvar VAR_0x8008, 6
 	call Common_EventScript_SetGymTrainers
 	giveitem ITEM_TM_IRON_TAIL
-	msgbox OlivineCity_Gym_Text_BlaineSecondTMSpeech, MSGBOX_DEFAULT
+	msgbox OlivineCity_Gym_Text_BlaineFirstTMSpeech, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_OLIVINE_CITY_GYM_BLAINE, OlivineCity_Gym_Movement_BlaineBackMovement
 	waitmovement 0
 	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, OlivineCity_Gym_Movement_SurgeForwardMovement
 	waitmovement 0
-	msgbox OlivineCity_Gym_Text_SurgePreTMLine, MSGBOX_DEFAULT
+	msgbox OlivineCity_Gym_Text_SurgeBadgeSpeech, MSGBOX_DEFAULT
 	giveitem ITEM_TM_IRON_TAIL
-	msgbox OlivineCity_Gym_Text_SurgeFirstTMSpeech, MSGBOX_DEFAULT
+	msgbox OlivineCity_Gym_Text_SurgeSecondTMSpeech, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_OLIVINE_CITY_GYM_SURGE, OlivineCity_Gym_Movement_SurgeBackMovement
 	waitmovement 0
@@ -689,12 +768,14 @@ OlivineCity_Gym_Movement_BlaineForwardMovement:
 
 OlivineCity_Gym_EventScript_SurgeDeclineChallenge::
 	msgbox OlivineCity_Gym_Text_SurgeDeclineChallenge, MSGBOX_DEFAULT
+	setflag FLAG_OLIVINE_GYM_EXPLAINED
 	closemessage
 	release
 	end
 
 OlivineCity_Gym_EventScript_BlaineDeclineChallenge::
 	msgbox OlivineCity_Gym_Text_BlaineDeclineChallenge, MSGBOX_DEFAULT
+	setflag FLAG_OLIVINE_GYM_EXPLAINED
 	closemessage
 	release
 	end
@@ -711,3 +792,149 @@ OlivineCity_Gym_EventScript_Blaine_Defeated::
 	release
 	end
 
+
+OlivineCity_Gym_EventScript_Pat::
+	trainerbattle_single TRAINER_PAT OlivineCity_Gym_Text_SupernerdPatSeen, OlivineCity_Gym_Text_SupernerdPatBeaten
+	msgbox OlivineCity_Gym_Text_SupernerdPatAfter, MSGBOX_AUTOCLOSE
+	end
+
+OlivineCity_Gym_EventScript_Kevin::
+	trainerbattle_single TRAINER_KEVIN OlivineCity_Gym_Text_CooltrainerKevinSeen, OlivineCity_Gym_Text_CooltrainerKevinBeaten
+	msgbox OlivineCity_Gym_Text_CooltrainerKevinAfter, MSGBOX_AUTOCLOSE
+	end
+
+OlivineCity_Gym_Text_SupernerdPatSeen:
+	.string "Mufufufu…$"
+
+OlivineCity_Gym_Text_SupernerdPatBeaten:
+	.string "Aren't you tired at all?$"
+
+OlivineCity_Gym_Text_SupernerdPatAfter:
+	.string "Aw man…$"
+
+OlivineCity_Gym_Text_CooltrainerKevinSeen:
+	.string "Let me take you on.$"
+
+OlivineCity_Gym_Text_CooltrainerKevinBeaten:
+	.string "I've never had a battle this\n"
+	.string "good!$"
+
+OlivineCity_Gym_Text_CooltrainerKevinAfter:
+	.string "That was a great battle!\p"
+	.string "You and your POKéMON are truly\n"
+	.string "outstanding!$"
+
+OlivineCity_Gym_EventScript_Amy::
+	trainerbattle_double TRAINER_AMY_AND_MAY, OlivineCity_Gym_Text_TwinsAmyMay1Seen, OlivineCity_Gym_Text_TwinsAmyMay1Beaten, Route104_Text_GinaNotEnoughMons
+	special GetPlayerBigGuyGirlString
+	msgbox OlivineCity_Gym_Text_TwinsAmyMay1After, MSGBOX_DEFAULT
+	release
+	end
+	
+OlivineCity_Gym_EventScript_May::
+	trainerbattle_double TRAINER_AMY_AND_MAY, OlivineCity_Gym_Text_TwinsAmyMay2Seen, OlivineCity_Gym_Text_TwinsAmyMay2Beaten, Route104_Text_GinaNotEnoughMons
+	special GetPlayerBigGuyGirlString
+	msgbox OlivineCity_Gym_Text_TwinsAmyMay2After, MSGBOX_DEFAULT
+	release
+	end
+
+OlivineCity_Gym_Text_TwinsAmyMay1Seen:
+	.string "AMY: Hi! Are you challenging\n"
+	.string "the LEADER? No way!$"
+
+OlivineCity_Gym_Text_TwinsAmyMay1Beaten:
+	.string "AMY & MAY: Oh, double\n"
+	.string "goodness!$"
+
+OlivineCity_Gym_Text_TwinsAmyMay1After:
+	.string "AMY: You're really strong!\p"
+	.string "But BUGSY's even stronger!\n"
+	.string "His SCYTHER's CUT almost\l"
+	.string "always makes critical hits!$"
+
+OlivineCity_Gym_Text_TwinsAmyMay2Seen:
+	.string "MAY: You want to see the\n"
+	.string "LEADER? Good luck!\p"
+	.string "BUGSY is so strong!\n"
+	.string "His SCYTHER's CUT always\l"
+	.string "seems to crit!$"
+
+OlivineCity_Gym_Text_TwinsAmyMay2Beaten:
+	.string "AMY & MAY: Oh, double\n"
+	.string "goodness!$"
+
+OlivineCity_Gym_Text_TwinsAmyMay2After:
+	.string "MAY: Our bug POKéMON lost!\n"
+	.string "Oh, what a shame.\p"
+	.string "BUGSY's won't lose though!\p"
+	.string "His PINECO makes short work\n"
+	.string "of ROCK-type POKéMON!$"
+
+OlivineCity_Gym_Text_BugCatcherBennySeen:
+	.string "Bug POKéMON evolve young. So they\n"
+	.string "get stronger that much faster.$"
+
+OlivineCity_Gym_Text_BugCatcherBennyBeaten:
+	.string "Just evolving isn't enough!$"
+
+OlivineCity_Gym_Text_BugCatcherBennyAfter:
+	.string "POKéMON become stronger\n"
+	.string "if they evolve. Really!$"
+
+OlivineCity_Gym_Text_BugCatcherAlSeen:
+	.string "Bug POKéMON are cool and tough!\n"
+	.string "I'll prove it to you!$"
+
+OlivineCity_Gym_Text_BugCatcherAlBeaten:
+	.string "You proved how tough you are…$"
+
+OlivineCity_Gym_Text_BugCatcherAlAfter:
+	.string "They're so cool, but most girls\n"
+	.string "don't like bug POKéMON.\p"
+	.string "I don't know why…$"
+
+OlivineCity_Gym_Text_BugCatcherJoshSeen:
+	.string "You saved all the SLOWPOKE?\n"
+	.string "Whew, you're mighty!\p"
+	.string "But my grown-up POKéMON are\n"
+	.string "pretty tough too!$"
+
+OlivineCity_Gym_Text_BugCatcherJoshBeaten:
+	.string "Urrgggh!$"
+
+OlivineCity_Gym_Text_BugCatcherJoshAfter:
+	.string "I guess I should teach them\n"
+	.string "better moves…$"
+
+OlivineCity_Gym_EventScript_Al::
+	trainerbattle_single TRAINER_AL OlivineCity_Gym_Text_BugCatcherAlSeen, OlivineCity_Gym_Text_BugCatcherAlBeaten
+	msgbox OlivineCity_Gym_Text_BugCatcherAlAfter, MSGBOX_AUTOCLOSE
+	end
+
+OlivineCity_Gym_EventScript_Josh::
+	trainerbattle_single TRAINER_JOSH OlivineCity_Gym_Text_BugCatcherJoshSeen, OlivineCity_Gym_Text_BugCatcherJoshBeaten
+	msgbox OlivineCity_Gym_Text_BugCatcherJoshAfter, MSGBOX_AUTOCLOSE
+	end
+
+OlivineCity_Gym_EventScript_Benny::
+	trainerbattle_single TRAINER_BENNY OlivineCity_Gym_Text_BugCatcherBennySeen, OlivineCity_Gym_Text_BugCatcherBennyBeaten
+	msgbox OlivineCity_Gym_Text_BugCatcherBennyAfter, MSGBOX_AUTOCLOSE
+	end
+
+OlivineCity_Gym_EventScript_Stephen::
+	trainerbattle_single TRAINER_STEPHEN OlivineCity_Gym_Text_FisherStephenSeen, OlivineCity_Gym_Text_FisherStephenBeaten
+	msgbox OlivineCity_Gym_Text_FisherStephenAfterBattle, MSGBOX_AUTOCLOSE
+	end
+
+OlivineCity_Gym_Text_FisherStephenSeen:
+	.string "I feel so content, fishing while\n"
+	.string "listening to some tunes on my\l"
+	.string "radio.$"
+
+OlivineCity_Gym_Text_FisherStephenBeaten:
+	.string "My stupid radio distracted me!$"
+
+OlivineCity_Gym_Text_FisherStephenAfterBattle:
+	.string "Have you checked out KANTO's radio\n"
+	.string "programs? We get a good variety\l"
+	.string "here.$"

@@ -1145,7 +1145,7 @@ OlivineLighthouse_Text_LassEllenAfter:
 	.string "I can't talk right now. I'm pretending\n"
 	.string "to be in the Shadow Realm.\p"
 	.string "...\p"
-	.string "It's pretty boring in here...$
+	.string "It's pretty boring in here...$"
 
 OlivineLighthouse_Text_SchoolboyJoeSeen:
 	.string "Hey, wanna hear a joke?\n"
@@ -1172,7 +1172,7 @@ OlivineLighthouse_Text_LassLauraAfter:
 	.string "three fight. The docs must be wrong...$"
 
 OlivineLighthouse_Text_CamperLloydSeen:
-	.string "WAIT! YOU FORGOT THE-$"
+	.string "WAIT! YOU FORGOT THE$"
 
 OlivineLighthouse_Text_CamperLloydBeaten:
 	.string "Never mind...$"
@@ -1304,6 +1304,7 @@ OlivineLighthouse_EventScript_JasmineDeliverPotion::
 	setvar VAR_OLIVINE_CITY_STATE, 5
 	setflag FLAG_AMPHAROS_HEALED
 	clearflag FLAG_HIDE_OLIVINE_CITY_GYM_LEADERS
+	clearflag FLAG_OLIVINE_GYM_EXPLAINED
 	release
 	end
 
@@ -1345,9 +1346,10 @@ OlivineLighthouse_Text_JasmineThankYou:
 	.string "JASMINE: …Oh, I'm so relieved…\p"
 	.string "This is just so wonderful…\p"
 	.string "Thank you so very, very much.\p"
-	.string "…I will return to the GYM…\p"
-	.string "I'll also warn you, steel types\n"
-	.string "are powerful.$"
+	.string "Oh… You're taking the GYM challenge?\p"
+	.string "Maybe if you continue to do well, we'll\n"
+	.string "run into each other again in the future.$"
+	.string "Bye for now…$"
 
 OlivineLighthouse_Text_JasmineISee:
 	.string "JASMINE: …I see…\n"
@@ -1363,5 +1365,3 @@ OlivineLighthouse_Text_AmphyBreathingLabored:
 
 OlivineLighthouse_Text_AmphyPaluPalulu:
 	.string "AMPHY: Palu! Palulu!$"
-
-

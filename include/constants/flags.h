@@ -1521,7 +1521,7 @@
 #define FLAG_STEVEN_INTRO_DONE                      (SYSTEM_FLAGS + 0x8D) // Unused Flag
 #define FLAG_LIGHTHOUSE_GAUNTLET_EXPLAINED          (SYSTEM_FLAGS + 0x8E) // Unused Flag
 #define FLAG_HIDE_REWARDSAILOR                      (SYSTEM_FLAGS + 0x8F) // Unused Flag
-#define FLAG_UNUSED_0x8F0                           (SYSTEM_FLAGS + 0x90) // Unused Flag
+#define FLAG_OLIVINE_GYM_EXPLAINED                  (SYSTEM_FLAGS + 0x90) // Unused Flag
 #define FLAG_UNUSED_0x8F1                           (SYSTEM_FLAGS + 0x91) // Unused Flag
 #define FLAG_UNUSED_0x8F2                           (SYSTEM_FLAGS + 0x92) // Unused Flag
 #define FLAG_UNUSED_0x8F3                           (SYSTEM_FLAGS + 0x93) // Unused Flag

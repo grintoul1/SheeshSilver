@@ -6355,7 +6355,7 @@
       "id": "LAYOUT_OLIVINE_CITY_GYM",
       "name": "OlivineCity_Gym_Layout",
       "width": 17,
-      "height": 22,
+      "height": 29,
       "primary_tileset": "gTileset_Johto_Building",
       "secondary_tileset": "gTileset_EcruteakTheater",
       "border_filepath": "data/layouts/OlivineCity_Gym/border.bin",
