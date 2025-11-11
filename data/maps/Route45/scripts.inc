@@ -236,11 +236,34 @@ ElmPhoneRadioTowerRocketTakeoverText:
 	.string "Take care!$"
 
 Route45_Text_PotterBefore:
-    .string "Before text.$"
+    .string "Hm? Who are you?\p"
+    .string "...\p"
+    .string "{PLAYER}, is it?\p"
+    .string "I see. Well, I'm just Harry. It's good to\n"
+    .string "meet you.\p"
+    .string "I knew I'd run into you here, {PLAYER}.\n"
+    .string "I just felt like ROUTE 45 was the place\l"
+    .string "to be, do you know what I mean?\p"
+    .string "Anyway, it's fascinating, isn't it?\p"
+    .string "How the people here get animals to use\n"
+    .string "magic rather than cast spells\l"
+    .string "themselves, I mean.\p"
+    .string "I can't say it's very efficient, but it's\n"
+    .string "certainly a lot of fun.\p"
+    .string "I've only taken up battling recently,\n"
+    .string "but I think I've gotten the hang of it.\p"
+    .string "Since you're here, why don't we have a\n"
+    .string "go at it?$"
 
 Route45_Text_PotterWin:
-    .string "WP.$"
+    .string "Bloody hell!$"
 
 Route45_Text_PotterAfter:
-    .string "Hope this works.$"
-
+    .string "I see...\p"
+    .string "Clearly fame isn't everything, is it?\p"
+    .string "Well, I must be off. Lots to do, you see.\p"
+    .string "I'd ask what you're going to do next,\n"
+    .string "but something tells me you're going to\l"
+    .string "become pretty busy right about now.\p"
+    .string "Why don't you take this with you? It\n"
+    .string "feels like it belongs to you, somehow.$"

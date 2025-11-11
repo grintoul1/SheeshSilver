@@ -847,32 +847,23 @@ OlivineCity_Gym_Text_TwinsAmyMay1Beaten:
 	.string "goodness!$"
 
 OlivineCity_Gym_Text_TwinsAmyMay1After:
-	.string "AMY: You're really strong!\p"
-	.string "But BUGSY's even stronger!\n"
-	.string "His SCYTHER's CUT almost\l"
-	.string "always makes critical hits!$"
+	.string "AMY: You're really strong!$"
 
 OlivineCity_Gym_Text_TwinsAmyMay2Seen:
 	.string "MAY: You want to see the\n"
-	.string "LEADER? Good luck!\p"
-	.string "BUGSY is so strong!\n"
-	.string "His SCYTHER's CUT always\l"
-	.string "seems to crit!$"
+	.string "LEADER? Good luck!$"
 
 OlivineCity_Gym_Text_TwinsAmyMay2Beaten:
 	.string "AMY & MAY: Oh, double\n"
 	.string "goodness!$"
 
 OlivineCity_Gym_Text_TwinsAmyMay2After:
-	.string "MAY: Our bug POKéMON lost!\n"
-	.string "Oh, what a shame.\p"
-	.string "BUGSY's won't lose though!\p"
-	.string "His PINECO makes short work\n"
-	.string "of ROCK-type POKéMON!$"
+	.string "MAY: Our  POKéMON lost!\n"
+	.string "Oh, what a shame.$"
 
 OlivineCity_Gym_Text_BugCatcherBennySeen:
-	.string "Bug POKéMON evolve young. So they\n"
-	.string "get stronger that much faster.$"
+	.string "POKéMON that evolve young\n"
+	.string "get stronger much faster.$"
 
 OlivineCity_Gym_Text_BugCatcherBennyBeaten:
 	.string "Just evolving isn't enough!$"
@@ -882,7 +873,7 @@ OlivineCity_Gym_Text_BugCatcherBennyAfter:
 	.string "if they evolve. Really!$"
 
 OlivineCity_Gym_Text_BugCatcherAlSeen:
-	.string "Bug POKéMON are cool and tough!\n"
+	.string "My POKéMON are cool and tough!\n"
 	.string "I'll prove it to you!$"
 
 OlivineCity_Gym_Text_BugCatcherAlBeaten:
@@ -890,12 +881,11 @@ OlivineCity_Gym_Text_BugCatcherAlBeaten:
 
 OlivineCity_Gym_Text_BugCatcherAlAfter:
 	.string "They're so cool, but most girls\n"
-	.string "don't like bug POKéMON.\p"
+	.string "don't like my POKéMON.\p"
 	.string "I don't know why…$"
 
 OlivineCity_Gym_Text_BugCatcherJoshSeen:
-	.string "You saved all the SLOWPOKE?\n"
-	.string "Whew, you're mighty!\p"
+	.string "Whew, you look mighty!\p"
 	.string "But my grown-up POKéMON are\n"
 	.string "pretty tough too!$"
 
@@ -927,7 +917,7 @@ OlivineCity_Gym_EventScript_Stephen::
 	end
 
 OlivineCity_Gym_Text_FisherStephenSeen:
-	.string "I feel so content, fishing while\n"
+	.string "I feel so content, chilling while\n"
 	.string "listening to some tunes on my\l"
 	.string "radio.$"
 
@@ -935,6 +925,6 @@ OlivineCity_Gym_Text_FisherStephenBeaten:
 	.string "My stupid radio distracted me!$"
 
 OlivineCity_Gym_Text_FisherStephenAfterBattle:
-	.string "Have you checked out KANTO's radio\n"
+	.string "Have you checked out JOHTO's radio\n"
 	.string "programs? We get a good variety\l"
 	.string "here.$"

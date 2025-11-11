@@ -53,32 +53,6 @@ BlackthornCity_Text_ElmCall:
 	.string "Could you swing by my LAB?\p"
 	.string "See you later!$"
 
-BlackThornCity_EventScript_Sage::
-	lock
-	faceplayer
-	goto_if_eq VAR_BLACKTHORN_CITY_STATE, 1, BlackThornCity_EventScript_SageRefuse
-	msgbox BlackthornGrampsGrantsEntryText, MSGBOX_DEFAULT
-	closemessage
-	release
-	end
-
-BlackThornCity_EventScript_SageRefuse::
-	msgbox BlackthornGrampsRefusesEntryText, MSGBOX_DEFAULT
-	closemessage
-	release
-	end
-
-BlackThornCity_Trigger_Sage::
-	lock
-	turnobject LOCALID_BLACKTHORN_SAGE, DIR_EAST
-	msgbox BlackthornGrampsRefusesEntryText, MSGBOX_DEFAULT
-	closemessage
-	applymovement OBJ_EVENT_ID_PLAYER Common_Movement_WalkDown1
-	waitmovement 0
-	turnobject LOCALID_BLACKTHORN_SAGE, DIR_SOUTH
-	release
-	end
-
 BlackthornCity_EventScript_GymBoy::
 	lock
 	faceplayer
@@ -185,7 +159,7 @@ BlackthornCity_Text_ClairNotReady:
 	.string "CLAIR, our GYM LEADER, has been\n"
 	.string "following your progress.\p"
 	.string "However, she only battles trainers\n"
-	.string "who already have 7 badges.$"
+	.string "who have proven themselves worthy.$"
 
 BlackthornCity_Text_ClairIsIn:
 	.string "CLAIR, our GYM LEADER, is waiting\n"
