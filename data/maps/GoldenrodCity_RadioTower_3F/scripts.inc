@@ -500,7 +500,7 @@ GoldenrodCity_RadioTower_3F_Movement_AdjustGruntLeft2:
 	walk_right
 	step_end
 
-GoldenrodCity_RadioTower_3F_Movement_AdjustGruntRight2
+GoldenrodCity_RadioTower_3F_Movement_AdjustGruntRight2:
 	walk_left
 	walk_left
 	step_end
