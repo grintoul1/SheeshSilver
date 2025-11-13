@@ -1,6 +1,9 @@
 .set LOCALID_RADIOTOWER_3F_B2B2BGRUNTTOP, 10
 .set LOCALID_RADIOTOWER_3F_B2B2BGRUNTRIGHT, 11
 .set LOCALID_RADIOTOWER_3F_B2B2BGRUNTBOT, 9
+.set LOCALID_RADIOTOWER_3F_B2BGRUNTLEFT, 14
+.set LOCALID_RADIOTOWER_3F_B2BGRUNTRIGHT, 15
+
 
 
 GoldenrodCity_RadioTower_3F_MapScripts::
@@ -349,7 +352,7 @@ GoldenrodCity_RadioTower_3F_EventScript_B2B2B::
     waitmovement 0
     setobjectxyperm LOCALID_RADIOTOWER_3F_B2B2BGRUNTRIGHT, 27, 11
 	setobjectxyperm LOCALID_RADIOTOWER_3F_B2B2BGRUNTBOT, 25, 13
-	setvar VAR_ALL_B2B_STATE, 9
+	setvar VAR_ALL_B2B_STATE, 10
 	release
 	end
 
@@ -436,3 +439,107 @@ GoldenrodCity_RadioTower_3F_EventScript_B2B2BGruntRight::
 	end
 
 
+
+
+
+
+
+
+
+GoldenrodCity_RadioTower_3F_EventScript_B2B::
+	lock
+	playbgm MUS_HG_ENCOUNTER_ROCKET, TRUE
+	playse SE_PIN
+	applymovement LOCALID_RADIOTOWER_3F_B2BGRUNTLEFT, Common_Movement_ExclamationMark
+	delay 60
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_0, 10, GoldenrodCity_RadioTower_3F_EventScript_AdjustGruntLeft1
+	call_if_eq VAR_TEMP_0, 11, GoldenrodCity_RadioTower_3F_EventScript_AdjustGruntLeft2
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
+	waitmovement 0 
+	msgbox GoldenrodCity_RadioTower_3F_Text_B2BGruntLeftPreFight, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_GRUNT_21, GoldenrodCity_RadioTower_3F_Text_B2BGruntLeftBeaten
+	playbgm MUS_HG_ENCOUNTER_ROCKET, TRUE
+	playse SE_PIN
+	applymovement LOCALID_RADIOTOWER_3F_B2BGRUNTRIGHT, Common_Movement_ExclamationMark
+	delay 60
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_0, 10, GoldenrodCity_RadioTower_3F_EventScript_AdjustGruntRight1
+	call_if_eq VAR_TEMP_0, 9, GoldenrodCity_RadioTower_3F_EventScript_AdjustGruntRight2
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0 
+	msgbox GoldenrodCity_RadioTower_3F_Text_B2BGruntRightPreFight, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_GRUNT_21, GoldenrodCity_RadioTower_3F_Text_B2BGruntRightBeaten
+	playbgm MUS_HG_ROCKET_TAKEOVER, TRUE
+	setvar VAR_ALL_B2B_STATE, 6
+	release
+	end
+
+GoldenrodCity_RadioTower_3F_EventScript_AdjustGruntLeft1::
+	applymovement LOCALID_RADIOTOWER_3F_B2BGRUNTLEFT, Common_Movement_WalkRight1
+	waitmovement 0
+	return
+
+GoldenrodCity_RadioTower_3F_EventScript_AdjustGruntLeft2::
+	applymovement LOCALID_RADIOTOWER_3F_B2BGRUNTLEFT, GoldenrodCity_RadioTower_3F_Movement_AdjustGruntLeft2
+	waitmovement 0
+	return
+
+GoldenrodCity_RadioTower_3F_EventScript_AdjustGruntRight1::
+	applymovement LOCALID_RADIOTOWER_3F_B2BGRUNTRIGHT, Common_Movement_WalkLeft1
+	waitmovement 0
+	return
+
+GoldenrodCity_RadioTower_3F_EventScript_AdjustGruntRight2::
+	applymovement LOCALID_RADIOTOWER_3F_B2BGRUNTRIGHT, GoldenrodCity_RadioTower_3F_Movement_AdjustGruntRight2
+	waitmovement 0
+	return
+
+GoldenrodCity_RadioTower_3F_Movement_AdjustGruntLeft2:
+	walk_right
+	walk_right
+	step_end
+
+GoldenrodCity_RadioTower_3F_Movement_AdjustGruntRight2
+	walk_left
+	walk_left
+	step_end
+
+GoldenrodCity_RadioTower_3F_Text_B2BGruntLeftPreFight:
+	.string "I've been given strict orders.\p"
+	.string "I'm to crush anyone who challenges\n"
+	.string "TEAM ROCKET!$"
+
+GoldenrodCity_RadioTower_3F_Text_B2BGruntLeftBeaten:
+	.string "What?!$"
+
+GoldenrodCity_RadioTower_3F_Text_B2BGruntLeftAfter:
+	.string "I failed in my duties…\p"
+	.string "ARCHER will be so upset...$"
+
+GoldenrodCity_RadioTower_3F_Text_B2BGruntRightPreFight:
+	.string "It feels great ordering POKéMON\n"
+	.string "to commit crimes.$"
+
+GoldenrodCity_RadioTower_3F_Text_B2BGruntRightBeaten:
+	.string "You're kidding!$"
+
+GoldenrodCity_RadioTower_3F_Text_B2BGruntRightAfter:
+	.string "I feel lousy over losing!\p"
+	.string "Darn it! I hate useless POKéMON!$"
+
+GoldenrodCity_RadioTower_3F_EventScript_B2BGruntLeft::
+	lock
+	faceplayer
+	msgbox GoldenrodCity_RadioTower_3F_Text_B2BGruntLeftAfter, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+GoldenrodCity_RadioTower_3F_EventScript_B2BGruntRight::
+	lock
+	faceplayer
+	msgbox GoldenrodCity_RadioTower_3F_Text_B2BGruntRightAfter, MSGBOX_DEFAULT
+	closemessage
+	release
+	end

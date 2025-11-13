@@ -149,7 +149,7 @@ GoldenrodCity_UndergroundStorage_EventScript_B2B1::
 	waitmovement 0 
 	msgbox GoldenrodCity_UndergroundStorage_Text_B2B1GruntBotPreFight, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_GRUNT_21, GoldenrodCity_UndergroundStorage_Text_B2B1GruntBotBeaten
-	setvar VAR_ALL_B2B_STATE, 6
+	setvar VAR_ALL_B2B_STATE, 7
 	release
 	end
 
@@ -216,7 +216,7 @@ GoldenrodCity_UndergroundStorage_EventScript_B2B2::
 	waitmovement 0 
 	msgbox GoldenrodCity_UndergroundStorage_Text_B2B2GruntRightPreFight, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_GRUNT_21, GoldenrodCity_UndergroundStorage_Text_B2B2GruntRightBeaten
-	setvar VAR_ALL_B2B_STATE, 7
+	setvar VAR_ALL_B2B_STATE, 8
 	release
 	end
 
@@ -314,7 +314,7 @@ GoldenrodCity_UndergroundStorage_EventScript_B2B2BAccepted::
     setobjectxyperm LOCALID_UNDERGROUND_STORAGE_B2B2BGRUNTDOWN, 13, 7
     setobjectxyperm LOCALID_UNDERGROUND_STORAGE_B2B2BGRUNTLEFT, 11, 5
     setobjectxyperm LOCALID_UNDERGROUND_STORAGE_B2B2BGRUNTRIGHT, 15, 5
-	setvar VAR_ALL_B2B_STATE, 8
+	setvar VAR_ALL_B2B_STATE, 9
 	release
 	end
 

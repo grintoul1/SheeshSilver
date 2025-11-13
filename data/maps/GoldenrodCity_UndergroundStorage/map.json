@@ -220,7 +220,7 @@
       "y": 5,
       "elevation": 0,
       "var": "VAR_ALL_B2B_STATE",
-      "var_value": "7",
+      "var_value": "8",
       "script": "GoldenrodCity_UndergroundStorage_EventScript_B2B2B"
     },
     {
@@ -229,7 +229,7 @@
       "y": 4,
       "elevation": 0,
       "var": "VAR_ALL_B2B_STATE",
-      "var_value": "5",
+      "var_value": "6",
       "script": "GoldenrodCity_UndergroundStorage_EventScript_B2B1"
     },
     {
@@ -238,7 +238,7 @@
       "y": 13,
       "elevation": 0,
       "var": "VAR_ALL_B2B_STATE",
-      "var_value": "6",
+      "var_value": "7",
       "script": "GoldenrodCity_UndergroundStorage_EventScript_B2B2"
     }
   ],
