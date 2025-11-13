@@ -1522,9 +1522,9 @@
 #define FLAG_LIGHTHOUSE_GAUNTLET_EXPLAINED          (SYSTEM_FLAGS + 0x8E) // Unused Flag
 #define FLAG_HIDE_REWARDSAILOR                      (SYSTEM_FLAGS + 0x8F) // Unused Flag
 #define FLAG_OLIVINE_GYM_EXPLAINED                  (SYSTEM_FLAGS + 0x90) // Unused Flag
-#define FLAG_UNUSED_0x8F1                           (SYSTEM_FLAGS + 0x91) // Unused Flag
-#define FLAG_UNUSED_0x8F2                           (SYSTEM_FLAGS + 0x92) // Unused Flag
-#define FLAG_UNUSED_0x8F3                           (SYSTEM_FLAGS + 0x93) // Unused Flag
+#define FLAG_HIDE_3F_BLOCKING_ROCKET                (SYSTEM_FLAGS + 0x91) // Unused Flag
+#define FLAG_HIDE_3F_B2B2B_ROCKETS                  (SYSTEM_FLAGS + 0x92) // Unused Flag
+#define FLAG_LUCY_CHALLENGE_EXPLAINED               (SYSTEM_FLAGS + 0x93) // Unused Flag
 #define FLAG_UNUSED_0x8F4                           (SYSTEM_FLAGS + 0x94) // Unused Flag
 #define FLAG_UNUSED_0x8F5                           (SYSTEM_FLAGS + 0x95) // Unused Flag
 #define FLAG_UNUSED_0x8F6                           (SYSTEM_FLAGS + 0x96) // Unused Flag
