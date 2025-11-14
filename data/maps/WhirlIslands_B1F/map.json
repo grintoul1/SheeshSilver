@@ -2,7 +2,7 @@
   "id": "MAP_WHIRL_ISLANDS_B1F",
   "name": "WhirlIslands_B1F",
   "layout": "LAYOUT_WHIRL_ISLANDS_B1F",
-  "music": "MUS_HG_UNION_CAVE",
+  "music": "MUS_SEALED_CHAMBER",
   "region_map_section": "MAPSEC_WHIRL_ISLANDS",
   "requires_flash": false,
   "weather": "WEATHER_RAIN",
@@ -16,8 +16,8 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
-      "x": 52,
-      "y": 5,
+      "x": 92,
+      "y": 1,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
@@ -210,14 +210,14 @@
       "flag": "FLAG_HIDE_WHIRL_ISLANDS_TENTACRUEL"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_TUBER_M_WATER",
+      "graphics_id": "OBJ_EVENT_GFX_FAT_MAN",
       "x": 52,
       "y": 27,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "1",
       "script": "WhirlIslands_B1F_EventScript_CrasherWake",
       "flag": "0"
@@ -282,7 +282,15 @@
     }
   ],
   "coord_events": [
-
+    {
+      "type": "trigger",
+      "x": 53,
+      "y": 27,
+      "elevation": 0,
+      "var": "VAR_ALL_B2B_STATE",
+      "var_value": "11",
+      "script": "WhirlIslands_B1F_EventScript_CrasherWake"
+    }
   ],
   "bg_events": [
 

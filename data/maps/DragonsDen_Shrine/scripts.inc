@@ -12,7 +12,7 @@ DragonsDen_Shrine_OnFrame::
 DragonsDen_Shrine_EventScript_Elder::
 	lock
 	faceplayer
-	goto_if_ge VAR_BLACKTHORN_CITY_STATE, 4, DragonsDen_Shrine_EventScript_ElderChooseDratini
+	@goto_if_ge VAR_BLACKTHORN_CITY_STATE, 4, DragonsDen_Shrine_EventScript_ElderChooseDratini
 	msgbox DragonsDen_Shrine_Text_ComeAgain, MSGBOX_DEFAULT
 	release
 	end

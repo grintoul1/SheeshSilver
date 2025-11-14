@@ -1525,7 +1525,7 @@
 #define FLAG_HIDE_3F_BLOCKING_ROCKET                (SYSTEM_FLAGS + 0x91) // Unused Flag
 #define FLAG_HIDE_3F_B2B2B_ROCKETS                  (SYSTEM_FLAGS + 0x92) // Unused Flag
 #define FLAG_LUCY_CHALLENGE_EXPLAINED               (SYSTEM_FLAGS + 0x93) // Unused Flag
-#define FLAG_UNUSED_0x8F4                           (SYSTEM_FLAGS + 0x94) // Unused Flag
+#define FLAG_HIDE_TOHJO_PSYDUCK                     (SYSTEM_FLAGS + 0x94) // Unused Flag
 #define FLAG_UNUSED_0x8F5                           (SYSTEM_FLAGS + 0x95) // Unused Flag
 #define FLAG_UNUSED_0x8F6                           (SYSTEM_FLAGS + 0x96) // Unused Flag
 #define FLAG_UNUSED_0x8F7                           (SYSTEM_FLAGS + 0x97) // Unused Flag

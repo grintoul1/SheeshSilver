@@ -83,6 +83,7 @@ DragonsDen_Cavern_EventScript_Clair::
 	turnobject OBJ_EVENT_ID_PLAYER, DIR_WEST
 	msgbox DragonsDen_Cavern_Text_ClairGiveDragonclaw, MSGBOX_DEFAULT
 	giveitem ITEM_TM_DRAGON_CLAW
+	giveitem ITEM_HM_WHIRLPOOL
 	msgbox DragonsDen_Cavern_Text_ClairDescribeDragonclaw, MSGBOX_DEFAULT
 	closemessage
 	delay 30
@@ -131,14 +132,16 @@ DragonsDen_Cavern_Movement_ClairLeaveRight:
 DragonsDen_Cavern_Text_ClairGiveDragonclaw:
     .string "CLAIR: WAIT!\p"
 	.string "I'm sorry about this.\n"
-    .string "Here, take this as my apology.$"
+    .string "Here, take these as my apology.$"
 
 DragonsDen_Cavern_Text_ClairDescribeDragonclaw:
     .string "That contains DRAGON CLAW.\p"
     .string "No, it doesn't have anything to\n"
     .string "do with my nails.\p"
     .string "If you don't want it, you don't\n"
-    .string "have to take it.$"
+    .string "have to take it.\p"
+	.string "The other one is WHIRLPOOL. It will\n"
+	.string "allow you to cross whirlpools at sea.$"
 
 DragonsDen_Cavern_Text_ClairWhatsTheMatter:
     .string "What's the matter? Aren't\n"

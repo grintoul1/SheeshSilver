@@ -4,7 +4,6 @@ Route41_MapScripts::
 
 Route41_MapScript_OnTransition::
 	goto_if_eq VAR_COMPLETED_LUGIA, 4, Route41_MapScript_DoNothing
-	goto_if_ge VAR_OLIVINE_CITY_STATE, 5, OlivineCity_MapScript_ClearWeather
 	end
 
 Route41_MapScript_DoNothing::
