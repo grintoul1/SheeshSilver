@@ -223,6 +223,7 @@ WhirlIslands_1F_EventScript_Lugia::
 	clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_NPCS
 	setvar VAR_ECRUTEAK_CITY_THEATER, 8
 	setvar VAR_COMPLETED_LUGIA, 3
+	setflag FLAG_HIDE_TOHJO_PSYDUCK
 	releaseall
 	end
 
