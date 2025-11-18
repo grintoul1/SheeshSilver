@@ -589,3 +589,5 @@ gSpecials::
 	@def_special HealNoneFaintedPartyMons
 	@def_special SetRandomStatus
 	def_special TeleportCamera
+	def_special MoveCameraAndRedrawMap
+	def_special CustomGiveBattlePoints

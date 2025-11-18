@@ -2399,6 +2399,66 @@ void ShowScrollableMultichoice(void)
         task->tKeepOpenAfterSelect = FALSE;
         task->tTaskId = taskId;
         break;
+    case SCROLL_MULTI_E4_ITEMS_DARACH:
+        task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
+        task->tNumItems = 15;
+        task->tLeft = 14;
+        task->tTop = 1;
+        task->tWidth = 15;
+        task->tHeight = 12;
+        task->tKeepOpenAfterSelect = FALSE;
+        task->tTaskId = taskId;
+        break;  
+    case SCROLL_MULTI_E4_ITEMS_CAITLIN:
+        task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
+        task->tNumItems = 15;
+        task->tLeft = 14;
+        task->tTop = 1;
+        task->tWidth = 15;
+        task->tHeight = 12;
+        task->tKeepOpenAfterSelect = FALSE;
+        task->tTaskId = taskId;
+        break; 
+    case SCROLL_MULTI_E4_ITEMS_DAHLIA:
+        task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
+        task->tNumItems = 15;
+        task->tLeft = 14;
+        task->tTop = 1;
+        task->tWidth = 15;
+        task->tHeight = 12;
+        task->tKeepOpenAfterSelect = FALSE;
+        task->tTaskId = taskId;
+        break;
+    case SCROLL_MULTI_E4_ITEMS_LUCY:
+        task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
+        task->tNumItems = 15;
+        task->tLeft = 14;
+        task->tTop = 1;
+        task->tWidth = 15;
+        task->tHeight = 12;
+        task->tKeepOpenAfterSelect = FALSE;
+        task->tTaskId = taskId;
+        break;
+    case SCROLL_MULTI_E4_ITEMS_THORTON:
+        task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
+        task->tNumItems = 13;
+        task->tLeft = 14;
+        task->tTop = 1;
+        task->tWidth = 15;
+        task->tHeight = 12;
+        task->tKeepOpenAfterSelect = FALSE;
+        task->tTaskId = taskId;
+        break;
+    case SCROLL_MULTI_TEST123:
+        task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
+        task->tNumItems = 2;
+        task->tLeft = 14;
+        task->tTop = 1;
+        task->tWidth = 15;
+        task->tHeight = 12;
+        task->tKeepOpenAfterSelect = FALSE;
+        task->tTaskId = taskId;
+        break;
     default:
         gSpecialVar_Result = MULTI_B_PRESSED;
         DestroyTask(taskId);
@@ -2565,6 +2625,99 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         gText_PokemonMoves,
         gText_Underpowered,
         gText_WhenInDanger,
+        gText_Exit
+    },
+    [SCROLL_MULTI_E4_ITEMS_DARACH] =
+    {
+        gText_BabiriBerry1BP,
+        gText_ChartiBerry1BP,
+        gText_ChilanBerry1BP,
+        gText_ChopleBerry1BP,
+        gText_CobaBerry1BP,
+        gText_ColburBerry1BP,
+        gText_HabanBerry1BP,
+        gText_KasibBerry1BP,
+        gText_KebiaBerry1BP,
+        gText_OccaBerry1BP,
+        gText_PasshoBerry1BP,
+        gText_PayapaBerry1BP,
+        gText_RindoBerry1BP,
+        gText_RoseliBerry1BP,
+        gText_Exit
+    },
+    [SCROLL_MULTI_E4_ITEMS_CAITLIN] =
+    {
+        gText_ShucaBerry1BP,
+        gText_TangaBerry1BP,
+        gText_WacanBerry1BP,
+        gText_YacheBerry1BP,
+        gText_HeartScale2BP,
+        gText_ClearAmulet2BP,
+        gText_AirBalloon2BP,
+        gText_Snowball2BP,
+        gText_LuminousMoss2BP,
+        gText_CellBattery2BP,
+        gText_AbsorbBulb2BP,
+        gText_ExpertBelt2BP,
+        gText_RedCard2BP,
+        gText_BoosterEnergy3BP,
+        gText_Exit
+    },
+    [SCROLL_MULTI_E4_ITEMS_DAHLIA] =
+    {
+        gText_ApicotBerry3BP,
+        gText_GanlonBerry3BP,
+        gText_LiechiBerry3BP,
+        gText_PetayaBerry3BP,
+        gText_SalacBerry3BP,
+        gText_JabocaBerry3BP,
+        gText_RowapBerry3BP,
+        gText_RockyHelmet5BP,
+        gText_Leftovers5BP,
+        gText_BlackSludge5BP,
+        gText_FireGem5BP,
+        gText_WaterGem5BP,
+        gText_ElectricGem5BP,
+        gText_GrassGem5BP,
+        gText_Exit
+    },
+    [SCROLL_MULTI_E4_ITEMS_LUCY] =
+    {
+        gText_IceGem5BP,
+        gText_FightingGem5BP,
+        gText_PoisonGem5BP,
+        gText_GroundGem5BP,
+        gText_FlyingGem5BP,
+        gText_PsychicGem5BP,
+        gText_BugGem5BP,
+        gText_RockGem5BP,
+        gText_GhostGem5BP,
+        gText_DragonGem5BP,
+        gText_DarkGem5BP,
+        gText_SteelGem5BP,
+        gText_NormalGem5BP,
+        gText_FairyGem5BP,
+        gText_Exit
+    },
+    [SCROLL_MULTI_E4_ITEMS_THORTON] =
+    {
+        gText_CustapBerry6BP,
+        gText_CovertCloak6BP,
+        gText_ThroatSpray6BP,
+        gText_FocusSash7BP,
+        gText_EjectPack7BP,
+        gText_EjectButton7BP,
+        gText_AssaultVest10BP,
+        gText_LifeOrb10BP,
+        gText_WeaknessPolicy10BP,
+        gText_ChoiceScarf16BP,
+        gText_ChoiceSpecs16BP,
+        gText_ChoiceBand16BP,
+        gText_Exit
+    },
+    [SCROLL_MULTI_TEST123] =
+    {
+        gText_Leftovers5BP,
         gText_Exit
     }
 };
@@ -3049,6 +3202,38 @@ static void FillFrontierExchangeCornerWindowAndItemIcon(u16 menu, u16 selection)
             break;
         }
     }
+
+     if (menu >= SCROLL_MULTI_E4_ITEMS_DARACH && menu <=  SCROLL_MULTI_TEST123)
+    {
+        FillWindowPixelRect(0, PIXEL_FILL(1), 0, 0, 216, 32);
+        switch (menu)
+        {
+        case SCROLL_MULTI_E4_ITEMS_DARACH:
+            AddTextPrinterParameterized2(0, FONT_NORMAL, sDarach_HoldItemsDescriptions[selection], 0, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
+            ShowFrontierExchangeCornerItemIcon(sDarach_HoldItems[selection]);
+            break;
+        case SCROLL_MULTI_E4_ITEMS_CAITLIN:
+            AddTextPrinterParameterized2(0, FONT_NORMAL, sCaitlin_HoldItemsDescriptions[selection], 0, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
+            ShowFrontierExchangeCornerItemIcon(sCaitlin_HoldItems[selection]);
+            break;
+        case SCROLL_MULTI_E4_ITEMS_DAHLIA:
+            AddTextPrinterParameterized2(0, FONT_NORMAL, sDahlia_HoldItemsDescriptions[selection], 0, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
+            ShowFrontierExchangeCornerItemIcon(sDahlia_HoldItems[selection]);
+            break;
+        case SCROLL_MULTI_E4_ITEMS_LUCY:
+            AddTextPrinterParameterized2(0, FONT_NORMAL, sLucy_HoldItemsDescriptions[selection], 0, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
+            ShowFrontierExchangeCornerItemIcon(sLucy_HoldItems[selection]);
+            break;
+        case SCROLL_MULTI_E4_ITEMS_THORTON:
+            AddTextPrinterParameterized2(0, FONT_NORMAL, sThorton_HoldItemsDescriptions[selection], 0, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
+            ShowFrontierExchangeCornerItemIcon(sThorton_HoldItems[selection]);
+            break;
+        case SCROLL_MULTI_TEST123:
+            AddTextPrinterParameterized2(0, FONT_NORMAL, sTest123_HoldItemsDescriptions[selection], 0, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
+            ShowFrontierExchangeCornerItemIcon(sTest123_HoldItems[selection]);
+            break;
+        }
+    }
 }
 
 static void ShowFrontierExchangeCornerItemIcon(u16 item)
@@ -3075,6 +3260,12 @@ static void HideFrontierExchangeCornerItemIcon(u16 menu, u16 unused)
         case SCROLL_MULTI_BF_EXCHANGE_CORNER_DECOR_VENDOR_2:
         case SCROLL_MULTI_BF_EXCHANGE_CORNER_VITAMIN_VENDOR:
         case SCROLL_MULTI_BF_EXCHANGE_CORNER_HOLD_ITEM_VENDOR:
+        case SCROLL_MULTI_E4_ITEMS_DARACH:
+        case SCROLL_MULTI_E4_ITEMS_CAITLIN:
+        case SCROLL_MULTI_E4_ITEMS_DAHLIA:
+        case SCROLL_MULTI_E4_ITEMS_LUCY:
+        case SCROLL_MULTI_E4_ITEMS_THORTON:
+        case SCROLL_MULTI_TEST123:
             // This makes sure deleting the icon will not clear palettes in use by object events
             FieldEffectFreeGraphicsResources(&gSprites[sScrollableMultichoice_ItemSpriteId]);
             break;
@@ -4824,4 +5015,12 @@ void TeleportCamera(void)
                            gSpecialVar_0x8005 - gSaveBlock1Ptr->pos.y);
 }
 
+void CustomGiveBattlePoints(u32 points)
+{
+    points = 32;
+    if (gSaveBlock2Ptr->frontier.battlePoints > MAX_BATTLE_FRONTIER_POINTS)
+    gSaveBlock2Ptr->frontier.battlePoints = MAX_BATTLE_FRONTIER_POINTS;
+    else 
+    gSaveBlock2Ptr->frontier.battlePoints += points;
+}
 

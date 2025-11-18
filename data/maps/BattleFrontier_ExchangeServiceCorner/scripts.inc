@@ -940,3 +940,33 @@ EventScript_DoWonderTrade_Text_FiveBadges:
 	.string "Sadly, the WONDERTRADE SYSTEM is\n"
 	.string "not active yet. Please do come\l"
 	.string "back later.$"
+
+@ItemDescriptions 
+
+@IndigoPlateau_Text_OranBerryDesc::
+	.string "A hold item that restores 10 HP in\n"
+	.string "battle.$"
+
+@IndigoPlateau_Text_ApicotBerryDesc::
+	.string "A hold item that raises SP. DEF in a\n"
+	.string "pinch.$"
+
+@IndigoPlateau_Text_GanlonBerryDesc::
+	.string "A hold item that raises DEFENCE in a\n"
+	.string "pinch.$"
+
+@IndigoPlateau_Text_LiechiBerryDesc::
+	.string "A hold item that raises ATTACK in a\n"
+	.string "pinch.$"
+
+@IndigoPlateau_Text_PetayaBerryDesc::
+	.string "A hold item that raises SP. ATK in a\n"
+	.string "pinch.$"
+
+@IndigoPlateau_Text_SalacBerryDesc::
+	.string "A hold item that raises SPEED in a\n"
+	.string "pinch.$"
+
+@IndigoPlateau_Text_HeartScaleDesc::
+	.string "A lovely scale. It is coveted by\n"
+	.string "collectors.$"
