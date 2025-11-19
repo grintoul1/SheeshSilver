@@ -163,22 +163,29 @@ PokemonLeague_WillsRoom_Text_BeforeIntro:
     .string "into the ELITE FOUR.\p"
     .string "I can only keep getting better!\p"
     .string "Losing is not an option!\p"
-    .string "So, fighting me?$"
+    .string "So, {PLAYER}. Are you prepared to face\n"
+	.string "me in battle?$"
 
 PokemonLeague_WillsRoom_Text_WillDeclined:
-    .string "Come back later then.$"
+    .string "As you wish. Speak to me again when\n"
+	.string "you're ready.$"
 
 PokemonLeague_WillsRoom_Text_AfterIntro:
-    .string "So, fighting me?$"
+    .string "So, {PLAYER}. Are you prepared to face\n"
+	.string "me in battle?$"
 
 PokemonLeague_WillsRoom_Text_WillFight:
-    .string "We will fight now.$"
+    .string "Prepare yourself!$"
 
 PokemonLeague_WillsRoom_Text_WillPreFight:
-    .string "Fighting Will...$"
+    .string "Psychic-type users like me never give\n"
+	.string "up, even when we're hanging on by the\l"
+	.string "skin of our teeth.\p"
+	.string "That's what makes us so formidable!$"
 
 PokemonLeague_WillsRoom_Text_WillDefeatedBugsy:
-    .string "You beat Bugsy instead.$"
+    .string "A masterful display, I must say.\n"
+	.string "Go on and face your next challenge.$"
 
 PokemonLeague_WillsRoom_Text_Beaten:
     .string "I… I can't… believe it…$"
@@ -295,26 +302,45 @@ PokemonLeague_WillsRoom_EventScript_BugsyDefeatedBugsy::
 PokemonLeague_WillsRoom_Text_BugsyBeforeIntro:
     .string "Welcome to POKéMON LEAGUE,\n"
     .string "{PLAYER}.\p"
-    .string "It's ya boi BUGSY.\p"
-    .string "So, fighting ya boi?$"
+    .string "Thank you again for your help back in\n"
+    .string "AZALEA TOWN.\p"
+	.string "Though I don't get to visit that much\n"
+	.string "now I'm part of the ELITE FOUR, it means\l"
+	.string "the world to me to know that there are\l"
+	.string "other people watching over my home\l"
+	.string "town.\p"
+	.string "This is different though. Despite all\n"
+	.string "you've done for me, I'm obligated to\l"
+	.string "give this everything I've got.\p"
+	.string "Are you ready to battle me, {PLAYER}?$"
 
 PokemonLeague_WillsRoom_Text_BugsyDeclined:
-    .string "Bug hater...$"
+    .string "OK. Tell me when you've made up your\n"
+	.string "mind.$"
 
 PokemonLeague_WillsRoom_Text_BugsyAfterIntro:
-    .string "So, fighting me?$"
+	.string "Are you ready to battle me, {PLAYER}?$"
 
 PokemonLeague_WillsRoom_Text_BugsyFight:
-    .string "We will bug fight now.$"
+    .string "OK. Let's do it!$"
 
 PokemonLeague_WillsRoom_Text_BugsyPreFight:
-    .string "Fighting Bugsy...$"
+    .string "Remember, we're here to decide who the\n"
+	.string "strongest trainer is. Don't hold back!$"
 
 PokemonLeague_WillsRoom_Text_BugsyDefeatedWill:
-    .string "You beat Will instead.$"
+    .string "Wow, you're incredible! Keep fighting\n"
+	.string "like that and you might just win it all!$"
 
 PokemonLeague_WillsRoom_Text_BugsyBeaten:
-    .string "GG…$"
+    .string "Amazing! You sure know your stuff!$"
 
 PokemonLeague_WillsRoom_Text_BugsyDefeat:
-    .string "Nice one gamer.$"
+    .string "That was a fantastic battle. I was\n"
+	.string "having so much fun, I forgot just how\l"
+	.string "serious this was for a moment!\p"
+	.string "But I'm not saying that as an excuse.\n"
+	.string "You beat me fair and square. That's all\l"
+	.string "there is to it.\p"
+	.string "Good luck on the rest of your\n"
+	.string "challenge.$"

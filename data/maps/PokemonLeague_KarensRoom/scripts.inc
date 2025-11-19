@@ -130,22 +130,19 @@ PokemonLeague_KarensRoom_Text_BeforeIntro:
     .string "I find their wild, tough image\n"
     .string "to be so appealing. And they're\l"
     .string "so strong.\p"
-    .string "Think you can take them?\n"
-    .string "Just try to entertain me.\p"
-    .string "Let's go.\p"
-	.string "Want to battle me?$"
+    .string "Think you can take them?$"
 
 PokemonLeague_KarensRoom_Text_KarenDeclined:
-	.string "Boo, no fun.$"
+	.string "Boo, you're no fun.$"
 
 PokemonLeague_KarensRoom_Text_AfterIntro:
-	.string "Want to battle me?$"
+	.string "Think you can take on my POKéMON?$"
 
 PokemonLeague_KarensRoom_Text_KarenFightConfirmed:
-	.string "Then let's battle.$"
+	.string "Just try to entertain me.$"
 
 PokemonLeague_KarensRoom_Text_KarenPreFight:
-	.string "Fighting Karen...$"
+	.string "Let's go.$"
 
 PokemonLeague_KarensRoom_Text_Beaten:
     .string "Well, aren't you good. I like that\n"
@@ -163,7 +160,15 @@ PokemonLeague_KarensRoom_Text_Defeat:
     .string "Go on--the CHAMPION is waiting.$"
 
 PokemonLeague_KarensRoom_Text_KarenDefeatedMorty:
-    .string "You already beat Morty.$"
+    .string "Strong POKéMON.\p"
+    .string "Weak POKéMON.\p"
+    .string "That is only the selfish\n"
+    .string "perception of people.\p"
+    .string "Truly skilled trainers should\n"
+    .string "try to win with their favorites.\p"
+    .string "I like your style. You understand\n"
+    .string "what's important.\p"
+    .string "Go on--the CHAMPION is waiting.$"
 
 
 
@@ -258,26 +263,46 @@ PokemonLeague_KarensRoom_EventScript_MortyDefeatedKaren::
 	end
 
 PokemonLeague_KarensRoom_Text_MortyBeforeIntro:
-    .string "(Spitting hot bars)\p"
-	.string "Rap battle?$"
+    .string "We meet again, {PLAYER}.\p"
+	.string "I must say, I was impressed by your\n"
+	.string "skill back in BURNED TOWER.\p"
+	.string "I would like to say you won because I\n"
+	.string "held back, but truthfully, you showed\l"
+	.string "me real promise.\p"
+	.string "However, do not mistake me for the\n"
+	.string "trainer I was back then.\p"
+	.string "After a lifetime of preparation, I have\n"
+	.string "finally realised the future in which I\l"
+	.string "tamed the LEGENDARY POKéMON.\p"
+	.string "Tell me, {PLAYER}. Do you still think you\n"
+	.string "are on our level?$"
 
 PokemonLeague_KarensRoom_Text_MortyDeclined:
-	.string "Go see your ghost writer.$"
+	.string "Ah, so you see it too. My potential is\n"
+	.string "just on another level.$"
 
 PokemonLeague_KarensRoom_Text_MortyAfterIntro:
-	.string "Rap battle?$"
+	.string "Tell me, {PLAYER}. Do you still think you\n"
+	.string "are on our level?$"
 
 PokemonLeague_KarensRoom_Text_MortyFightConfirmed:
-	.string "(Beat starts playing)$"
+	.string "I respect your confidence. Let us put\n"
+	.string "it to the test.$"
 
 PokemonLeague_KarensRoom_Text_MortyPreFight:
-	.string "Verse 1 be like:$"
+	.string "This is where I move one step ahead.\n"
+	.string "Just try to keep up with me!$"
 
 PokemonLeague_KarensRoom_Text_MortyBeaten:
-	.string "-999 ELO$"
+	.string "I'm not good enough yet...$"
 
 PokemonLeague_KarensRoom_Text_MortyDefeat:
-	.string "GL vs SupaHotFire.$"
+	.string "I don't think our potentials are so\n"
+	.string "different. But you seem to have\l"
+	.string "something more than that... So be it.\p"
+	.string "The CHAMPION is waiting. Go and show\n"
+	.string "him what you're made of.$"
 
 PokemonLeague_KarensRoom_Text_MortyDefeatedKaren:
-	.string "Ducked the 1v1 XD.$"
+	.string "The CHAMPION is waiting. Go and show\n"
+	.string "him what you're made of.$"

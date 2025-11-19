@@ -120,7 +120,8 @@ PokemonLeague_KogasRoom_Text_Rematch:
     .string "Show me how you've grown!$"
 
 PokemonLeague_KogasRoom_Text_KogaDeclined:
-    .string "Fine then.$"
+    .string "So be it. No amount of planning will\n"
+	.string "prepare you for what's to come!$"
 
 PokemonLeague_KogasRoom_Text_BeforeIntro:
     .string "Fwahahahaha!\p"
@@ -134,16 +135,19 @@ PokemonLeague_KogasRoom_Text_BeforeIntro:
     .string "Fwahahahaha!\p"
     .string "POKéMON is not merely about brute\n"
     .string "force--you shall see soon enough!\p"
-	.string "So, fighting me?$"
+	.string "Are you ready to experience the dark\n"
+	.string "arts? Fwahahaha!$"
 
 PokemonLeague_KogasRoom_Text_KogaAfterIntro:
-	.string "So, fighting me?$"
+	.string "Are you ready to experience the dark\n"
+	.string "arts? Fwahahaha!$"
 
 PokemonLeague_KogasRoom_Text_KogaFightConfirmed:
-	.string "Let's fight.$"
+	.string "Fool! You will see how wrong you were to\n"
+	.string "choose me soon enough!$"
 
 PokemonLeague_KogasRoom_Text_KogaPreFight:
-	.string "Fighting Koga...$"
+	.string "No turning back now! There's no escape!$"
 
 PokemonLeague_KogasRoom_Text_Beaten:
     .string "Ah!\n"
@@ -158,8 +162,11 @@ PokemonLeague_KogasRoom_Text_Defeat:
     .string "your abilities to test!$"
 
 PokemonLeague_KogasRoom_Text_KogaDefeatedGiovanni:
-    .string "You already beat Giovanni.$"
-
+    .string "I see. Though I did not experience it\n"
+	.string "for myself, you have clearly honed your\l"
+	.string "skills through intense training.\p"
+    .string "Go on to the next room, and put\n"
+    .string "your abilities to test!$"
 
 PokemonLeague_KogasRoom_EventScript_Giovanni::
 	lock 
@@ -248,26 +255,57 @@ PokemonLeague_KogasRoom_EventScript_GiovanniDefeatedKoga::
 	end
 
 PokemonLeague_KogasRoom_Text_GiovanniBeforeIntro:
-    .string "Yap yap yap.\p"
-	.string "Wanna scrap?$"
+    .string "Hah! What have we here? A child dares\n"
+	.string "to challenge the ELITE FOUR?\p"
+	.string "I jest, of course. I have had my fair\n"
+	.string "share of run-ins with child prodigies.\p"
+	.string "Hmm? You believe you know me?\p"
+	.string "Your assumption is correct. I am the\n"
+	.string "former BOSS of TEAM ROCKET.\p"
+	.string "I have spent the last three years\n"
+	.string "training in isolation, but it has not\l"
+	.string "been to return to that organisation.\p"
+	.string "I simply wish to enjoy the highs and\n"
+	.string "lows of POKéMON battles as I did once\l"
+	.string "before.\p"
+	.string "You managed to clear the first room, so\n"
+	.string "clearly there is something in you that\l"
+	.string "is worth getting invested for.\p"
+	.string "That, and you remind me of someone else\n"
+	.string "I fought before...\p"
+	.string "Ha! Alright! I'm really feeling it now!\n"
+	.string "Are you ready to go, {PLAYER}?$"
 
 PokemonLeague_KogasRoom_Text_GiovanniDeclined:
-	.string "Grr come back when scrap.$"
+	.string "What? How disappointing!$"
 
 PokemonLeague_KogasRoom_Text_GiovanniAfterIntro:
-	.string "Wanna scrap?$"
+	.string "Ha! Alright! I'm really feeling it now!\n"
+	.string "Are you ready to go, {PLAYER}?$"
 
 PokemonLeague_KogasRoom_Text_GiovanniFightConfirmed:
-	.string "Sheesh (silver).$"
+	.string "Haha! Bring it on!$"
 
 PokemonLeague_KogasRoom_Text_GiovanniPreFight:
-	.string "Fighting Giovanni...$"
+	.string "You may have beaten TEAM ROCKET, but\n"
+	.string "fighting me is another story! I'll show\l"
+	.string "you the results of my training!$"
 
 PokemonLeague_KogasRoom_Text_GiovanniBeaten:
-	.string "Guh suh juh...$"
+	.string "What!? That's outrageous! There's no\n"
+	.string "way I lost!$"
 
 PokemonLeague_KogasRoom_Text_GiovanniDefeat:
-	.string "You defeated me.$"
+	.string "Fine. I'll admit it. You're tough.\p"
+	.string "Hehehe...\p"
+	.string "I should feel crushed that I lost after\n"
+	.string "all my hard work, but now, I only feel\l"
+	.string "inspired to work even harder.\p"
+	.string "The next room won't pull any punches.\n"
+	.string "Give it everything you've got!$"
 
 PokemonLeague_KogasRoom_Text_GiovanniDefeatedKoga:
-	.string "You already beat Koga.$"
+	.string "I see you're strong, {PLAYER}.\n"
+	.string "Congratulations on your victory.\p"
+	.string "The next room won't pull any punches.\n"
+	.string "Give it everything you've got!$"

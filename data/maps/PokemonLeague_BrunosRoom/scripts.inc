@@ -130,22 +130,21 @@ PokemonLeague_BrunosRoom_Text_BeforeIntro:
     .string "Can you withstand our power?\p"
     .string "Hm? I see no fear in you. You look\n"
     .string "determined. Perfect for battle!\p"
-    .string "Ready, {PLAYER}? You will bow down\n"
-    .string "to our overwhelming power!\p"
-    .string "Hoo hah!\p"
-	.string "Want 2 fite?$"
+    .string "Ready, {PLAYER}?$"
 
 PokemonLeague_BrunosRoom_Text_BrunoDeclined:
-	.string "CARD DECLINED!$"
+	.string "Hoo Hah! Scared after all!$"
 
 PokemonLeague_BrunosRoom_Text_AfterIntro:
-	.string "Want 2 fite?$"
+    .string "Ready, {PLAYER}?$"
 
 PokemonLeague_BrunosRoom_Text_BrunoFightConfirmed:
-	.string "Time 2 fite.$"
+	.string "Hm! You also have belief in yourself!$"
 
 PokemonLeague_BrunosRoom_Text_BrunoPreFight:
-	.string "Fighting Bruno...$"
+	.string "You will bow down\n"
+    .string "to our overwhelming power!\p"
+    .string "Hoo hah!$"
 
 PokemonLeague_BrunosRoom_Text_Beaten:
     .string "Why? How could we lose?$"
@@ -156,7 +155,8 @@ PokemonLeague_BrunosRoom_Text_Defeat:
     .string "Go face your next challenge!$"
 
 PokemonLeague_BrunosRoom_Text_BrunoDefeatedJasmine:
-    .string "You already beat Jasmine.$"
+    .string "There is a strong will inside you.\n"
+	.string "Hone it, and you will go far.$"
 
 
 
@@ -250,27 +250,41 @@ PokemonLeague_BrunosRoom_EventScript_JasmineDefeatedBruno::
 	end
 
 PokemonLeague_BrunosRoom_Text_JasmineBeforeIntro:
-    .string "Intro text.\p"
-    .string "Fight text?$"
+    .string "Thank you for your help at the\n"
+    .string "Lighthouse... But this is different.\p"
+	.string "Please allow me to introduce myself.\p"
+	.string "I'm Jasmine, a former GYM LEADER.\n"
+	.string "I use the...clang! Steel type!\p"
+	.string "...Do you know about the Steel type?\p"
+	.string "They are very hard, cold, sharp, and\n"
+	.string "really strong!\p"
+	.string "Um... May we begin?$"
 
 PokemonLeague_BrunosRoom_Text_JasmineDeclined:
-    .string "Declined text.$"
+    .string "Oh... Okay. Talk to me again when you\n"
+	.string "want to battle.$"
 
 PokemonLeague_BrunosRoom_Text_JasmineAfterIntro:
-    .string "Fight text?$"
+	.string "Um... May we begin?$"
 
 PokemonLeague_BrunosRoom_Text_JasmineFightConfirmed:
-    .string "Real fighting hours.$"
+    .string "My steel types are strong. Um... I'm not\n"
+	.string "lying.$"
 
 PokemonLeague_BrunosRoom_Text_JasminePreFight:
-    .string "Fighting Jasmine...$"
+    .string "Properly tempered steel won't rust\n"
+	.string "easily!$"
 
 PokemonLeague_BrunosRoom_Text_JasmineBeaten:
-    .string "I got got...$"
+    .string "Well done...$"
 
 PokemonLeague_BrunosRoom_Text_JasmineDefeat:
-    .string "You beat me.$"
+    .string "You are a better Trainer than me, in\n"
+	.string "both skill and kindness.\p"
+	.string "Um... I don't know how to say this, but\n"
+	.string "good luck...$"
 
 PokemonLeague_BrunosRoom_Text_JasmineDefeatedBruno:
-    .string "You beat Bruno already.$"
+	.string "Um... I don't know how to say this, but\n"
+	.string "good luck...$"
 
