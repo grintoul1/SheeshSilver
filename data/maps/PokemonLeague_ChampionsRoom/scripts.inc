@@ -84,7 +84,7 @@ PokemonLeague_WillsRoom_EventScript_LanceOnDefeatJohto::
 	applymovement LOCALID_LEAGUE_LANCE, PokemonLeague_ChampionsRoom_Movement_LanceMoveOver
 	waitmovement OBJ_EVENT_ID_PLAYER
 	waitmovement LOCALID_LEAGUE_LANCE
-	playbgm MUS_ENCOUNTER_GIRL_1, TRUE
+	playbgm MUS_HG_ENCOUNTER_GIRL_1, TRUE
 	addobject LOCALID_LEAGUE_MARY
 	addobject LOCALID_LEAGUE_OAK
 	applymovement LOCALID_LEAGUE_MARY, PokemonLeague_ChampionsRoom_Movement_MaryEnter

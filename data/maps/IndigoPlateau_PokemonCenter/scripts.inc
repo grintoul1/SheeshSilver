@@ -2094,7 +2094,7 @@ BattleFrontier_ExchangeServiceCorner2_Text_ThankYouVisitWithPoints:
 	.string "Please visit us when you have\n"
 	.string "saved up Battle Points.$"
 
-OldaleTown_PokemonCenter_1F_EventScript_Nurse::
+@OldaleTown_PokemonCenter_1F_EventScript_Nurse::
 	applymovement LOCALID_FOLLOWER, Common_Movement_Enter_Pokeball
 	setvar VAR_0x800B, LOCALID_NURSE
 	call Common_EventScript_PkmnCenterNurse
