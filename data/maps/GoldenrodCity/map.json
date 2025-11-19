@@ -624,7 +624,7 @@
   "coord_events": [
     {
       "type": "trigger",
-      "x": 34,
+      "x": 29,
       "y": 26,
       "elevation": 0,
       "var": "VAR_TEMP_0",
@@ -633,7 +633,7 @@
     },
     {
       "type": "trigger",
-      "x": 32,
+      "x": 27,
       "y": 26,
       "elevation": 0,
       "var": "VAR_TEMP_0",
@@ -642,16 +642,7 @@
     },
     {
       "type": "trigger",
-      "x": 33,
-      "y": 26,
-      "elevation": 0,
-      "var": "VAR_TEMP_0",
-      "var_value": "0",
-      "script": "GoldenrodCity_Trigger_Music"
-    },
-    {
-      "type": "trigger",
-      "x": 35,
+      "x": 28,
       "y": 26,
       "elevation": 0,
       "var": "VAR_TEMP_0",
@@ -661,7 +652,7 @@
     {
       "type": "trigger",
       "x": 30,
-      "y": 31,
+      "y": 26,
       "elevation": 0,
       "var": "VAR_TEMP_0",
       "var_value": "0",
@@ -669,11 +660,20 @@
     },
     {
       "type": "trigger",
-      "x": 30,
-      "y": 32,
+      "x": 26,
+      "y": 26,
       "elevation": 0,
       "var": "VAR_TEMP_0",
-      "var_value": "0",
+      "var_value": "1",
+      "script": "GoldenrodCity_Trigger_Music"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 26,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "1",
       "script": "GoldenrodCity_Trigger_Music"
     },
     {
